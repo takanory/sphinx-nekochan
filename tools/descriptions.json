@@ -1991,16 +1991,17 @@
     ]
   },
   "juutai-nya": {
-    "en": "Meaning 'traffic jam', it represents a situation where messages are piling up or a conversation is getting crowded.",
-    "ja": "「渋滞」を意味し、メッセージが大量に送られてきたり、やり取りが混雑している状況を表します。",
+    "en": "Used to describe crowded situations, traffic jams, or when things are packed together and cannot move.",
+    "hint": "渋滞。ネコチャンがぎっしり並んで渋滞している様子。道路の渋滞、混雑、行列",
+    "ja": "混雑している状況や、物がたくさん集まって動けない様子を表す時に使います。行列や渋滞、あるいは予定が詰まっている状態を指します。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "返信が渋滞してる",
-      "通知が渋滞中",
-      "今、会話が渋滞してます",
-      "Traffic jam in the chat",
-      "Too many messages, traffic jam!",
-      "Chat is a traffic jam"
+      "渋滞してる",
+      "行列がすごい",
+      "混雑中",
+      "Traffic jam",
+      "Too crowded",
+      "Packed"
     ]
   },
   "kahun-nya": {
@@ -2783,17 +2784,15 @@
     ]
   },
   "massage-nya": {
-    "en": "Used to show care or relaxation for someone. The cat's cuddling gesture adds a sense of gentle closeness.",
-    "ja": "「massage」は、相手を労わったり、リラックスさせたりする場面で使われます。猫が甘えるような仕草をしているため、優しく寄り添うニュアンスが含まれます。",
+    "en": "Represents being relaxed and feeling great while receiving a massage. Used when you feel refreshed and comfortable.",
+    "hint": "マッサージをしてもらって気持ちいい状態。マッサージする側ではなく、してもらう側",
+    "ja": "マッサージを受けてとてもリラックスしている様子を表します。疲れが取れて、とても気持ちいい時に使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "お疲れさま、マッサージしてあげる",
-      "ゆっくり休んでね",
-      "甘えさせて",
-      "マッサージが必要だね",
-      "Need a massage?",
-      "Relax and chill",
-      "Cuddle time"
+      "マッサージしてほしいな",
+      "マッサージが気持ちいい",
+      "I need a massage",
+      "Massage feels so good"
     ]
   },
   "maturi-nya": {
