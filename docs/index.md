@@ -128,6 +128,7 @@ Also, you can specify transform option with a semicolon(`;`) after the alt text 
 ```{toctree}
 :maxdepth: 1
 
+nekochan_search
 nekochan_emojis
 nekochan_emojis_without_text
 about

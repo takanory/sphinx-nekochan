@@ -4,6 +4,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
 
 import sys
+from pathlib import Path
 
 from sphinx_nekochan import __version__ as version
 
@@ -18,6 +19,8 @@ release = version
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
+sys.path.insert(0, str(Path(__file__).parent / "_ext"))
+
 extensions = [
     "sphinx.ext.todo",
     "myst_parser",
@@ -26,6 +29,7 @@ extensions = [
     "sphinxext.opengraph",
     "sphinx_revealjs",
     "sphinx_nekochan",
+    "nekochan_search_data",
 ]
 
 templates_path = ['_templates']
