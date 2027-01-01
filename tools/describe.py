@@ -27,6 +27,7 @@ import argparse
 import base64
 import io
 import json
+import re
 import sys
 import time
 import urllib.request
@@ -54,15 +55,27 @@ SCHEMA = {
 }
 
 PROMPT = """\
-これはネコのキャラクター「ネコチャン」の絵文字です。{animation}
+これはチャットで使う絵文字です。{animation}
 名前: {name} / 別名: {aliases}
-名前は日本語のローマ字表記か英語です（末尾の -nya は猫の鳴き声で意味はありません）。\
-まず名前の意味を解釈し、画像と合わせて判断してください。
+名前は日本語のローマ字表記か英語です。まず名前の意味を解釈し、画像と合わせて判断してください。
 {hint}\
 ja: 意味と使う場面を日本語1〜2文。en: 同じ内容を英語で。\
 phrases: この絵文字を使いたい人が入力しそうな短い言い回しを日本語5個、英語3個。
-すべての絵文字が猫なので、「猫」「cat」「にゃ」「nya」には触れず、\
-気持ち・状況・用途だけを書いてください。"""
+phrases には、名前が表す物・動作・言葉そのものを必ず1つ以上入れてください。
+その絵文字ならではの気持ち・状況・用途を、普通の話し言葉で書いてください。
+動物・食べ物・道具などの絵文字は、それ自体の話題、特徴、鳴き声、慣用句など、\
+その名前で検索する人が思い浮かべる言葉にしてください。
+「可愛い」「癒やされる」「愛らしい」「cute」など見た目の感想は、どの絵文字にも当てはまるので、\
+ja・en・phrases のどこにも書かないでください。
+文中で引用するときは「」か ' を使い、" は使わないでください。"""
+
+# Every emoji is a cute cat, so these words say nothing about a particular emoji
+COMMON_WORDS = re.compile(
+    r"にゃ|ニャ|猫|ネコ|可愛|かわい|癒や"
+    r"|\b(?:nya\w*|cats?|kitt\w+|meow|cute\w*|adorable)\b",
+    re.IGNORECASE,
+)
+CAT_EMOJIS = ("neko", "nyaan")
 
 
 def load_json(path: Path) -> dict:
@@ -96,7 +109,7 @@ def extract_frames(data: str) -> list[str]:
 
 def build_prompt(name: str, aliases: list[str], frames: int, hint: str) -> str:
     return PROMPT.format(
-        name=name,
+        name=re.sub(r"-nya(?=\d*$|-)", "", name.strip()),
         aliases=", ".join(aliases) or "なし",
         animation=f"アニメーションGIFから抜き出した{frames}コマです。"
         if frames > 1
@@ -126,8 +139,13 @@ def describe(name: str, emoji: dict, hint: str, args: argparse.Namespace) -> dic
     )
     with urllib.request.urlopen(request, timeout=args.timeout) as response:
         result = json.loads(json.load(response)["response"])
+    if not any(word in name for word in CAT_EMOJIS):
+        result["phrases"] = [p for p in result["phrases"] if not COMMON_WORDS.search(p)]
     if not (result["ja"] and result["en"] and result["phrases"]):
         raise ValueError("empty description")
+    # a stray double quote ends the JSON string early or leaks JSON into the text
+    if "}" in result["ja"] or not result["en"].rstrip(" '\"").endswith((".", "!", "?")):
+        raise ValueError(f"broken description: {result}")
     return {key: result[key] for key in SCHEMA["required"]}
 
 

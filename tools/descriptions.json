@@ -1,4 +1,1669 @@
 {
+  "aburi-cheese-salmon-osushi-nya": {
+    "en": "A character inspired by aburi cheese salmon sushi, showing a delicious and happy expression. Use it when enjoying good food or feeling hungry.",
+    "ja": "炙りチーズサーモンのお寿司をモチーフにした、美味しそうで幸せな表情のキャラクターです。美味しいものを食べた時や、食欲が湧いている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "美味しそう！",
+      "お腹空いた〜",
+      "最高のご褒美",
+      "幸せな気分",
+      "ランチタイム！",
+      "Yum!",
+      "So delicious!",
+      "Food coma"
+    ]
+  },
+  "akeome-nya": {
+    "en": "This emoji combines the New Year's greeting 'Akeome' with a festive red and white design, expressing celebratory joy. It is used to celebrate the New Year or to mark a happy occasion.",
+    "ja": "「明けおめ」という新年の挨拶に、おめでたい紅白のダルマのようなデザインを合わせた、お祝いの気持ちを表す絵文字です。新年を祝う際や、何か良いことがあった時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "明けおめ！",
+      "おめでとう！",
+      "ハッピーニューイヤー！",
+      "最高な一年になりますように",
+      "おめでたい！",
+      "Happy New Year!",
+      "Congratulations!",
+      "Cheers to a great year!"
+    ]
+  },
+  "akeome-nya2": {
+    "en": "A cheerful emoji used to convey congratulations or happiness during celebratory moments.",
+    "ja": "「おめでとう」や「幸せ」を伝える、お祝いの場面で使われる明るい表情の絵文字です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おめでとう！",
+      "ハッピー！",
+      "最高な気分！",
+      "いいことがあった！",
+      "幸せすぎる！",
+      "Congratulations!",
+      "Happy vibes!",
+      "So happy!"
+    ]
+  },
+  "ame-nya": {
+    "en": "Used to express rainy weather, a gloomy mood, or going out on a rainy day.",
+    "ja": "雨が降っている様子や、憂鬱な気分、あるいは雨の日のお出かけを表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "雨だ...",
+      "雨の日のお出かけ",
+      "しとしと降る",
+      "雨が止まない",
+      "雨が降っててテンション低い",
+      "Rainy day",
+      "It's raining",
+      "Rainy mood"
+    ]
+  },
+  "amefoot-nya": {
+    "en": "Represents playing American football. Used during sports viewing, celebrating a victory, or when someone is giving their all.",
+    "ja": "アメリカンフットボールをしている様子を表します。スポーツ観戦中や、試合に勝った時、全力で頑張っている状況などで使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "アメフト観戦中！",
+      "全力プレー！",
+      "ナイスタッチ！",
+      "試合開始！",
+      "勝利を掴め！",
+      "Game time!",
+      "Touchdown!",
+      "Let's go!"
+    ]
+  },
+  "anahori-tate-nya": {
+    "en": "Used when searching deeply for something or getting to the core of a matter. It can also represent making steady progress, like digging a hole.",
+    "hint": "縦に穴を掘る。深く掘り下げる",
+    "ja": "何かを深く探したり、物事の核心に迫ろうとしたりする時に使います。また、穴を掘るように、一歩ずつ着実に進む様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "深く掘り下げる",
+      "穴を掘るぞ",
+      "徹底的に調査",
+      "Digging deep",
+      "Let's dig it"
+    ]
+  },
+  "anahori-yoko-nya": {
+    "en": "Represents digging a hole horizontally or tunneling through. Used when being absorbed in a task or exploring something deeply.",
+    "hint": "横に穴を掘る。トンネルを掘り進める",
+    "ja": "横方向に穴を掘り進めたり、トンネルを掘ったりする様子を表します。作業に没頭している時や、何かを深く探求している時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "横に穴を掘る",
+      "トンネルを掘り進める",
+      "どんどん掘るぞ",
+      "深く探求中",
+      "作業に集中",
+      "Digging a hole",
+      "Tunneling through",
+      "Deep dive"
+    ]
+  },
+  "angel-nya": {
+    "en": "Used to represent something divine, pure, or saintly. It can be added when blessing something or when someone acts with great virtue.",
+    "ja": "天使のような神聖さや、純粋で清らかな状態を表すときに使います。何かを祝福したり、徳の高い振る舞いをしたときなどに添えられます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "天使すぎる",
+      "まさに天使",
+      "聖なる存在",
+      "天使の休息",
+      "Pure angel",
+      "Like an angel",
+      "Angel vibes"
+    ]
+  },
+  "arau-nya": {
+    "en": "Represents washing something in a tub, such as bathing or doing laundry. Used when talking about cleaning, washing, or taking a bath.",
+    "hint": "たらいで洗う。洗濯、洗い物",
+    "ja": "たらいで体を洗ったり、洗濯物を洗ったりする様子を表します。掃除や洗濯、お風呂に入ることなどを伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "たらいで洗う",
+      "お風呂に入りたい",
+      "洗濯中",
+      "お掃除タイム",
+      "さっぱりした！",
+      "Time to wash",
+      "Doing laundry",
+      "Taking a bath"
+    ]
+  },
+  "ari-nya": {
+    "en": "A character wearing an ant costume, used to express being small and hardworking or being deeply absorbed in something.",
+    "hint": "虫のアリ（蟻）の着ぐるみ",
+    "ja": "アリの着ぐるみを着たキャラクターで、小さくて一生懸命な様子や、何かに夢中になっている様子を表す際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "アリのようにコツコツ頑張る",
+      "一生懸命なアリさん",
+      "ちっちゃいアリさん",
+      "Ant mode on",
+      "Busy ant",
+      "Tiny ant"
+    ]
+  },
+  "asa-nya": {
+    "en": "Used to express a refreshing morning feeling or the bright energy of starting a new day.",
+    "ja": "朝の爽やかな空気感や、一日の始まりの明るい気持ちを表す際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おはよう！",
+      "朝だー！",
+      "今日も頑張ろう",
+      "いい朝だね",
+      "目が覚めた！",
+      "Good morning!",
+      "Rise and shine!",
+      "Fresh start!"
+    ]
+  },
+  "ase-nya": {
+    "en": "Represents being overwhelmed, nervous, or sweating from heat or embarrassment. Used to express panic or feeling pressured.",
+    "ja": "暑さや緊張、あるいは困惑で、冷や汗を流して焦っている様子を表します。パニック状態や、精神的に追い詰められた時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やばい、焦る",
+      "暑すぎる",
+      "緊張してきた",
+      "どうしよう...",
+      "冷や汗が止まらない",
+      "I'm panicking",
+      "So nervous",
+      "Too hot"
+    ]
+  },
+  "atama-paan-nya": {
+    "en": "Represents being overwhelmed, panicking, or being shocked to the point of an 'exploding head.' It is used when someone is experiencing extreme stress or sudden confusion.",
+    "ja": "頭が爆発しそうなほど、パニックになったり、驚いたり、混乱したりしている様子を表します。あまりの衝撃やストレスに、思考が停止してしまった時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "頭がパンクしそう！",
+      "パニックすぎる",
+      "情報量が多すぎる",
+      "もう無理、限界",
+      "え、どういうこと！？",
+      "My brain is melting!",
+      "I'm so overwhelmed!",
+      "Total chaos!"
+    ]
+  },
+  "atsui-nya": {
+    "en": "Represents feeling overheated, flushed, or anxious with sweat. Used when feeling hot or overwhelmed by embarrassment.",
+    "ja": "暑さや緊張で、顔が赤くなり、汗をかいて焦っている様子を表します。暑い時や、恥ずかしさでパニックになっている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "暑すぎる！",
+      "あわわ、やばい",
+      "顔が熱い...",
+      "It's too hot!",
+      "I'm panicking!",
+      "So embarrassed!"
+    ]
+  },
+  "autumn-nya": {
+    "en": "A character wearing a maple leaf like a crown, evoking the arrival of autumn. Used to celebrate the changing seasons or the autumn mood.",
+    "ja": "紅葉の葉を冠のように被った、秋の訪れを感じさせるキャラクターです。季節の変わり目や、秋の情緒を楽しんでいる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "秋が来た！",
+      "紅葉がきれいだね",
+      "秋の味覚を楽しもう",
+      "It's autumn!",
+      "Maple leaves are beautiful",
+      "Enjoy the autumn colors"
+    ]
+  },
+  "azarashi-nya": {
+    "en": "Represents a seal relaxing or lounging around. Used when feeling laid-back or curled up resting.",
+    "ja": "アザラシがのんびりと過ごしている様子を表します。リラックスしている時や、丸まって休んでいる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "アザラシみたいにゴロゴロしたい",
+      "アザラシのように丸まる",
+      "アザラシのいる海に行きたい",
+      "のんびりアザラシタイム",
+      "アザラシのようにぷにぷに",
+      "Just chilling like a seal",
+      "Seal mode on",
+      "Time to lounge like a seal"
+    ]
+  },
+  "baa-nya": {
+    "en": "Used to express the surprise or joy of 'peek-a-boo' when something suddenly appears. It is used when something pops up unexpectedly.",
+    "hint": "「いないいないばあ」の「ばあ！」。inai-nyaと対になる",
+    "ja": "「いないいないばあ」で、隠れていたものが現れた時の驚きや喜びを表現します。何かが急に目の前に現れた場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ばあ！",
+      "いないいないばあ！",
+      "あら、出てきた！",
+      "Peek-a-boo!",
+      "Surprise!"
+    ]
+  },
+  "badminton-nya": {
+    "en": "Represents playing badminton. Used when talking about sports, exercise, or being active.",
+    "ja": "バドミントンを楽しんでいる様子を表します。スポーツや運動、アクティブな活動について話す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "バドミントンしよう！",
+      "スポーツ最高！",
+      "運動不足を解消！",
+      "Let's play badminton!",
+      "Game on!",
+      "Sports time!"
+    ]
+  },
+  "bakushou-nya": {
+    "en": "Represents loud laughter and is used for something hilarious or funny.",
+    "ja": "大笑いしている様子を表し、面白いことや爆笑するような状況に対して使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "爆笑！",
+      "ウケるｗ",
+      "面白すぎる",
+      "あはは！",
+      "最高すぎる",
+      "LOL",
+      "LMAO",
+      "That's hilarious!"
+    ]
+  },
+  "banban-nya": {
+    "en": "Used to demand something urgently or to protest by banging on a table.",
+    "hint": "机をバンバン叩く。催促、抗議、大笑い",
+    "ja": "机をバンバンと叩いて、相手に何かを強く催促したり、抗議したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "早くして！バンバン！",
+      "ちょっと、聞いてよ！",
+      "そんなはずないよ！",
+      "Hurry up! Bang bang!",
+      "Listen to me!",
+      "That's not right!"
+    ]
+  },
+  "banya-nya": {
+    "en": "A cat character wearing a banana peel, used for topics related to sweets and food or humorous exchanges.",
+    "ja": "バナナの皮を被った猫のキャラクターで、お菓子や食べ物に関する話題や、ユーモアのあるやり取りに使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "バナナ食べてる",
+      "お菓子タイム",
+      "Banana snack",
+      "Eat a banana",
+      "Banana party"
+    ]
+  },
+  "banzai-nya": {
+    "en": "Expresses explosive joy or excitement, as if cheering 'hurrah!'. Used for celebrations or when hearing wonderful news.",
+    "ja": "喜びや興奮を爆発させて、万歳（ばんざい）している様子を表します。何かのお祝いや、嬉しいニュースを聞いた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "最高！",
+      "おめでとう！",
+      "わーい！",
+      "嬉しい！",
+      "Hooray!",
+      "Yay!",
+      "So happy!"
+    ]
+  },
+  "barista-nya": {
+    "en": "Represents brewing coffee carefully, used for moments of relaxation or enjoying a delicious drink.",
+    "ja": "コーヒーを丁寧に淹れている様子を表し、リラックスした時間や美味しい飲み物を楽しむ場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "コーヒータイム",
+      "至福のひととき",
+      "おうちカフェ",
+      "朝のルーティン",
+      "休憩中",
+      "Coffee time",
+      "Relaxing time",
+      "Coffee break"
+    ]
+  },
+  "barrier-nya": {
+    "en": "Used when setting up a barrier to protect oneself or when rejecting something unpleasant or an attack.",
+    "hint": "バリアを張って身を守る。攻撃や嫌なことを防ぐ",
+    "ja": "自分を守るためのバリアを張ったり、嫌なことや攻撃を拒絶したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "バリアを張るよ",
+      "これ以上は無理",
+      "防御モード",
+      "バリア展開",
+      "今は近づかないで",
+      "Barrier up",
+      "Protect me",
+      "No entry"
+    ]
+  },
+  "basketball-nya": {
+    "en": "Used to express passion for sports or excitement during a basketball game.",
+    "ja": "バスケットボールをしている様子を表し、スポーツへの情熱や試合中の興奮を伝える際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "バスケ最高！",
+      "試合開始！",
+      "シュート決めた！",
+      "スポーツ観戦中",
+      "全力プレー！",
+      "Game on!",
+      "Let's play basketball!",
+      "Slam dunk!"
+    ]
+  },
+  "beam-nya": {
+    "en": "Represents a powerful energy blast or a strong, determined charge. Used when launching an attack or showing overwhelming power.",
+    "ja": "強力なエネルギーを放つような、勢いのある攻撃や強い決意を表します。何かに向かって突撃する時や、圧倒的なパワーを見せつけたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "全力で行くぞ！",
+      "必殺技！",
+      "圧倒的パワー",
+      "突撃ーー！",
+      "くらえ！",
+      "Full power!",
+      "Take this!",
+      "Full charge!"
+    ]
+  },
+  "beer-nya": {
+    "en": "Expresses great happiness while enjoying a drink. Used during parties, toasts, or when treating oneself to a drink.",
+    "ja": "お酒を飲んでとても幸せな様子を表します。飲み会や乾杯の時、あるいは自分へのご褒美を楽しんでいる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "乾杯！",
+      "最高な気分",
+      "お疲れ様でした！",
+      "Cheers!",
+      "Happy hour!",
+      "Time to drink!"
+    ]
+  },
+  "benkyou-nya ": {
+    "en": "Represents being focused on studying. Used when someone is preparing for exams or in the middle of learning.",
+    "ja": "勉強に集中している様子を表します。試験前や学習中の状況を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "集中モード",
+      "勉強頑張る",
+      "試験勉強中",
+      "やる気スイッチ",
+      "あと少しで終わる",
+      "Focus mode",
+      "Study time",
+      "Deep work"
+    ]
+  },
+  "big-love-nya": {
+    "en": "Expresses immense love and joy, used to convey strong affection or deep gratitude.",
+    "ja": "大きな愛情や喜びを全身で表現しており、相手への強い好意や感謝を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大好き！",
+      "愛してるよ",
+      "最高に幸せ",
+      "ありがとう！",
+      "うれしすぎる"
+    ]
+  },
+  "bikkuri-chicken-nya": {
+    "en": "This emoji features a surprised chicken character, used to express shock or astonishment. It is perfect for reacting to unexpected events or startling news.",
+    "ja": "驚いた表情の鶏のキャラクターが、びっくりした様子を表す時に使います。予期せぬ出来事や、衝撃的なニュースに反応する場面に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ええっ！？",
+      "びっくりした！",
+      "嘘でしょ！？",
+      "マジで！？",
+      "うわっ！",
+      "What?!",
+      "No way!",
+      "OMG!"
+    ]
+  },
+  "bikkuri-nya": {
+    "en": "Expresses extreme surprise or excitement, as if eyes are popping out or jumping up. Used when something unexpectedly joyful happens.",
+    "ja": "驚きや喜びで、目が飛び出したり、飛び上がったりするような大興奮を表します。予想外の嬉しいことが起きた時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ええっ、本当！？",
+      "すごすぎる！",
+      "びっくりしたー！",
+      "やったー！",
+      "うわぁぁ！",
+      "Oh my god!",
+      "No way!",
+      "So exciting!"
+    ]
+  },
+  "book-mark-nya": {
+    "en": "Used to mark a page in a book or to indicate something you want to save for later.",
+    "ja": "しおりを挟んで、お気に入りのページを記録したり、後で読み返したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "しおりを挟む",
+      "後で読む",
+      "お気に入り保存",
+      "ブックマーク完了",
+      "ここから再開",
+      "Bookmark this",
+      "Save for later",
+      "Mark this page"
+    ]
+  },
+  "botan-nya": {
+    "en": "Used to represent the action of pressing a button or making a quick decision/action.",
+    "hint": "ボタンをポチッと押す",
+    "ja": "ボタンをポチッと押す動作や、何かを決定・実行する場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ボタンをポチッと",
+      "決定！",
+      "ポチる",
+      "これを押す",
+      "準備完了",
+      "Press the button",
+      "Click it",
+      "Done!"
+    ]
+  },
+  "bow-nya": {
+    "en": "The name 'bow' refers to the act of bowing, used to express gratitude, apology, or deep respect. It is ideal for showing appreciation or expressing regret.",
+    "ja": "「bow」は「お辞儀」を意味し、感謝や謝罪、あるいは深い敬意を表す際に使われます。何かをしてもらった時や、申し訳ない気持ちを伝える場面に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ありがとうございます！",
+      "ごめんなさい...",
+      "感謝感激です",
+      "申し訳ありません",
+      "よろしくお願いします",
+      "Thank you so much!",
+      "I'm so sorry.",
+      "My apologies."
+    ]
+  },
+  "bow-nya2": {
+    "en": "The name 'bow' refers to the act of bowing, used to express gratitude, greetings, or humility.",
+    "ja": "「bow」は「お辞儀」を意味し、感謝や挨拶、あるいは謙虚な気持ちを表す際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ありがとう！お辞儀",
+      "よろしくお願いします！お辞儀",
+      "ごめんね、お辞儀",
+      "Thank you! Bow",
+      "Please! Bow",
+      "Sorry, bow"
+    ]
+  },
+  "budou-nya": {
+    "en": "A grape-shaped character used when eating grapes or when craving something sweet.",
+    "ja": "ブドウの形をしたキャラクターで、ブドウを食べている時や、甘いものを欲している時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ブドウ食べたい",
+      "甘いものが欲しいな",
+      "ブドウみたいに丸い",
+      "I want grapes",
+      "Sweet tooth",
+      "Grape lover"
+    ]
+  },
+  "buriburiburiburi-muchaburi-nya": {
+    "en": "Used when being asked to do something unreasonable or impossible.",
+    "hint": "無茶ぶり（魚のブリとのダジャレ）。無理な頼みごとをされた・する",
+    "ja": "無理な要求をされた時や、とんでもない頼みごとをされた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "まさに無茶ぶり！",
+      "そんなの無理だよ",
+      "無茶ぶりしないで",
+      "That's a huge ask!",
+      "Too much to ask!",
+      "Impossible request"
+    ]
+  },
+  "buta-nya": {
+    "en": "Used when eating something voraciously or satisfying one's appetite, inspired by its pig onesie appearance.",
+    "ja": "豚の着ぐるみを着た姿から、何かをむしゃむしゃと食べたり、食欲を満たしたりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お腹すいた！",
+      "もぐもぐタイム",
+      "食べたい！",
+      "いただきます！",
+      "いっぱい食べるぞ",
+      "Hungry!",
+      "Yum yum",
+      "Time to eat"
+    ]
+  },
+  "buttobu-nya": {
+    "en": "Used to express being startled or blown away by something, as if jumping up in shock. It represents a sudden, explosive reaction to something unexpected.",
+    "hint": "ぶっ飛ぶ。大きくジャンプして勢いよく飛んで行く",
+    "ja": "驚きや衝撃で、その場から勢いよく飛び上がってしまう様子を表します。予想外の出来事に、思わず体が浮いてしまうような状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ぶっ飛ぶほど驚いた！",
+      "あまりの衝撃にぶっ飛んだ",
+      "勢いよく飛んでいく",
+      "I'm blown away!",
+      "That was unexpected!",
+      "Flying away in shock!"
+    ]
+  },
+  "byebye-nya": {
+    "en": "It means 'goodbye' or 'see you later,' used when ending a conversation or waving farewell.",
+    "ja": "「さようなら」や「またね」を意味し、会話を終える時や、手を振って別れる場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "バイバイ！",
+      "またねー",
+      "おやすみなさい",
+      "Bye bye!",
+      "See you later",
+      "Goodbye"
+    ]
+  },
+  "calendar-nya": {
+    "en": "Used to indicate Friday the 13th, a specific date, or upcoming plans.",
+    "hint": "カレンダー。13日の金曜日。日付や予定の話題",
+    "ja": "13日の金曜日や、特定の日付、予定を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "13日の金曜日だ！",
+      "次の予定はカレンダーを確認してね",
+      "カレンダーにメモしておいたよ",
+      "Friday the 13th!",
+      "Check the calendar",
+      "Mark your calendar"
+    ]
+  },
+  "camera-nya": {
+    "en": "Used to express being focused on taking photos or wanting to capture a beautiful moment.",
+    "ja": "写真を撮ることに夢中になっている様子や、素敵な瞬間を記録したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "シャッターチャンス！",
+      "思い出を記録中",
+      "ベストショットを狙え",
+      "カメラ準備OK",
+      "映えを狙って",
+      "Capture the moment",
+      "Photo mode on",
+      "Say cheese!"
+    ]
+  },
+  "cat-rareta-nya": {
+    "en": "Used to express being abducted by a UFO or being overwhelmed by an uncontrollable force or panic.",
+    "hint": "キャトルミューティレーション。UFOに吸い上げられて連れ去られる",
+    "ja": "UFOに連れ去られるような、抗えない力で翻弄される状況や、パニック状態を表す際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "UFOに連れ去られる",
+      "キャトルミューティレーションされる",
+      "もうダメだ、連れて行かれる",
+      "Abducted by a UFO",
+      "Getting cattle mutilated",
+      "I'm being abducted"
+    ]
+  },
+  "chira-nya": {
+    "en": "Used to represent a brief glimpse or a shy, peek-a-boo appearance when someone is being timid.",
+    "ja": "「ちらりと見える」様子を表し、控えめな存在感や、恥ずかしがって様子を伺っている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ちらっとだけ",
+      "こっそり見てる",
+      "恥ずかしい...",
+      "ちょっとだけ顔出し",
+      "様子を伺う"
+    ]
+  },
+  "choo-choo-train-nya": {
+    "en": "Used to express dancing in a circle or moving rhythmically to the beat, like the 'Choo Choo TRAIN' dance.",
+    "hint": "縦に並んで順番に体を回すダンス（Choo Choo TRAIN）",
+    "ja": "「Choo Choo TRAIN」の振り付けのように、みんなでリズムに合わせて体を回すダンスを表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "Choo Choo TRAIN！",
+      "みんなでダンス！",
+      "リズムに乗って回ろう",
+      "Let's dance!",
+      "Choo Choo TRAIN dance!"
+    ]
+  },
+  "christmas-tree-nya": {
+    "en": "A character shaped like a Christmas tree, expressing festive preparations. Used to celebrate the Christmas season or winter holidays.",
+    "ja": "クリスマスツリーの形をしたキャラクターが、お祝いの準備をしている様子を表します。クリスマスシーズンや冬のイベントを伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "クリスマスツリーを飾り付けよう",
+      "メリークリスマス！",
+      "冬休みが楽しみ！",
+      "Let's decorate the Christmas tree",
+      "Merry Christmas!",
+      "Can't wait for winter holidays!"
+    ]
+  },
+  "chudoon-nya": {
+    "en": "Represents being blown away by a massive explosion, often used to signify a huge failure or a self-inflicted disaster. It is used when something goes spectacularly wrong.",
+    "hint": "ちゅどーん。爆発して吹き飛ぶ。大失敗、自爆",
+    "ja": "「ちゅどーん」という爆発音と共に、大失敗したり自爆したりして吹き飛ぶ様子を表します。予想外のトラブルや、盛大にやらかした時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ちゅどーん！",
+      "大失敗した...",
+      "自爆した",
+      "Boom!",
+      "I messed up",
+      "Total disaster"
+    ]
+  },
+  "clap-nya": {
+    "en": "Represents clapping with joy. Used when something good happens or to praise someone.",
+    "ja": "手を叩いて喜んでいる様子を表します。嬉しい出来事があった時や、誰かを褒める時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "すごい！",
+      "おめでとう！",
+      "拍手！",
+      "最高！",
+      "Yay!",
+      "Great job!",
+      "Clap clap!"
+    ]
+  },
+  "clarinet-nya": {
+    "en": "Represents playing the clarinet. Used when enjoying music or during musical performances.",
+    "hint": "クラリネットを吹く",
+    "ja": "クラリネットを演奏している様子を表します。音楽を楽しんでいる時や、演奏会などの場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "クラリネットを吹こう",
+      "音楽の時間だね",
+      "素敵な演奏を",
+      "Let's play the clarinet",
+      "Music time",
+      "Beautiful performance"
+    ]
+  },
+  "css-kanzen-ni-rikai-sita-nya": {
+    "en": "Used by engineers to self-deprecatingly represent a situation where CSS properties cause elements to overflow their containers.",
+    "hint": "CSS完全に理解した。枠からはみ出している、エンジニアのネタ",
+    "ja": "CSSの記述が枠（ボックスモデル）を突き抜けてはみ出してしまった状態を、エンジニアが自虐的に表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "CSSが枠からはみ出してる",
+      "CSS完全に理解した（白目）",
+      "要素がはみ出した",
+      "CSSの制御不能",
+      "ボックスモデルの崩壊",
+      "CSS overflow: visible",
+      "CSS fully understood",
+      "CSS overflow error"
+    ]
+  },
+  "dai-kansha-nya": {
+    "en": "Expresses overwhelming gratitude or being moved to tears by joy. Used when you want to convey profound appreciation for something wonderful.",
+    "ja": "深い感謝や感動で、涙を流して喜びを爆発させている様子を表します。何か素晴らしいことがあった時に、感謝の気持ちを最大限に伝えたい場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "本当にありがとう！",
+      "感動して泣いちゃう",
+      "感謝しかない",
+      "最高すぎる",
+      "感無量です",
+      "I'm so grateful!",
+      "Tears of joy",
+      "Deeply moved"
+    ]
+  },
+  "daijoubu-nya": {
+    "en": "Used to convey a sense of reassurance or the positive feeling that everything will be okay. It is ideal for encouraging others or expressing one's own sense of peace.",
+    "ja": "「大丈夫だよ」という安心感や、すべてがうまくいくというポジティブな気持ちを伝える時に使います。相手を励ましたり、自分自身の安心感を表現したりする場面に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大丈夫だよ",
+      "問題なし！",
+      "安心してね",
+      "オールOK",
+      "なんとかなるよ",
+      "It's okay",
+      "No worries",
+      "All good"
+    ]
+  },
+  "dancing-nya": {
+    "en": "Represents dancing joyfully to a rhythm. Used when hearing good news or feeling uplifted.",
+    "ja": "楽しそうにリズムに乗って踊っている様子を表します。嬉しいニュースを聞いた時や、気分が上がっている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高にハッピー！",
+      "ノリノリで行こう！",
+      "気分が上がってきた！",
+      "Yay!",
+      "Feeling good!",
+      "Let's dance!"
+    ]
+  },
+  "dapaa-nya": {
+    "en": "Represents intense vomiting or feeling nauseous due to extreme shock or overwhelming emotion. Used in comical situations where feelings are overflowing.",
+    "ja": "激しい嘔吐や、あまりの衝撃・感動で吐き気がしている様子を表します。感情が溢れ出しているような、コミカルな状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うわぁぁぁ！",
+      "吐き気がするほどすごい",
+      "衝撃的すぎる",
+      "もう無理、無理",
+      "感情が追いつかない",
+      "Oh my god!",
+      "I'm dying!",
+      "Too much!"
+    ]
+  },
+  "darudarudarudaru-darumesian-nya": {
+    "en": "Used to express feeling 'sluggish' or having no motivation to do anything.",
+    "hint": "だるい（ダルメシアンとのダジャレ）。やる気が出ない",
+    "ja": "体が重くてやる気が出ないときや、何もしたくない「だるい」状態を表す際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "あー、だるい。",
+      "やる気が出ない...",
+      "今日はもう動けない。",
+      "だるすぎて無理。",
+      "完全に電池切れ。",
+      "Feeling so sluggish.",
+      "No motivation today.",
+      "I'm so lazy."
+    ]
+  },
+  "densha-nya": {
+    "en": "Represents being on a train, used when traveling, commuting, or indicating that one is about to depart.",
+    "ja": "電車に乗っている様子を表しており、移動中や通勤・通学の際、あるいは「これから出発する」という状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "電車に乗った",
+      "今、移動中",
+      "通勤・通学中",
+      "出発します",
+      "目的地に向かってます",
+      "On the train",
+      "Commuting",
+      "Heading out"
+    ]
+  },
+  "dj-nya": {
+    "en": "Used to express excitement while enjoying music or when acting as a DJ at a party.",
+    "ja": "音楽を楽しみながら盛り上がっている様子や、DJとしてパーティーを盛り上げている場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "音楽最高！",
+      "パーティーの時間だ！",
+      "ノリノリで行こう！",
+      "テンション上がる！",
+      "踊ろうぜ！",
+      "Let's party!",
+      "Vibing to the music!",
+      "Turn up the volume!"
+    ]
+  },
+  "docchidemo-ii-nya": {
+    "en": "Used to express a nonchalant attitude, leaving a choice up to others, or a sense of 'whatever' when giving up on a decision.",
+    "ja": "「どちらでもいいよ」という投げやりな態度や、選択肢を相手に委ねる、あるいは「どうでもいいや」と開き直るような場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どっちでもいいよ",
+      "お任せするよ",
+      "気にしないで",
+      "どうでもいいや",
+      "好きな方でいいよ",
+      "Whatever is fine",
+      "Up to you",
+      "I don't mind"
+    ]
+  },
+  "donburako-nya": {
+    "en": "The name refers to the sound of something floating or drifting in water. It is used to describe drifting aimlessly, floating peacefully, or being swept away by circumstances.",
+    "ja": "「どんぶらこ」は、水に浮いて流される様子を表します。何かに身を任せて、ゆったりと流れている状況や、大変な状況に漂っている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ぷかぷか浮いてる",
+      "流されるままに",
+      "のんびりタイム",
+      "漂流中",
+      "ゆらゆら〜"
+    ]
+  },
+  "done-nya": {
+    "en": "Used to report that a task is completed or a goal has been achieved. It is suitable for expressing relief after finishing work or a sense of accomplishment.",
+    "ja": "物事が完了したことや、目標を達成したことを報告する際に使います。作業が終わってホッとした時や、達成感を表すのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "作業完了！",
+      "やっと終わったー",
+      "ミッション達成",
+      "準備OK",
+      "これでバッチリ",
+      "Task complete!",
+      "All done!",
+      "Mission accomplished!"
+    ]
+  },
+  "donmai-nya": {
+    "en": "Used to comfort someone by saying 'don't worry about it' or to brush off a small mistake lightly.",
+    "ja": "「気にしないで」「どんまい」と相手を励ましたり、失敗を軽く受け流したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どんまい！",
+      "気にしないで",
+      "大丈夫だよ",
+      "気にすんな",
+      "次は頑張ろう",
+      "Don't worry",
+      "No problem",
+      "It's okay"
+    ]
+  },
+  "doron-nya": {
+    "en": "Meaning 'to disappear' or 'to sneak,' it is used when someone vanishes without a trace or acts stealthily.",
+    "ja": "「消える」や「忍び寄る」といった意味があり、何事もなかったかのように姿を消したり、こっそり行動したりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いつの間にか消えた",
+      "こっそり行くね",
+      "忍び足で...",
+      "神出鬼没",
+      "消えた！",
+      "I'm out!",
+      "Sneaking away...",
+      "Poof!"
+    ]
+  },
+  "doya-nya": {
+    "en": "Expresses a sense of smugness or self-satisfaction. Used when feeling proud of an achievement or acting boastful.",
+    "ja": "満足感に満ちた、ドヤ顔をしている様子を表します。何かを成し遂げた時や、得意げな気持ちを伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ドヤ顔",
+      "完璧！",
+      "見て見て！",
+      "ふふん、当然だね",
+      "勝った！",
+      "I did it!",
+      "Smug face",
+      "Feeling proud"
+    ]
+  },
+  "dozo-nya": {
+    "en": "Used when offering something or inviting someone to try something. It is a friendly way to present an item or an idea.",
+    "ja": "「どうぞ」と何かを差し出したり、勧誘したりする時に使います。相手に何かを勧めたい時の親しみやすい表現です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どうぞ！",
+      "これ食べて！",
+      "おいで！",
+      "はい、どうぞ",
+      "これ見て！",
+      "Here you go!",
+      "Please!",
+      "Take this!"
+    ]
+  },
+  "drum-nya": {
+    "en": "Represents having fun keeping the beat or enjoying music. Used in lively situations like parties or live concerts.",
+    "ja": "リズムに合わせて楽しく盛り上がっている様子や、音楽を楽しんでいる状況を表します。パーティーやライブなどの賑やかな場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ノリノリだね！",
+      "リズムに乗って！",
+      "最高に盛り上がってる！",
+      "Let's rock!",
+      "Keep the beat!",
+      "Party time!"
+    ]
+  },
+  "eiei-o-nya": {
+    "en": "Used to express high spirits, motivation, or a sense of 'let's do this!' It conveys a feeling of being pumped up and ready to take on a challenge.",
+    "ja": "「えいえいおー！」という掛け声のように、気合を入れたり、やる気を満たしたりする時に使います。何かを始める前の準備運動のようなニュアンスです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "よし、やるぞ！",
+      "準備万端！",
+      "気合十分！",
+      "いっせーのせー！",
+      "準備OK！",
+      "Let's go!",
+      "Ready to roll!",
+      "Let's do this!"
+    ]
+  },
+  "fire-nya": {
+    "en": "Represents intense passion, overwhelming excitement, or a state of chaotic panic. Used when someone is deeply immersed in something or feeling emotionally overwhelmed.",
+    "ja": "激しい情熱や、内側から湧き上がるような高揚感、あるいはパニック状態を表します。何かに夢中になっている時や、感情が爆発しそうな時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高すぎる",
+      "テンション爆上がり",
+      "パニック状態",
+      "熱すぎる",
+      "感情が追いつかない",
+      "So hyped",
+      "I'm losing it",
+      "Pure passion"
+    ]
+  },
+  "first-penguin-nya": {
+    "en": "Meaning 'first penguin,' it is used to celebrate a fresh start or a brave new beginning.",
+    "ja": "「初めてのペンギン」を意味し、新しい環境への挑戦や、初々しいスタートを祝う場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いよいよスタート！",
+      "新しい挑戦！",
+      "初挑戦です！",
+      "はじめての体験",
+      "ワクワクする始まり",
+      "New beginning!",
+      "First step!",
+      "Let's start!"
+    ]
+  },
+  "flute-nya": {
+    "en": "Represents playing the flute. Used when enjoying music or in contexts related to musical performances.",
+    "hint": "フルートを吹く",
+    "ja": "フルートを演奏している様子を表します。音楽を楽しんでいる時や、演奏会などの場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "フルートを吹く",
+      "音楽の時間",
+      "演奏会へ行こう",
+      "素敵なメロディ",
+      "音楽を楽しもう",
+      "Playing the flute",
+      "Music time",
+      "Let's play music"
+    ]
+  },
+  "freeze-nya": {
+    "en": "Used to express freezing cold, being stunned into silence, or feeling paralyzed by shock. It can also represent a state of being mentally frozen.",
+    "ja": "凍りつくような寒さや、驚きで体が固まってしまった状況を表します。また、冷静さを失ってフリーズした状態にも使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "寒すぎて凍る",
+      "固まった",
+      "びっくりして動けない",
+      "完全にフリーズした",
+      "冷え切ってる"
+    ]
+  },
+  "fukurou-nya": {
+    "en": "A character in an owl costume, used to represent the night, wisdom, or to say 'good night'.",
+    "ja": "フクロウの姿をしたキャラクターで、夜や知恵、あるいは「おやすみ」の挨拶を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おやすみなさい",
+      "夜更かし中",
+      "賢い選択",
+      "フクロウみたいに夜型",
+      "ふくろうの格好",
+      "Good night",
+      "Night owl",
+      "So wise"
+    ]
+  },
+  "gattai-nya": {
+    "en": "Represents two things merging into one or snuggling closely together. Used to express unity between close friends or the fusion of two elements.",
+    "ja": "二つのものが一つに合体したり、仲良く寄り添ったりする様子を表します。親しい間柄での団結や、何かが融合する時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仲良し！",
+      "合体！",
+      "一心同体",
+      "最高のコンビ",
+      "ぴったりだね",
+      "Perfect match",
+      "Better together",
+      "Fusion!"
+    ]
+  },
+  "gerokowa-nya": {
+    "en": "Expresses extreme fear or being in a state of panic. Used when reacting to shocking or overwhelming news.",
+    "ja": "ものすごく怖がっている様子や、パニックに陥っている状況を表します。衝撃的なニュースを見た時などに使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うわあああ！",
+      "怖すぎる...",
+      "パニックだよ",
+      "ショックすぎる",
+      "どうしよう！",
+      "Oh my god!",
+      "I'm so scared!",
+      "Panic mode on!"
+    ]
+  },
+  "gessori-nya": {
+    "en": "Represents being 'gaunt' or 'haggard' due to extreme exhaustion. It is used when one feels completely drained of energy.",
+    "hint": "げっそり。疲れ果ててやつれた",
+    "ja": "「げっそり」とした様子、つまり極度の疲労ややつれた状態を表します。疲れ果てて気力が湧かない時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仕事が忙しすぎて、げっそりした",
+      "テスト前で、やつれた",
+      "寝不足で、げっそり...",
+      "I'm feeling so haggard.",
+      "Totally drained.",
+      "Feeling gaunt from work."
+    ]
+  },
+  "gohan-nya": {
+    "en": "Used to express eating enthusiastically or feeling satisfied and full after a meal.",
+    "ja": "食事を夢中で食べている様子や、お腹がいっぱいでおいしいと感じている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ごはんタイム！",
+      "おいしい！",
+      "お腹ぺこぺこ",
+      "もぐもぐ",
+      "最高のご飯",
+      "Yummy!",
+      "Time to eat!",
+      "So delicious!"
+    ]
+  },
+  "gohan-taberu-nya": {
+    "en": "Represents the happiness of eating a rice ball. Used when eating or after enjoying a delicious meal.",
+    "ja": "おにぎりを食べて幸せを感じている様子を表します。食事中や、美味しいものを食べた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お腹空いた！",
+      "これ美味しい！",
+      "幸せなランチタイム",
+      "いただきます！",
+      "ごちそうさまでした！",
+      "Yum!",
+      "Lunch time!",
+      "So delicious!"
+    ]
+  },
+  "good-nya": {
+    "en": "Used to express satisfaction, positive agreement, or to give a thumbs up to something.",
+    "ja": "何かに対して満足している様子や、肯定的な同意、褒める気持ちを表すときに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高！",
+      "いいね！",
+      "了解です！",
+      "完璧！",
+      "さすが！",
+      "Looks good!",
+      "Perfect!",
+      "Nice!"
+    ]
+  },
+  "gooon-nya": {
+    "en": "Represents ringing the temple bell on New Year's Eve, used to mark the end of the year or a solemn moment.",
+    "hint": "ゴーンと除夜の鐘をつく。大晦日",
+    "ja": "大晦日に除夜の鐘を鳴らす様子を表しており、一年の終わりや、静かに時が過ぎる様子を伝える際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ゴーンと除夜の鐘",
+      "除夜の鐘が響く",
+      "今年もあと少し",
+      "ゴーンと鳴らそう",
+      "静かな大晦日",
+      "Ring the bell",
+      "New Year's Eve bell",
+      "Goon goon"
+    ]
+  },
+  "goron-goron-nya": {
+    "en": "It depicts something rolling around, used when feeling relaxed or when restless and moving about.",
+    "ja": "ゴロゴロと転がっている様子を表しており、リラックスしている時や、落ち着かない気持ちで動き回っている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ゴロゴロしちゃう",
+      "落ち着かないな",
+      "のんびりタイム",
+      "転がりたい",
+      "あわあわしちゃう",
+      "Rolling around",
+      "Feeling restless",
+      "Lazy time"
+    ]
+  },
+  "gorua-nya": {
+    "en": "Represents shouting 'Gorua!' in a loud rage. Used when someone is extremely angry or acting aggressively.",
+    "hint": "ゴルァ！と怒鳴って怒る",
+    "ja": "「ゴルァ！」と大きな声で怒鳴り散らしている様子を表します。何かに激怒している時や、強気な態度を見せたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ゴルァ！って感じ",
+      "もう、ゴルァ！って叫びたい",
+      "めちゃくちゃ怒ってる",
+      "Gorua! I'm so mad!",
+      "Stop it, Gorua!",
+      "I'm about to shout 'Gorua!'"
+    ]
+  },
+  "gugigi-nya": {
+    "en": "Represents grinding one's teeth in anger or feeling intense stress. Used when someone is at their breaking point and extremely frustrated.",
+    "ja": "歯を食いしばって怒っている様子や、強いストレスを感じている状況を表します。我慢の限界に近い、非常にイライラした時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もう限界！",
+      "めちゃくちゃ腹立つ",
+      "イライラが止まらない",
+      "ぐぬぐぬ...",
+      "怒りのあまり震える",
+      "So frustrated!",
+      "I'm so mad!",
+      "Grrr..."
+    ]
+  },
+  "guiter-nya": {
+    "en": "Represents playing the guitar. Used when enjoying music or discussing musical performances.",
+    "hint": "ギターを弾く",
+    "ja": "ギターを弾いている様子を表します。音楽を楽しんでいる時や、演奏の話題が出た時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ギターを弾くよ",
+      "音楽の時間",
+      "セッションしよう",
+      "Let's play guitar",
+      "Music time",
+      "Guitar solo"
+    ]
+  },
+  "guruguru-nya": {
+    "en": "The swirling eyes represent confusion, dizziness, or intense excitement. It is used when someone is overwhelmed, disoriented, or feeling lightheaded.",
+    "ja": "目がぐるぐると回っており、混乱、混乱、あるいは非常に強い興奮や酔っ払った状態を表します。パニックになった時や、頭が真っ白になった時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "頭が真っ白！",
+      "混乱中...",
+      "目が回る〜",
+      "I'm so confused!",
+      "Dizzy...",
+      "My head is spinning!"
+    ]
+  },
+  "ha-nya": {
+    "en": "Used when surprised or startled. It represents a cat jumping up in surprise.",
+    "ja": "驚いた時や、何かにハッとした瞬間に使います。猫が飛び上がるような様子を表しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "びっくりした！",
+      "ハッとした",
+      "うわっ、驚いた",
+      "startle",
+      "What a surprise!",
+      "I'm startled"
+    ]
+  },
+  "hachi-nya": {
+    "en": "A hardworking character who loves honey. Use it to express sweetness or when someone is working diligently.",
+    "ja": "ハチミツが大好きな、働き者のキャラクターです。甘いものや、一生懸命に何かをしている様子を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "甘いもの食べたい！",
+      "お疲れ様！",
+      "頑張るぞー！",
+      "とっても甘い！",
+      "ハチミツ大好き！",
+      "Sweet treats!",
+      "Keep it up!",
+      "So sweet!"
+    ]
+  },
+  "hai-nya": {
+    "en": "Used when enthusiastically saying 'Yes!' or raising a hand to volunteer for something.",
+    "hint": "「はい！」と手を挙げる。返事、立候補、挙手",
+    "ja": "「はい！」と元気に返事をする時や、何かに対して手を挙げて立候補する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "はい！",
+      "私がやります！",
+      "了解です！",
+      "Yes, please!",
+      "I'm in!",
+      "Count me in!"
+    ]
+  },
+  "haniwa-nya": {
+    "en": "A character inspired by 'Haniwa', ancient Japanese terracotta funerary objects. It is used to express a sense of stillness or being a ceremonial offering.",
+    "ja": "日本の古墳時代に作られた「埴輪」をモチーフにしたキャラクターです。儀式や供え物として置かれる静かな佇まいを表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "埴輪みたいに動けない",
+      "埴輪状態",
+      "ただそこにいるだけ",
+      "静かに見守る",
+      "無表情な顔",
+      "Just standing here",
+      "Haniwa mode",
+      "Stillness"
+    ]
+  },
+  "haniwa-nya-noroi": {
+    "en": "Combining 'haniwa' (terracotta funerary figures) and 'noroi' (curse), this emoji is used for playful or ironic 'cursing' in a humorous way.",
+    "ja": "「埴輪」に「呪い」を組み合わせた名前で、不気味ながらもどこか愛嬌のある、呪い（のろい）をかけるような冗談を言う時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "呪い（のろい）をかけるよ",
+      "埴輪の呪い",
+      "もう、呪っちゃうぞ",
+      "呪い確定",
+      "埴輪のダンス",
+      "I'll curse you",
+      "Haniwa curse",
+      "Cursed"
+    ]
+  },
+  "haniwa-nya-purupuru": {
+    "en": "A clay-like character trembling with excitement or joy. It is used when hearing good news or feeling full of anticipation.",
+    "ja": "土偶のような質感のキャラクターが、ぷるぷると震えながら喜びや興奮を表しています。嬉しいニュースを聞いた時や、期待で胸がいっぱいな時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "わーい！",
+      "楽しみすぎる！",
+      "うれしすぎる！",
+      "ドキドキする！",
+      "I'm so excited!",
+      "Yay!",
+      "Can't wait!"
+    ]
+  },
+  "haniwa-nya-shousei": {
+    "en": "Represents 'flaming' or a situation that is 'on fire'. It is used to describe online controversy or a chaotic, heated situation.",
+    "hint": "焼成。埴輪を窯の火で焼く。炎上",
+    "ja": "「炎上」している状況や、物事が激しく燃え上がっている様子を表します。ネット上での批判や、パニック状態を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "完全に炎上してる",
+      "今、炎上中",
+      "まさに焼成状態",
+      "It's flaming",
+      "On fire!",
+      "Total chaos"
+    ]
+  },
+  "haniwa-nya-shutudo": {
+    "en": "Meaning 'excavation', it is used when something old or long-forgotten is suddenly discovered.",
+    "hint": "出土。埴輪が発掘された。古いものが見つかった",
+    "ja": "「出土」を意味し、古いものや忘れ去られていたものが、ふとした瞬間に見つかった時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ついに出土した！",
+      "お宝が出土！",
+      "これ、出土品かな？",
+      "Finally excavated!",
+      "An artifact discovered!",
+      "Found it!"
+    ]
+  },
+  "haniwa-nya-spin": {
+    "en": "Depicts a doll-like character spinning around. Used to express excitement or a lively, dizzying situation.",
+    "ja": "土偶のような形をしたキャラクターが、くるくると回転している様子を表しています。賑やかな場面や、テンションが上がっている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "目が回る！",
+      "テンション上がってきた！",
+      "ぐるぐる！",
+      "Spinning around!",
+      "So dizzy!",
+      "Feeling hyper!"
+    ]
+  },
+  "haniwa-nya-yatta": {
+    "en": "Combining 'Haniwa' (terracotta funerary figures) and 'Yatta!' (I did it!), this name represents the joy of achievement or a sense of triumphant, yet deadpan, celebration.",
+    "ja": "「埴輪（はにわ）」と「やったー！」を組み合わせた名前で、何かを成し遂げた時の喜びや、無表情ながらも全力で喜んでいる様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "大成功！",
+      "よっしゃー！",
+      "ついに達成！",
+      "最高な気分！",
+      "I did it!",
+      "Success!",
+      "Yay!"
+    ]
+  },
+  "hansei-nya": {
+    "en": "Expresses regret or reflection over a mistake. Used when feeling remorseful or thinking about what went wrong.",
+    "ja": "自分の失敗を悔やんだり、反省したりしている様子を表します。何かミスをした時や、後悔している時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "あー、やっちゃった",
+      "反省してます",
+      "後悔しかない",
+      "うわぁぁん",
+      "ミスったー",
+      "I messed up",
+      "So much regret",
+      "My bad"
+    ]
+  },
+  "happy-cat-nya": {
+    "en": "Expresses extreme happiness and pure joy. Used when receiving good news or feeling very excited.",
+    "ja": "とても幸せで、喜びが溢れ出している様子を表します。嬉しいニュースを聞いた時や、テンションが上がった時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "最高に幸せ！",
+      "嬉しすぎる！",
+      "やったー！",
+      "最高に幸せ！",
+      "嬉しすぎる！",
+      "Yay!",
+      "So happy!",
+      "I'm so excited!"
+    ]
+  },
+  "hare-nya": {
+    "en": "Used to represent sunny weather or a bright mood. It is suitable for sunny days or when you feel uplifted.",
+    "hint": "晴れ。天気が良い",
+    "ja": "晴天や明るい気分を表す際に使います。天気が良い日や、心がパッと明るくなった状況に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "今日は最高の晴れだね！",
+      "気分が晴れやか！",
+      "お天気晴れやか！",
+      "Sunny day!",
+      "Feeling sunny!",
+      "Clear skies!"
+    ]
+  },
+  "hate-hate-nya": {
+    "en": "Expresses confusion, bewilderment, or being puzzled. Used when you are unsure about something or don't understand a situation.",
+    "ja": "困惑や混乱、あるいは理解できない状況を表します。何かに対して疑問を感じたり、戸惑ったりした時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どういうこと？",
+      "え、何が起きたの？",
+      "意味がわからない",
+      "？？？",
+      "混乱中",
+      "What happened?",
+      "I'm confused",
+      "Wait, what?"
+    ]
+  },
+  "hate-nya": {
+    "en": "Expresses confusion, doubt, or curiosity. It is used when something is puzzling or when you don't quite understand a situation.",
+    "ja": "何か疑問を感じたり、困惑したりしている様子を表します。相手の言動が理解できない時や、不思議なことが起きた時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どういうこと？",
+      "え、そうなの？",
+      "？？？",
+      "何これ？",
+      "意味がわからない",
+      "What do you mean?",
+      "Wait, really?",
+      "Huh?"
+    ]
+  },
+  "hebi-nya": {
+    "en": "Used to represent a relaxed or laid-back state. It is suitable for expressing a sense of calm or slow, flowing movement.",
+    "ja": "ヘビのような形をした、のんびりとした様子を表す際に使われます。リラックスしている時や、ゆったりとした動きを表現する時に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "のんびりタイム",
+      "まったりしてる",
+      "うねうね",
+      "リラックス中",
+      "ゆるい感じ",
+      "Chilling",
+      "So relaxed",
+      "Slow vibes"
+    ]
+  },
+  "help-nya": {
+    "en": "Used when asking for help or when in a difficult situation. It expresses a sense of panic or distress.",
+    "ja": "助けを求めている時や、困った状況に陥った時に使います。パニックや焦りを感じている様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "助けて！",
+      "詰んだ...",
+      "どうしよう",
+      "パニック状態",
+      "SOS",
+      "Help me!",
+      "I'm stuck",
+      "SOS!"
+    ]
+  },
+  "hige-nya": {
+    "en": "Used to express humor, playfulness, or a slightly goofy and whimsical mood.",
+    "ja": "口ひげが生えたユニークな表情で、ユーモアや遊び心、あるいは少しおどけた様子を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "面白すぎる",
+      "おどけた顔",
+      "シュールな感じ",
+      "笑いをこらえる",
+      "変な感じ",
+      "So funny",
+      "Goofy vibes",
+      "LOL"
+    ]
+  },
+  "hikouki-nya": {
+    "en": "Used to express the excitement of going on a trip or the beginning of a journey by plane.",
+    "ja": "飛行機に乗ってどこかへ出かけるワクワク感や、旅の始まりを表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "旅行に行くぞ！",
+      "空の旅へ出発！",
+      "どこか遠くへ行きたいな",
+      "いってきます！",
+      "ワクワクが止まらない",
+      "Ready for takeoff!",
+      "Let's go on a trip!",
+      "Adventure awaits!"
+    ]
+  },
+  "hirameita-nya": {
+    "en": "Represents a sudden flash of inspiration or a new idea. Used when you have a 'eureka' moment or find a solution.",
+    "ja": "「ひらめいた！」という直感や、新しいアイデアが浮かんだ瞬間を表します。何かを思いついた時や、解決策が見つかった時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ひらめいた！",
+      "いいアイデアがある！",
+      "あ、分かった！",
+      "閃いた！",
+      "これだ！",
+      "I have an idea!",
+      "Eureka!",
+      "That's it!"
+    ]
+  },
+  "hituji-nya": {
+    "en": "Meaning 'sheep', it is used to represent a fluffy texture or a calm demeanor. It is suitable for when you are relaxing or spending a leisurely time.",
+    "ja": "羊を意味し、ふわふわした質感や穏やかな様子を表す際に使われます。リラックスしている時や、のんびりした時間を過ごしている時に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "羊のようにのんびりしたい",
+      "ふわふわな気分",
+      "メェ〜、おやすみ",
+      "I want to be as relaxed as a sheep",
+      "Feeling fluffy",
+      "Baaa, good night"
+    ]
+  },
+  "hiza-ni-ya-wo-ukete-simatte-nya": {
+    "en": "Used as an excuse to claim 'I took an arrow to the knee,' implying one was once a great warrior. It is used to humorously justify a failure or an awkward situation.",
+    "hint": "ゲームSkyrimの「膝に矢を受けてしまってな」。昔は現役だったという言い訳",
+    "ja": "「膝に矢を受けてしまってな」という、かつての武勇伝を語るための言い訳として使われます。何か失敗したり、不格好な状態になったりした時に、ユーモアを交えて正当化する場面で用いられます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "膝に矢を受けてしまってな",
+      "昔は現役だったんだ",
+      "ちょっとした言い訳",
+      "I took an arrow to the knee",
+      "Once a legend",
+      "Just an excuse"
+    ]
+  },
+  "ho-nya": {
+    "en": "Used when feeling relieved or taking a relaxing breath. It expresses a sense of being at ease and relaxed.",
+    "ja": "ホッと一息ついたり、安心感を得たりした時に使います。緊張が解けてリラックスしている様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ほっとした",
+      "リラックス中",
+      "安心したよ",
+      "一休みするね",
+      "やっと落ち着いた",
+      "Relieved",
+      "Feeling relaxed",
+      "Phew!"
+    ]
+  },
+  "hokkori-nya": {
+    "en": "Used to express a heartwarming feeling or a peaceful, cozy moment.",
+    "ja": "ほっこりするような温かい気持ちや、心が落ち着く穏やかな瞬間を表すときに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ほっこりした",
+      "心が温まる",
+      "のんびりタイム",
+      "heartwarming moment",
+      "so cozy",
+      "purr"
+    ]
+  },
+  "holiday-nya": {
+    "en": "Expresses a relaxed vacation mood or taking a break with a cold drink. Used during summer holidays or leisure time.",
+    "ja": "休暇中のリラックスした気分や、冷たい飲み物で一息ついている様子を表します。夏休みやレジャーの話題で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "夏休み最高！",
+      "お疲れ様！",
+      "のんびりタイム",
+      "暑いね〜",
+      "リフレッシュ中",
+      "Vacation mode",
+      "Chill vibes",
+      "Summer fun"
+    ]
+  },
+  "holiday-nya2": {
+    "en": "Expresses a relaxing holiday or a peaceful moment spent reading. Perfect for conveying a sense of calm and leisure.",
+    "ja": "リラックスした休日や、のんびりと読書を楽しんでいる穏やかな時間を表現します。ゆったりとした休息のひとときを伝える際に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "読書タイム",
+      "のんびり休日",
+      "自分へのご褒美",
+      "お休み中",
+      "至福のひととき",
+      "Reading time",
+      "Lazy Sunday",
+      "Relaxing mode"
+    ]
+  },
+  "holiday-nya3": {
+    "en": "Represents spending a relaxing winter holiday while eating a mandarin orange in a kotatsu.",
+    "hint": "こたつでみかん。家でのんびり過ごす冬の休日",
+    "ja": "こたつに入ってみかんを食べながら、冬の休日をのんびり過ごす様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "こたつでみかん",
+      "冬の休日を満喫",
+      "のんびりタイム",
+      "おうち時間最高",
+      "冬休みスタート",
+      "Relaxing in a kotatsu",
+      "Winter holiday vibes",
+      "Cozy time"
+    ]
+  },
+  "hospital-nya": {
+    "en": "Refers to a hospital or medical institution; used when discussing illness, visiting a doctor, or medical matters.",
+    "ja": "病院や医療機関を指し、体調不良や通院、または医療に関する話題の際に使用されます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "病院行ってくる",
+      "体調悪いかも",
+      "お大事に",
+      "今日は通院日",
+      "お医者さんに行こう",
+      "Going to the hospital",
+      "Feeling unwell",
+      "Get well soon"
+    ]
+  },
+  "hotcake-nya": {
+    "en": "Represents pouring pancake batter from a height into a pan to make them fluffy. Used when cooking goes well or when enjoying baking.",
+    "hint": "ホットケーキを焼く。高い所から生地を落とす",
+    "ja": "ホットケーキの生地をフライパンに高く落として、ふっくらと焼き上げる様子を表します。料理が上手くいく時や、お菓子作りを楽しんでいる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ホットケーキ焼こう！",
+      "生地を落とすのが楽しい",
+      "おいしく焼けた！",
+      "Pancake time!",
+      "Let's make pancakes!",
+      "Perfect pancake!"
+    ]
+  },
+  "hueta-nya": {
+    "en": "Used to express that something has 'increased' or 'multiplied', such as when two identical things appear or a number doubles.",
+    "hint": "増えた。分裂して数が増えた",
+    "ja": "「増えた」や「分裂した」ことを表し、同じものが2つ並んだ時や、数が倍増した時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仲間が増えた！",
+      "二人に分裂した",
+      "数が倍に増えた",
+      "doubleになった",
+      "huetaだ！",
+      "It doubled!",
+      "They multiplied!",
+      "Double trouble!"
+    ]
+  },
+  "hug-nya": {
+    "en": "Represents hugging each other, used to express affection, gratitude, or deep love.",
+    "ja": "抱きしめ合っている様子を表し、親愛の情や感謝、深い愛情を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大好きだよ",
+      "ぎゅーってして",
+      "いつもありがとう",
+      "I love you",
+      "Big hug",
+      "Hug me"
+    ]
+  },
+  "huhuhu-nya": {
+    "en": "Expresses a soft, mischievous chuckle and a sense of contentment. Used when something pleasant has happened or when feeling smugly satisfied.",
+    "ja": "「ふふふ」という笑い声と、満足げな表情を表現しています。何か嬉しいことがあった時や、余裕を感じさせる時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ふふふ、やった！",
+      "いい感じ",
+      "満足...",
+      "うれしいな",
+      "余裕だね",
+      "Hehe, yes!",
+      "So happy",
+      "Feeling good"
+    ]
+  },
   "hyoui-nya": {
     "en": "Represents being possessed or inhabited by something else, creating a mysterious or slightly eerie atmosphere. It can also describe being completely consumed or obsessed by something.",
     "hint": "憑依。霊などに取り憑かれている、何かが乗り移ったような状態",
@@ -13,6 +1678,542 @@
       "Possessed",
       "Totally possessed",
       "Something is inside me"
+    ]
+  },
+  "hyun-nya": {
+    "en": "Represents shaking one's head rapidly from side to side, as if saying 'hyun-hyun'. Used when feeling excited or highly enthusiastic about something.",
+    "hint": "ヒュンヒュンと首を左右に素早く振っている",
+    "ja": "「ヒュンヒュン」と首を左右に素早く振って、興奮したり嬉しかったりする様子を表します。何かに夢中になっている時や、テンションが上がった時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ヒュンヒュンしちゃう！",
+      "嬉しくてヒュンヒュンしてる",
+      "テンション上がってきた！",
+      "やったー！",
+      "最高すぎる",
+      "I'm so excited!",
+      "Hyun-hyun!",
+      "I can't stop!"
+    ]
+  },
+  "ichigo-nya": {
+    "en": "A character themed after a 'strawberry', used when talking about sweets or fruit.",
+    "ja": "名前の通り「いちご」をモチーフにしたキャラクターで、甘いものやフルーツが好きな時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いちご食べたい",
+      "甘いものが食べたい気分",
+      "いちごスイーツ",
+      "真っ赤ないちご",
+      "いちごパーティー",
+      "I want a strawberry",
+      "Sweet strawberry",
+      "Strawberry lover"
+    ]
+  },
+  "ie-nya": {
+    "en": "Used to express a sense of security, coziness, or the feeling of being at home.",
+    "ja": "家の中にいる様子を表し、安心感や居心地の良さ、あるいは「おうちに帰る」という状況を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おうちでゆっくり",
+      "帰宅！",
+      "落ち着く場所",
+      "のんびりタイム",
+      "ここが一番",
+      "Home sweet home",
+      "Cozy vibes",
+      "Back home"
+    ]
+  },
+  "ika-nya": {
+    "en": "A character based on a squid, used when talking about the ocean, aquariums, or seafood.",
+    "ja": "イカをモチーフにしたキャラクターで、海や水族館、あるいは海鮮料理の話題の際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "イカが食べたい",
+      "イカの塩辛",
+      "海へ行こう",
+      "イカが泳いでる",
+      "イカの刺身",
+      "I want to eat squid",
+      "Squid lover",
+      "Deep sea"
+    ]
+  },
+  "ikura-gunkan-osushi-nya": {
+    "en": "A character personifying 'ikura gunkan-maki' (salmon roe battleship roll), used when wanting to eat sushi or discussing Japanese cuisine.",
+    "ja": "いくら軍艦巻きを擬人化したキャラクターで、お寿司を食べたい時や和食の話題の時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いくら食べたい",
+      "今日のご飯はお寿司かな",
+      "いくら軍艦巻き、おいしそう",
+      "お寿司パーティーしよう",
+      "いくらたっぷり食べたいな",
+      "I want to eat ikura",
+      "Sushi time!",
+      "Let's have sushi"
+    ]
+  },
+  "inai-nya": {
+    "en": "Used to express absence, disappearance, or the feeling of someone having vanished.",
+    "ja": "存在が消えてしまったような、あるいはどこかへ行ってしまったような、不在や消失を表す際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どこ行ったの？",
+      "消えた...",
+      "いなくなっちゃった",
+      "どこにもいない",
+      "いなくなったよ",
+      "Where did they go?",
+      "Gone...",
+      "Vanished"
+    ]
+  },
+  "inosisi-nya": {
+    "en": "It depicts a character wearing a wild boar costume, used to express a sense of boisterous energy or a stubborn, 'boar-like' determination.",
+    "ja": "イノシシの着ぐるみを被った姿を表しており、猪（boar）のような強さや勢い、あるいは少しお転婆な様子を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "猪突猛進！",
+      "イノシシみたいに突っ込むよ",
+      "今日は猪（boar）な気分！",
+      "Let's charge like a boar!",
+      "Full boar mode!",
+      "Wild energy!"
+    ]
+  },
+  "inu-nya": {
+    "en": "This emoji depicts a character wearing a dog costume, holding a bone and looking happy. It is used when wanting to play or when craving something.",
+    "hint": "犬の着ぐるみ",
+    "ja": "犬の着ぐるみを着たキャラクターが、おもちゃの骨を手に持って喜んでいる様子を表します。遊びたい時や、何かを欲しがっている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おやつ、ちょうだい！",
+      "いっしょに遊ぼう！",
+      "骨がほしいな",
+      "Let's play!",
+      "I want a bone",
+      "Playtime!"
+    ]
+  },
+  "isogu-nya": {
+    "en": "Expresses a sense of urgency. Used when running late for an appointment or needing to finish a task quickly.",
+    "ja": "急いでいる様子を表します。待ち合わせに遅れそうな時や、作業を急いで終わらせたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "急いでる！",
+      "あとでね！",
+      "すぐ行く！",
+      "急いで！",
+      "準備中！",
+      "I'm in a hurry!",
+      "Coming!",
+      "Be right there!"
+    ]
+  },
+  "issue-mada-nai-nya": {
+    "en": "Indicates that there are no issues reported in a project yet. It is used to encourage contributors to create an issue when they find something.",
+    "hint": "GitHubなどのissueがまだない。issueを作ってほしい",
+    "ja": "GitHubなどのプロジェクトで、まだ解決すべき課題（issue）が登録されていない状態を指します。新しい課題を見つけたら、ぜひissueを作成してほしいという呼びかけとして使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "まだissueがないよ",
+      "issueを立ててね",
+      "issue作成のお願い",
+      "no issue yet",
+      "please create an issue",
+      "create an issue"
+    ]
+  },
+  "itabasami-nya": {
+    "en": "Used to express being caught in the middle of two conflicting sides or situations. It represents being stuck in a dilemma.",
+    "hint": "板挟み。両者の間に挟まれて困っている",
+    "ja": "二つの事柄や立場に挟まれて、どうすればよいか困っている状況を表します。板挟みになって身動きが取れない時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "板挟みで困った",
+      "板挟み状態",
+      "どっちも選べない",
+      "板挟みでパニック",
+      "挟まれて身動きがとれない",
+      "Caught in the middle",
+      "Stuck in a dilemma",
+      "In a bind"
+    ]
+  },
+  "itadakimasu-nya": {
+    "en": "Used to express the phrase 'itadakimasu' before a meal or the joy of eating. It is perfect for when food is ready or when you are enjoying a delicious meal.",
+    "ja": "食事を始める前の「いただきます」という挨拶や、美味しそうに食べる様子を表します。食事の準備ができた時や、食事を楽しむ場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いただきます！",
+      "おいしそう！",
+      "さあ、食べよう！",
+      "ごちそうさま！",
+      "お腹空いた！",
+      "Let's eat!",
+      "Yum!",
+      "Bon appétit!"
+    ]
+  },
+  "itsumo-sumanai-nya": {
+    "en": "Used to express a sense of 'I'm always sorry' or 'My apologies' in a bashful and apologetic way.",
+    "ja": "「いつもすみません」という謝罪の気持ちを、申し訳なさそうに、かつ愛嬌たっぷりに伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いつもすみません",
+      "ごめんね",
+      "申し訳ないです",
+      "すみません、またです",
+      "ごめん、またやっちゃった",
+      "I'm always sorry",
+      "Sorry about that",
+      "My apologies"
+    ]
+  },
+  "ittari-kitari-nya": {
+    "en": "Represents being restless, indecisive, or pacing back and forth. Used when waiting for something or feeling conflicted.",
+    "ja": "行ったり来たりして、落ち着かない様子や迷っている状態を表します。何かを待っている時や、考え込んでいる時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どうしようかな…",
+      "あっちこっち見ちゃってる",
+      "落ち着かないよ",
+      "迷い中",
+      "ソワソワしちゃう",
+      "I'm so indecisive",
+      "Pacing around",
+      "Can't settle down"
+    ]
+  },
+  "iwa-nyai-nya": {
+    "en": "Representing the 'speak no evil' monkey, it is used when keeping a secret or staying silent to avoid saying unnecessary things.",
+    "hint": "言わざる（三猿）。口を押さえて何も言わない",
+    "ja": "「言わざる」の三猿になぞらえ、秘密を守る時や、余計なことを言わずに黙っている状況を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "それは言わないよ",
+      "秘密だよ",
+      "黙って見てる",
+      "I won't say a word",
+      "Keep it a secret",
+      "🤐"
+    ]
+  },
+  "ji-nya": {
+    "en": "Used to represent peeking from a hiding spot or staring intently at someone.",
+    "hint": "じーっと見つめる。物陰からのぞく",
+    "ja": "物陰からじーっとこちらを覗き見ている様子や、相手をじっと見つめる様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "こっち見てる",
+      "じーっと見つめる",
+      "のぞき見",
+      "Staring at you",
+      "Peeking",
+      "Watching you"
+    ]
+  },
+  "jii-nya2": {
+    "en": "Represents staring intently, used when waiting for a reaction or eagerly wanting something.",
+    "ja": "じっと見つめる様子を表しており、相手の反応を待っている時や、何かを熱心に求めている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ねぇ、お願い",
+      "じーっ",
+      "こっち見て",
+      "ずっと待ってるよ",
+      "目が離せない",
+      "Look at me",
+      "Please?",
+      "Staring..."
+    ]
+  },
+  "jikan-nya": {
+    "en": "Used to indicate time, waiting for someone, or approaching a deadline.",
+    "ja": "時間を表す時計を持った姿から、待ち合わせや期限、時間の経過を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "あと少し！",
+      "時間だよ",
+      "待ち合わせの時間",
+      "もうすぐだね",
+      "時間切れ！",
+      "Time's up!",
+      "On time",
+      "Wait for me"
+    ]
+  },
+  "jiken-nya": {
+    "en": "Used to announce 'It's an emergency!' or 'There's an incident!'. It is used to report a problem or something surprising, acting as a police officer.",
+    "hint": "「事件です！」。警察官が無線で知らせる",
+    "ja": "「事件です！」と緊急事態を知らせる際に使います。何かトラブルや驚くべきことが起きた時に、警察官のキャラクターとして報告する場面で用いられます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "事件です！",
+      "大変なことが起きた！",
+      "緊急事態発生！",
+      "It's an emergency!",
+      "Incident reported!",
+      "🚨事件です！🚨"
+    ]
+  },
+  "jinrou-nya": {
+    "en": "Represents wearing a wolf costume, used to express pretending to be someone else, acting tough, or playing a role different from one's usual self.",
+    "ja": "狼の着ぐるみを被った姿を表しており、なりすましや、普段とは違う自分を演じている様子、あるいは少し強がっている様子を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "なりきり中",
+      "強がってるだけ",
+      "中身は別人",
+      "変身！",
+      "ふりをしてるだけ",
+      "Playing a role",
+      "Acting tough",
+      "In disguise"
+    ]
+  },
+  "jito-nya": {
+    "en": "Used to express suspicion, skepticism, or slight dissatisfaction. It is perfect for when you are staring someone down or observing a situation critically.",
+    "ja": "何かを疑っている時や、少し不満を感じている時の表情です。相手の言動をじっと見つめたり、様子を伺ったりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "本当かな？",
+      "怪しい...",
+      "うーん、どうだろう",
+      "じーっ",
+      "😒",
+      "Really?",
+      "Hmm...",
+      "Is that so?"
+    ]
+  },
+  "juutai-nya": {
+    "en": "Meaning 'traffic jam', it represents a situation where messages are piling up or a conversation is getting crowded.",
+    "ja": "「渋滞」を意味し、メッセージが大量に送られてきたり、やり取りが混雑している状況を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "返信が渋滞してる",
+      "通知が渋滞中",
+      "今、会話が渋滞してます",
+      "Traffic jam in the chat",
+      "Too many messages, traffic jam!",
+      "Chat is a traffic jam"
+    ]
+  },
+  "kahun-nya": {
+    "en": "Used to represent pollen drifting in the air or symptoms caused by hay fever.",
+    "hint": "花粉。花粉症、花粉が飛んでいる",
+    "ja": "花粉が舞い散る様子や、花粉症による症状を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "花粉がすごい",
+      "花粉症がひどい",
+      "花粉が舞っている",
+      "Pollen everywhere",
+      "Hay fever season",
+      "Pollen alert"
+    ]
+  },
+  "kaisan-nya": {
+    "en": "'kaisan' means 'dismissal' or 'disbandment,' used when a group disperses or an activity comes to an end.",
+    "ja": "「kaisan」は「解散」を意味し、集まっていたグループがバラバラになったり、イベントや活動が終わったりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "これで解散！",
+      "今日の活動はここまで、解散！",
+      "みんな、解散だよー",
+      "It's time to disband!",
+      "Let's disband!",
+      "Dismissed!"
+    ]
+  },
+  "kami-nya": {
+    "en": "Used to represent something divine or to express adoration and worship. It is perfect for celebrating extremely lucky events or something you find sublime.",
+    "ja": "神聖な存在や、何かを崇拝・称賛する際に使われます。非常に幸運な出来事や、尊いと感じるものに出会った時に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "尊すぎる",
+      "神がかってくる",
+      "拝むしかない",
+      "幸運を祈る",
+      "最高すぎる",
+      "Simply divine",
+      "Pure bliss",
+      "Blessed"
+    ]
+  },
+  "kaminari-nya": {
+    "en": "Represents shock, surprise, or panic. Used for sudden events or feeling struck by a bolt of lightning.",
+    "ja": "驚きや衝撃、あるいはパニック状態を表します。突然の出来事や、雷に打たれたような衝撃を受けた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "びっくりした！",
+      "衝撃的すぎる",
+      "パニックだよ",
+      "ええっ！？",
+      "頭が真っ白",
+      "What a shock!",
+      "I'm stunned",
+      "OMG!"
+    ]
+  },
+  "kamo-nya": {
+    "en": "A character wearing a duck onesie, used to express a relaxed mood or a comical situation.",
+    "hint": "鳥のカモ（鴨）の着ぐるみ",
+    "ja": "カモの着ぐるみを被ったキャラクターで、のんびりした様子やコミカルな状況を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "カモの着ぐるみ着たー",
+      "カモみたいにのんびりしたい",
+      "カモが鳴いてる",
+      "Duck onesie time",
+      "Just a duck",
+      "Quack quack"
+    ]
+  },
+  "kamon-nya": {
+    "en": "Used to say 'Come on!' or 'Here you go!' to encourage or welcome someone. It can also express a mischievous or playful mood.",
+    "ja": "「さあ、どうぞ！」と何かを勧めたり、相手を歓迎したりする時に使います。また、何かを企んでいるような、茶目っ気のある様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "さあ、どうぞ！",
+      "おいでよ！",
+      "さあ、やっちゃえ！",
+      "準備はいい？",
+      "さあ、いこう！",
+      "Come on!",
+      "Here you go!",
+      "Let's go!"
+    ]
+  },
+  "karai-nya": {
+    "en": "Represents the sensation of mouth burning from eating something spicy. Used when eating extremely spicy food or facing a stinging situation.",
+    "hint": "辛い。辛いものを食べて口がヒリヒリする",
+    "ja": "辛いものを食べて、口の中がヒリヒリして悶絶している様子を表します。激辛料理を食べた時や、刺激的な状況に直面した時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "激辛すぎて辛い！",
+      "口がヒリヒリする",
+      "辛いもの食べたい",
+      "Too spicy!",
+      "My mouth is burning",
+      "So spicy!"
+    ]
+  },
+  "kata-koru-nya": {
+    "en": "Represents stiffness or aches in the shoulders and body. Used when feeling fatigued or physically tense.",
+    "ja": "肩こりや体の凝りを感じて、体が重だるい様子を表します。疲れが溜まっている時や、リラックスしたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "肩がガチガチ",
+      "体が重い",
+      "疲れが取れない",
+      "肩こりがひどい",
+      "体がバキバキ"
+    ]
+  },
+  "kaze-tuyoi-nya": {
+    "en": "Represents being blown by strong winds, with squinting eyes and a body being pushed along. Used when it's windy or when feeling overwhelmed.",
+    "ja": "強風に吹かれて、目が細まり、体が流されているような状態を表します。風が強い時や、何かに圧倒されている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "風が強すぎる！",
+      "飛ばされそう",
+      "あわわわわ",
+      "強風注意",
+      "もうダメだー"
+    ]
+  },
+  "kegen-nya": {
+    "en": "Expresses doubt, suspicion, or uncertainty while carefully examining something. Used when something seems fishy or when you need to verify facts.",
+    "ja": "疑念や不安を感じ、何かを慎重に確認しようとしている様子を表します。不審な点を見つけた時や、事実を確かめたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "これ、本当かな？",
+      "怪しい...",
+      "確認させて",
+      "え、マジで？",
+      "ちょっと待って",
+      "Is this for real?",
+      "Wait, what?",
+      "Let me check."
+    ]
+  },
+  "kenkou-shindan-nya": {
+    "en": "Represents undergoing a medical checkup, used when discussing hospital visits or health monitoring.",
+    "ja": "健康診断を受ける様子を表しており、病院での検査や体調管理の話題で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "健康診断に行ってきた",
+      "定期検診の日",
+      "体調管理を頑張る",
+      "病院の待ち時間",
+      "検査の結果待ち",
+      "Time for a checkup",
+      "Medical exam day",
+      "Health monitoring"
+    ]
+  },
+  "kick-nya": {
+    "en": "Represents a powerful kicking motion or a sudden, energetic movement. Used when something strikes, bumps, or launches forward with force.",
+    "ja": "勢いよく後ろ足で蹴り上げるような、力強いアクションや驚きの動きを表します。何かにぶつかった時や、勢いよく飛び出す場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うわっ、びっくりした！",
+      "全力でいくぞ！",
+      "ドカン！",
+      "勢いよく！",
+      "やられたー！",
+      "Watch out!",
+      "Boom!",
+      "Kick it!"
+    ]
+  },
+  "kika-nyai-nya": {
+    "en": "Represents 'turning a deaf ear,' used when someone wants to ignore something or playfully avoid reality due to embarrassment.",
+    "ja": "「聞こえないふり」をする様子を表しており、あえて無視したい時や、照れ隠しで現実逃避したい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "聞こえないふり！",
+      "あえて無視！",
+      "もう知らない！",
+      "照れるから見ないで！",
+      "現実逃避中",
+      "I can't hear you!",
+      "Ignoring everything!",
+      "Not listening!"
+    ]
+  },
+  "kiku-nya": {
+    "en": "Expresses attentive listening or nodding in agreement. It is perfect for acknowledging what someone has said during a conversation.",
+    "ja": "相手の話を熱心に聞いている様子や、同意して頷いている様子を表します。会話の途中で相槌を打つ時に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "わかった！",
+      "なるほどね",
+      "うんうん",
+      "聞いてるよ",
+      "そうだね",
+      "I see!",
+      "Got it",
+      "Listening!"
+    ]
+  },
+  "kinoko-nya": {
+    "en": "A mushroom character used when talking about plants, nature, or the food 'mushroom'.",
+    "ja": "きのこのキャラクターで、植物や自然、あるいは料理の「きのこ」について話す時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "きのこパーティー",
+      "森のなかへ",
+      "きのこ料理が食べたい",
+      "きのこ、増えてきた",
+      "Mushroom lover",
+      "Forest vibes",
+      "Eat mushrooms"
     ]
   },
   "kiriri-nya": {
@@ -31,6 +2232,213 @@
       "Feeling confident!"
     ]
   },
+  "kitaeru-nya": {
+    "en": "Represents working out or strength training. Used when pushing oneself to the limit or encouraging someone to exercise.",
+    "ja": "トレーニングや筋トレに励む様子を表します。自分を追い込んで頑張っている時や、運動を促す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "筋トレ中",
+      "追い込み中",
+      "今日も頑張るぞ",
+      "筋肉痛がすごい",
+      "運動しなきゃ",
+      "Workout mode",
+      "Let's get fit",
+      "No pain no gain"
+    ]
+  },
+  "kitai-nya": {
+    "en": "Expresses strong longing, anticipation, or hopeful expectation. Used when praying for a good outcome or waiting for something exciting.",
+    "ja": "何かを強く願ったり、期待に胸を膨らませたりしている様子を表します。良い結果を祈る時や、ワクワクするのを待っている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どうかお願いします！",
+      "楽しみにしてるね",
+      "当たりますように",
+      "ドキドキする",
+      "祈るばかりです",
+      "Please, please!",
+      "I'm so excited!",
+      "Fingers crossed!"
+    ]
+  },
+  "kitakitakitakita-kitakitsune-nya": {
+    "en": "Used to express intense excitement or joy when something you've been waiting for finally arrives.",
+    "hint": "キターーー！（キタキツネとのダジャレ）。待っていたものが来た",
+    "ja": "待ち望んでいたものが現れた時に、喜びを爆発させて叫ぶ場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "キターーー！",
+      "ついに来た！",
+      "待ってました！",
+      "It's finally here!",
+      "I've been waiting for this!"
+    ]
+  },
+  "kito-nya": {
+    "en": "Used when making a prayer or a wish. It is suitable for expressing devotion or wishing for good luck.",
+    "ja": "祈りを捧げたり、願い事をしたりする時に使います。大切なことへの祈りや、幸運を祈る場面に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お願いがあります",
+      "どうか叶いますように",
+      "祈っています",
+      "幸運を祈って",
+      "神様、お願いします",
+      "Please make a wish",
+      "Praying for you",
+      "Fingers crossed"
+    ]
+  },
+  "kochira-nya": {
+    "en": "Used to indicate 'this way' or 'this one'. It is perfect for situations where a cat is pointing towards something or welcoming someone.",
+    "ja": "「こちら」は、何かを指し示したり、自分の方へ向けたりする時に使います。猫がこちらを向いて、何かを勧めているような場面にぴったりです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "こちらを見て！",
+      "これ、こちらだよ",
+      "こちらへどうぞ",
+      "こっちだよ！",
+      "こちらがおすすめ",
+      "Look at this!",
+      "This way, please",
+      "Check this out!"
+    ]
+  },
+  "komata-nya": {
+    "en": "Used to express confusion or awkwardness with a slightly clumsy expression. It is perfect for conveying a sense of being bewildered by unexpected situations.",
+    "ja": "困惑や気まずさを表す際に、少しぎこちない表情を添えて使います。予想外の出来事に戸惑っている様子を伝えるのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "え、どうしよう...",
+      "あわわ...",
+      "気まずい...",
+      "困ったなぁ",
+      "ええっ！？",
+      "Wait, what?",
+      "Oh no...",
+      "So awkward..."
+    ]
+  },
+  "koneru-nya": {
+    "en": "Represents the action of kneading dough for bread or noodles, or the process of preparing them.",
+    "hint": "生地をこねる。パンやうどん作り",
+    "ja": "パンや麺などの生地をこねる動作や、その準備をしている状況を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "生地をこねるのが楽しい",
+      "パン作り中",
+      "うどんをこねる",
+      "Kneading dough",
+      "Making bread",
+      "Time to knead"
+    ]
+  },
+  "kosame-nya": {
+    "en": "Represents being slightly wet or feeling a bit melancholy in a light drizzle. Used for rainy days or when feeling a little down.",
+    "ja": "小雨が降る中で、少し困ったような、あるいはしっとりと濡れている様子を表します。雨の日や、物事が少し憂鬱な時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "雨が降ってきた",
+      "ちょっと濡れちゃった",
+      "しっとりした気分",
+      "雨の日だね",
+      "うぅ、雨...",
+      "It's raining",
+      "Drizzling",
+      "Feeling blue"
+    ]
+  },
+  "kossori-nya": {
+    "en": "Used when plotting something secretly or sharing a private joke. It expresses a mischievous or sneaky smile.",
+    "ja": "こっそり何かを企んでいたり、内緒の話をしたりする時に使います。いたずらっぽく笑っている様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "内緒だよ",
+      "こっそり...",
+      "いたずら成功！",
+      "内緒の話があるの",
+      "こっそり見てるよ",
+      "Secretly...",
+      "Don't tell anyone!",
+      "Oops!"
+    ]
+  },
+  "kouji-nya": {
+    "en": "Represents working at a construction site, used to indicate being busy with tasks or being 'ready to work'.",
+    "ja": "建設現場で働く様子を表しており、作業中や「準備万端」であることを伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "作業中！",
+      "準備OK！",
+      "コツコツ頑張るぞ",
+      "現場に向かいます",
+      "建設中...",
+      "On duty!",
+      "Work in progress",
+      "Ready to build"
+    ]
+  },
+  "kuchibue-nya": {
+    "en": "Used to express a sense of accomplishment or a carefree, relaxed mood while whistling.",
+    "ja": "口笛を吹きながら、何かを達成した時や、のんびりとした気分を表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "のんびりタイム",
+      "余裕だね",
+      "最高な気分",
+      "ふらっとお出かけ",
+      "Feeling good",
+      "Easy peasy",
+      "Just chilling"
+    ]
+  },
+  "kuhuhu-nya": {
+    "en": "Represents giggling or stifling a laugh while being unable to contain one's amusement. Used when feeling bashful or mischievously happy.",
+    "ja": "くすくすと笑いながら、何かを堪えきれない様子や、嬉しくてたまらない様子を表します。照れ隠しや、いたずらっぽく笑う場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "くすくす笑っちゃう",
+      "あはは、もう！",
+      "ニヤニヤが止まらない",
+      "うふふ、内緒だよ",
+      "笑いをこらえる",
+      "giggle",
+      "hehe",
+      "pffft"
+    ]
+  },
+  "kuma-nya": {
+    "en": "A character wearing a bear onesie, used to express a desire to be pampered or a relaxed state.",
+    "ja": "クマの着ぐるみを着たキャラクターで、甘えたい時やリラックスしている様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "クマの着ぐるみになりたい",
+      "お昼寝したい",
+      "甘えたいな",
+      "のんびりタイム",
+      "おやすみなさい",
+      "I want to be a bear",
+      "Nap time",
+      "So cozy"
+    ]
+  },
+  "kumori-nya": {
+    "en": "Represents a cloudy, slightly gloomy, or calm mood. Used when feeling relaxed or a bit pensive.",
+    "ja": "曇り空のような、少しどんよりとした、あるいは落ち着いた気分を表します。リラックスしている時や、少し物憂げな表情の時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ふわふわして眠い",
+      "ちょっとどんより",
+      "のんびりタイム",
+      "落ち着く〜",
+      "ぼーっとしてる",
+      "Feeling cozy",
+      "So chill",
+      "Cloudy mood"
+    ]
+  },
   "kuro-bow-nya": {
     "en": "Used to express gratitude, apology, or a humble request by bowing deeply.",
     "hint": "黒いネコチャンのお辞儀（bow）。感謝、お願い、謝罪で頭を下げる",
@@ -45,6 +2453,3762 @@
       "Thank you so much!",
       "I'm so sorry...",
       "Please!"
+    ]
+  },
+  "kuro-juutai-nya": {
+    "en": "Represents a crowd of black cats, used to describe busy places or situations where things are congested.",
+    "hint": "黒いネコチャンの渋滞。混雑、行列",
+    "ja": "黒い猫たちが密集している様子を表し、人が多い場所や物事が滞っている状況で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "人が多すぎて渋滞中",
+      "行列がすごい",
+      "混雑してるね",
+      "パンクしそう",
+      "Too many people",
+      "Congested"
+    ]
+  },
+  "kuro_ng": {
+    "en": "It means 'NG' or 'no good', used to express refusal or prohibition.",
+    "hint": "NG。腕で×を作ってダメと伝える",
+    "ja": "「NG」や「ダメ」を意味し、何かを拒否したり禁止したりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "それはNGだよ",
+      "ダメ、ダメ！",
+      "今はNGです",
+      "No way!",
+      "That's a no-go",
+      "NGだよ"
+    ]
+  },
+  "kuro_ok": {
+    "en": "It means 'OK' and is used to express agreement or understanding by making a circle with the arms.",
+    "hint": "OK。腕で大きな丸を作って了解と伝える",
+    "ja": "「OK」を意味し、腕で丸を作って了解や同意を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "了解です！",
+      "OKだよ",
+      "わかった！",
+      "問題なし",
+      "了解、OK",
+      "Understood!",
+      "OK, got it",
+      "All good"
+    ]
+  },
+  "kusa-nya": {
+    "en": "Represents uncontrollable laughter or a hilarious situation, inspired by its grass-like appearance. It is used to express 'lol' or 'lmao' in online contexts.",
+    "ja": "草が生えたような見た目から、笑いが止まらない様子や、面白すぎる状況を表します。ネット上で「草（笑い）」を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "草生える",
+      "面白すぎる",
+      "笑いすぎて無理",
+      "これ草",
+      "爆笑"
+    ]
+  },
+  "kushami-nya": {
+    "en": "Represents sneezing with a runny nose. Used when someone has a cold or feels a tickle in their nose from an irritant.",
+    "ja": "くしゃみをして、鼻水が出ている様子を表します。風邪を引いた時や、何かに驚いて鼻がムズムズする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ハクション！",
+      "鼻がムズムズする",
+      "風邪ひいちゃった",
+      "🤧💦",
+      "あ、くしゃみが出そう",
+      "Achoo!",
+      "Bless you",
+      "I'm getting a cold"
+    ]
+  },
+  "kyapi-nya": {
+    "en": "Expresses a bright, energetic, or joyful mood. It is perfect for casual, upbeat conversations or showing a positive reaction.",
+    "ja": "明るく元気な様子や、何かを達成して喜んでいる様子を表します。親しい間柄での楽しい会話や、ポジティブな反応を返したい時に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "最高！",
+      "わーい！",
+      "楽しみ！",
+      "嬉しいな！",
+      "Yay!",
+      "So happy!",
+      "Woohoo!"
+    ]
+  },
+  "kyomu-nya": {
+    "en": "Represents a blank or expressionless state. Used when feeling empty, stunned, or simply spacing out.",
+    "ja": "無表情で虚無感を感じている様子を表します。感情が動かない時や、呆れた時、あるいは単にぼーっとしている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "無です",
+      "虚無...",
+      "思考停止中",
+      "😶",
+      "🫠",
+      "Empty inside",
+      "Blank stare",
+      "No thoughts"
+    ]
+  },
+  "kyomu-nya2": {
+    "en": "Expresses a blank or deadpan emotion, often used when feeling indifferent, unimpressed, or simply acting nonchalant.",
+    "ja": "無表情ながらもどこか愛嬌があり、呆れた時や感情が読めない状況、あるいは淡々と物事をこなす様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "無心でやってる",
+      "感情が死んでる",
+      "あ、そうなんだ",
+      "虚無...",
+      "平常心",
+      "I'm fine",
+      "Whatever",
+      "Blank stare"
+    ]
+  },
+  "kyukei-nya": {
+    "en": "Indicates taking a break. It is perfect for showing that you are relaxing or pausing from work or study.",
+    "ja": "休憩中であることを伝えます。仕事や勉強の合間に、一息ついている様子を表すのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "休憩中",
+      "一休みするね",
+      "お疲れ様でした",
+      "コーヒータイム",
+      "ちょっと休みます",
+      "Time for a break",
+      "Taking a rest",
+      "Coffee break"
+    ]
+  },
+  "kyun-desu-nya": {
+    "en": "Used to express a heart-fluttering feeling through a finger heart. Perfect for conveying affection or being moved by something.",
+    "hint": "キュンです。指ハートでときめきを伝える",
+    "ja": "指ハートで『キュン』とするようなときめきを伝える時に使います。相手に好意やときめきを伝えたい場面に最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "キュンです！",
+      "今の、キュンとした",
+      "あまりにキュンすぎる",
+      "Feeling so kyun!",
+      "That was so kyun!",
+      "Total kyun moment"
+    ]
+  },
+  "lemon-nya": {
+    "en": "Used when seeing something sour or to express a refreshing mood, inspired by its lemon-like appearance.",
+    "ja": "レモンを被ったような姿から、酸っぱいものを見た時や、爽やかな気分を表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "レモンが酸っぱい！",
+      "すっきりした気分",
+      "レモンみたいにフレッシュ",
+      "Sour lemon!",
+      "Feeling fresh",
+      "So refreshing!"
+    ]
+  },
+  "lgtm-nya": {
+    "en": "An abbreviation for 'Looks Good To Me,' used to approve a proposal or indicate that something is correct and ready to go.",
+    "ja": "「Looks Good To Me」の略称で、提案や修正案に対して「これでOK」「問題なし」と承認する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "これでOK！",
+      "問題なし！",
+      "バッチリです",
+      "承認します",
+      "完璧！",
+      "Looks good!",
+      "LGTM!",
+      "All good!"
+    ]
+  },
+  "lion-nya": {
+    "en": "This emoji depicts a lion character with its mouth open, looking surprised or shouting. It is used to express shock or a loud exclamation.",
+    "ja": "ライオンのキャラクターが、何かを驚いたり、口を開けて叫んだりしている様子を表します。驚いた時や、大きな声を出したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ライオンの咆哮！",
+      "えっ、ライオン！？",
+      "ライオンみたいに叫ぶ",
+      "Lion roar!",
+      "A big lion!",
+      "Look at that lion!"
+    ]
+  },
+  "love-nya": {
+    "en": "Expresses deep affection for someone or being so infatuated that your eyes turn into hearts. Used to convey that you 'love' something or someone.",
+    "ja": "相手への深い愛情や、何かに夢中になって目がハートになっている様子を表します。大好きだという気持ちを伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大好き！",
+      "愛してるよ",
+      "これ、loveしてる！",
+      "目がハートになっちゃう",
+      "もう、メロメロ！",
+      "I love you",
+      "In love with this",
+      "Love it!"
+    ]
+  },
+  "maccho-nya": {
+    "en": "Used to show off muscles or to express confidence and strength. It is also suitable for praising one's own or someone else's hard work.",
+    "hint": "マッチョ。筋肉を見せつける",
+    "ja": "筋肉を誇示したり、力強さや自信をアピールしたりする時に使います。自分や相手の頑張りを称える場面にも適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "マッチョすぎる！",
+      "筋肉がすごい",
+      "ナイスバルク！",
+      "Flexing my muscles!",
+      "So buff!",
+      "Look at these muscles!"
+    ]
+  },
+  "mada-nya": {
+    "en": "Used to ask 'Is it ready yet?' by tapping a bowl, expressing impatience or being hungry and unable to wait.",
+    "hint": "茶碗を箸で叩いて「まだー？」と催促する。待ちきれない",
+    "ja": "食事の準備が遅い時に、茶碗を叩いて「まだなの？」と催促する場面で使います。待ちきれない気持ちや、お腹が空いてソワソワしている様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "まだー？",
+      "早くして！",
+      "お腹空いたよ",
+      "Is it ready yet?",
+      "Hurry up!",
+      "I'm starving!"
+    ]
+  },
+  "magic-nya": {
+    "en": "Used when something surprising or magical happens, like pulling a bird out of a hat.",
+    "hint": "手品、マジックショー。帽子から鳥を出す",
+    "ja": "手品で帽子から鳥を出すような、驚きや不思議なことが起きた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "マジックみたい！",
+      "すごい、手品だ！",
+      "魔法がかかったみたい",
+      "Magic trick!",
+      "It's like magic!"
+    ]
+  },
+  "maguro-no-osushi-nya": {
+    "en": "Represents a character wearing a tuna sushi topping, used when enjoying delicious food or craving sushi.",
+    "ja": "マグロの握り寿司を被った姿を表しており、美味しいものを食べた時や、お寿司が食べたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お腹空いた！",
+      "美味しそう！",
+      "最高のご褒美",
+      "お寿司食べたい",
+      "ごちそうさま！",
+      "Yum!",
+      "Sushi time!",
+      "Delicious!"
+    ]
+  },
+  "maho-nya": {
+    "en": "Depicts a character in a witch costume, representing magic, spells, or something sparkling. It is used for celebrations or when something is magically resolved.",
+    "ja": "魔法使いの格好をした姿で、不思議な力や魔法、あるいは何かをキラキラと輝かせる様子を表します。お祝いや、何かを魔法のように解決した時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "魔法をかけるよ！",
+      "キラキラな魔法！",
+      "すごすぎる！",
+      "魔法みたい！",
+      "おめでとう！",
+      "Magical!",
+      "Pure magic!",
+      "Sparkle!"
+    ]
+  },
+  "mail-nya": {
+    "en": "Represents delivering a letter or message, used when sending important news or a reply.",
+    "ja": "手紙やメッセージを届ける様子を表しており、大切な連絡や返信を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お手紙です！",
+      "メッセージ届いたよ",
+      "返信お待ちしてます",
+      "大切な連絡です",
+      "ポストに入れておいたよ",
+      "Just for you!",
+      "Check your mail",
+      "Sending a message"
+    ]
+  },
+  "mame-nya": {
+    "en": "Used to represent something small and rounded like a bean. It is suitable for expressing being absorbed in something or being in a relaxed state.",
+    "ja": "豆のような丸みのある形から、小さくて愛らしい存在を表す際に使われます。何かに夢中になっている時や、のんびりしている様子を伝えるのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "豆粒みたいに小さい",
+      "もぐもぐ食べてる",
+      "まったりタイム",
+      "Tiny bean",
+      "Munching",
+      "Relaxing time"
+    ]
+  },
+  "manpuku-nya": {
+    "en": "Expresses a feeling of being full and satisfied. Used after a meal or when feeling content.",
+    "ja": "お腹がいっぱいでお幸せな様子を表します。食事の後や、満足感に浸っている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お腹いっぱい！",
+      "ごちそうさまでした",
+      "幸せすぎる",
+      "満腹です",
+      "あー、美味しかった",
+      "Full and happy",
+      "So satisfied",
+      "Food coma"
+    ]
+  },
+  "mask-nya": {
+    "en": "Represents wearing a mask for health precautions, preventing a cold, or being unwell.",
+    "ja": "マスクをしている様子から、風邪の予防や体調不良、または感染症対策をしている状況を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "マスクしなきゃ",
+      "風邪ひきそう",
+      "体調に気をつけて",
+      "予防接種した",
+      "マスク必須"
+    ]
+  },
+  "massage-nya": {
+    "en": "Used to show care or relaxation for someone. The cat's cuddling gesture adds a sense of gentle closeness.",
+    "ja": "「massage」は、相手を労わったり、リラックスさせたりする場面で使われます。猫が甘えるような仕草をしているため、優しく寄り添うニュアンスが含まれます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お疲れさま、マッサージしてあげる",
+      "ゆっくり休んでね",
+      "甘えさせて",
+      "マッサージが必要だね",
+      "Need a massage?",
+      "Relax and chill",
+      "Cuddle time"
+    ]
+  },
+  "maturi-nya": {
+    "en": "Used to express the lively atmosphere of Japanese summer festivals or celebrations. It conveys a sense of enjoyment during festive events.",
+    "ja": "日本の夏祭りや祭典の賑やかな雰囲気を表現する際に使われます。お祝い事やイベントを楽しんでいる様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お祭り気分！",
+      "夏祭りに行こう",
+      "最高に楽しい！",
+      "お祭りだー！",
+      "わいわい楽しもう",
+      "Festival vibes!",
+      "Let's celebrate!",
+      "Time for a festival!"
+    ]
+  },
+  "mawaru-nya": {
+    "en": "Represents spinning around, used when feeling dizzy, confused, or overly excited and restless.",
+    "ja": "くるくる回る様子を表しており、混乱している時や、テンションが上がって落ち着かない時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "目が回る！",
+      "パニック中",
+      "テンション爆上がり",
+      "混乱してる",
+      "落ち着かない！",
+      "I'm dizzy!",
+      "Spinning out of control!",
+      "So excited!"
+    ]
+  },
+  "mechanaki-nya": {
+    "en": "Expresses sadness or being overwhelmed with emotion. Used when crying from being moved or feeling sorrowful.",
+    "ja": "悲しみや感極まった様子を表します。感動して泣いている時や、切ない気持ちを伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うわぁぁん",
+      "泣ける",
+      "悲しすぎる",
+      "感動した",
+      "ぴえん",
+      "So sad",
+      "I'm crying",
+      "Too emotional"
+    ]
+  },
+  "medetai-nya": {
+    "en": "Used to celebrate auspicious occasions or express great joy. A very happy character combined with a celebratory sea bream.",
+    "ja": "お祝い事やめでたい状況、喜びを表現する時に使います。縁起の良い鯛と組み合わさった、とてもハッピーな表情のキャラクターです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おめでとう！",
+      "やったー！",
+      "最高にハッピー！",
+      "めでたい！",
+      "わーい！",
+      "Congratulations!",
+      "So happy!",
+      "Yay!"
+    ]
+  },
+  "medetai-tai-nya": {
+    "en": "Used to express joy or celebration during auspicious occasions.",
+    "ja": "お祝い事や縁起の良い場面で、喜びを表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おめでとう！",
+      "めでたい！",
+      "やったー！",
+      "最高！",
+      "ラッキー！",
+      "Congratulations!",
+      "So happy!",
+      "Lucky me!"
+    ]
+  },
+  "megane-nya": {
+    "en": "Represents a studious or serious look while wearing glasses. Used when observing something closely or focusing on studying.",
+    "ja": "眼鏡をかけて知的な、あるいは真剣な表情を浮かべている様子を表します。何かをじっくり観察したり、勉強したりしている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "なるほど、納得！",
+      "勉強中...",
+      "鋭い指摘だね",
+      "じっくり観察中",
+      "真剣な顔",
+      "I see!",
+      "Studying mode",
+      "So smart!"
+    ]
+  },
+  "mekara-uroko-nya": {
+    "en": "Used when having a sudden realization or a 'lightbulb moment' where something becomes clear. It expresses the feeling of discovering a new truth or gaining a fresh perspective.",
+    "hint": "目から鱗が落ちる。急に理解できた、新しい発見",
+    "ja": "「目から鱗が落ちる」ような、新しい発見や驚きの気づきがあった時に使います。物事の真実に気づいたり、視界が開けるような感覚を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "目から鱗が落ちた！",
+      "なるほど、そういうことか！",
+      "新しい発見だ！",
+      "A sudden realization!",
+      "Now I get it!",
+      "That's an eye-opener!"
+    ]
+  },
+  "melon-nya": {
+    "en": "A melon-shaped character used when talking about sweets or fruit. It is perfect for expressing a relaxed, mellow mood, much like a round melon.",
+    "ja": "メロンの形をしたキャラクターで、甘いものやフルーツが好きな時に使います。メロンのように丸みのある、のんびりとした気分を表現するのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "メロン、食べたいな",
+      "メロンみたいに丸い",
+      "甘いメロンが大好き",
+      "メロン気分でリラックス",
+      "メロンの香りがする"
+    ]
+  },
+  "melty-nya": {
+    "en": "Used when eating something sweet that melts in your mouth, or when you feel so happy that your heart feels like it's melting.",
+    "ja": "とろけるように甘いものや、幸せで心がとろけそうな時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "とろける...",
+      "甘いもの食べたい",
+      "幸せすぎて溶けそう",
+      "Melting...",
+      "So sweet",
+      "Sweet tooth"
+    ]
+  },
+  "memo-nya": {
+    "en": "Represents taking notes or recording information. Used when jotting down ideas or during study sessions.",
+    "ja": "メモを取ったり、何かを記録したりする様子を表します。アイデアを書き留める時や、学習中の場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "メモ完了！",
+      "忘れないようにメモメモ",
+      "勉強中...",
+      "アイデアを記録",
+      "書き留めておくね",
+      "Taking notes",
+      "Noted!",
+      "Writing it down"
+    ]
+  },
+  "merry-chri-nya2": {
+    "en": "Used to celebrate Christmas or express excitement for the festive winter season.",
+    "ja": "クリスマスツリーに扮した姿で、お祝いや冬の楽しい季節を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "メリークリスマス！",
+      "クリスマス楽しみ！",
+      "冬休みだー！",
+      "プレゼント待ってる！",
+      "わーい！",
+      "Merry Christmas!",
+      "Can't wait for Xmas!",
+      "Happy holidays!"
+    ]
+  },
+  "mesareta-nya": {
+    "en": "Used to express being overwhelmed by something so precious it feels heavenly, or feeling completely exhausted as if one's soul has left the body.",
+    "hint": "召された。魂が抜けて天に昇る。尊さや疲れで昇天",
+    "ja": "あまりの尊さや、疲れ果てて魂が抜けてしまったような状態を表します。昇天するほど感動した時や、限界を感じている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "尊すぎて昇天する",
+      "もう無理、召された",
+      "魂が抜けた",
+      "I'm ascending",
+      "So precious, I'm gone",
+      "Soul has left my body"
+    ]
+  },
+  "mi-nyai-nya": {
+    "en": "Represents the 'see no evil' pose, used when seeing something one shouldn't or pretending not to see something.",
+    "hint": "見ざる（三猿）。目を隠して見ないふり",
+    "ja": "「見ざる」のポーズで、見てはいけないものを見た時や、あえて見ないふりをする状況を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "見ないふり",
+      "見ちゃダメ",
+      "見ないよ",
+      "Don't look",
+      "See no evil"
+    ]
+  },
+  "mikan-nya": {
+    "en": "A character with tangerine colors, used when eating sweets or fruit, or to express a warm and cozy feeling.",
+    "ja": "みかんのような色合いのキャラクターで、甘いものや果物を食べている時や、ほっこりとした気分を伝えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "みかん食べたー！",
+      "甘いものが食べたい",
+      "オレンジ色で元気が出る",
+      "I want some tangerine!",
+      "Sweet things are the best",
+      "Orange vibes"
+    ]
+  },
+  "miru-nya": {
+    "en": "Represents looking closely at something or investigating. Used when feeling like a detective or when discovering something.",
+    "ja": "何かを詳しく調べたり、注意深く観察したりする様子を表します。探偵のような気分や、何かを見つけた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "これ、詳しく見せて！",
+      "調査中...",
+      "見つけた！",
+      "じっくり観察",
+      "何これ？",
+      "Take a closer look",
+      "Investigating...",
+      "I found it!"
+    ]
+  },
+  "mita-nya": {
+    "en": "Used when you have carefully checked or reviewed something. It is also suitable for reporting that a verification is complete.",
+    "hint": "見た。確認した、レビューした",
+    "ja": "何かを詳しく確認したり、内容をチェックしたりした時に使います。レビューや検証が終わった報告としても適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "内容を確認したよ",
+      "バッチリ見た！",
+      "レビュー完了",
+      "I checked it",
+      "Reviewed!",
+      "Confirmed"
+    ]
+  },
+  "miteru-nya": {
+    "en": "Represents observing something intently or closely. Used when investigating or checking details.",
+    "ja": "何かを熱心に、あるいはじっと観察している様子を表します。調査中や、詳細を確認している時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "じーっと見てる",
+      "調査中...",
+      "詳細を確認中",
+      "見逃さないよ",
+      "チェック中",
+      "Watching closely",
+      "Investigating...",
+      "Checking details"
+    ]
+  },
+  "momo-nya": {
+    "en": "A character themed after a 'peach', used to express sweetness, the spring season, or a gentle and calm mood.",
+    "ja": "「桃」をモチーフにしたキャラクターで、甘いものや春の季節、あるいは穏やかで優しい気持ちを伝えたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "桃色の気分",
+      "桃のように甘い時間",
+      "桃が食べたいな",
+      "ふわふわな桃色",
+      "桃色に染まる",
+      "Sweet peach vibes",
+      "Feeling peachy",
+      "Time for peach"
+    ]
+  },
+  "mosamosa-nya": {
+    "en": "Represents a fluffy creature, used when hugging something or enjoying a soft, fuzzy texture.",
+    "ja": "ふわふわした毛並みの生き物を表し、何かを抱きしめたり、もふもふした感触を楽しんだりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もふもふしたい",
+      "ぎゅーってしたい",
+      "ふわふわな時間",
+      "抱きしめたい",
+      "もふもふすぎる",
+      "I want to hug it",
+      "So fluffy",
+      "Fuzzy vibes"
+    ]
+  },
+  "mou-dounidemo-nare-nya": {
+    "en": "Expresses a sense of resignation, giving up, or a 'whatever happens, happens' attitude. It is used when things aren't going your way or when you've decided to just let go and see what happens.",
+    "ja": "「もうどうにでもなれ」という投げやりな気持ちや、諦め、あるいは開き直った状態を表します。何かがうまくいかない時や、結果を天に任せたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もうどうにでもなれ！",
+      "あきらめた...",
+      "もう知らん！",
+      "Whatever happens, happens.",
+      "I'm done trying.",
+      "Let it be."
+    ]
+  },
+  "mu-nya": {
+    "en": "Represents being idle, spacing out, or a state of nothingness. Used when relaxing or when your mind has gone blank.",
+    "ja": "何もしないで、ただぼーっとしている様子や、何も考えていない状態を表します。リラックスしている時や、思考が停止している時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ぼーっとしたい",
+      "何も考えられない",
+      "無の状態",
+      "ただの休息",
+      "思考停止中",
+      "Just chilling",
+      "Brain empty",
+      "Feeling blank"
+    ]
+  },
+  "mukiau-nya": {
+    "en": "Shows affection or empathy by facing each other. Used to express love to someone close or to show agreement.",
+    "ja": "互いに向き合い、親愛の情や共感を示しています。仲の良い相手への愛情表現や、同意を示す場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大好きだよ",
+      "わかるわかる",
+      "仲良し",
+      "ずっと一緒",
+      "共感しかない",
+      "Love you",
+      "I feel you",
+      "So sweet"
+    ]
+  },
+  "murabito-nya": {
+    "en": "A character dressed like an RPG villager, used to represent farming or daily manual labor.",
+    "hint": "村人。RPGの村人A",
+    "ja": "RPGに登場する村人のような格好をしたキャラクターで、農作業や日常的な作業をしている様子を表す際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "村人になりたい",
+      "のんびり村人ライフ",
+      "農作業中",
+      "村人Aです",
+      "今日は村人として働く",
+      "Life as a villager",
+      "Working like a villager",
+      "Just a villager"
+    ]
+  },
+  "murimurimurimurikatatsumuri-nya": {
+    "en": "Used to express 'It's impossible!' or when someone is feeling overwhelmed and panicking.",
+    "hint": "無理無理！（カタツムリとのダジャレ）。できない、絶対無理",
+    "ja": "「無理無理！」と、何かを断る時や、キャパオーバーでパニックになっている状況を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "無理無理！",
+      "もう無理、できない",
+      "パニックになりそう",
+      "It's impossible!",
+      "I can't do this anymore"
+    ]
+  },
+  "nadenade-nya": {
+    "en": "It represents the action of stroking, used when pampering someone or treating them with gentleness.",
+    "ja": "撫でる動作を表しており、相手を甘やかしたり、優しく接したりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "よしよし、撫でてあげる",
+      "甘えさせてあげたい",
+      "撫でてほしいな",
+      "ずっと撫でていたい",
+      "優しくしてね",
+      "Please stroke my head",
+      "I want to be pampered",
+      "Give me some strokes"
+    ]
+  },
+  "nagameru-nya": {
+    "en": "Represents gazing into the distance or daydreaming in a calm, dreamy manner. It is suitable for moments of quiet contemplation.",
+    "ja": "遠くをぼんやりと眺めたり、何かを夢見ているような、穏やかで空想的な様子を表します。ふとした瞬間の物思いにふける場面に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ぼーっとしてる",
+      "夢見心地",
+      "何を見ているのかな",
+      "ふとした瞬間",
+      "空想中",
+      "Daydreaming",
+      "Lost in thought",
+      "Staring into space"
+    ]
+  },
+  "nageta-nya": {
+    "en": "Represents throwing something away forcefully or tossing it aside. Used to express surprise or the act of rejecting something.",
+    "ja": "何かを勢いよく投げ飛ばす、あるいは「ポイッ」と放り出すような動作を表します。驚きや、何かを拒絶して投げ捨てる場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ポイッ！",
+      "投げ捨てた！",
+      "もう知らない！",
+      "あっち行って！",
+      "えいっ！",
+      "Toss it!",
+      "Get rid of it!",
+      "Bye bye!"
+    ]
+  },
+  "nageyari-nya": {
+    "en": "Used when feeling indifferent or giving up on something with a sense of 'whatever'.",
+    "hint": "投げやり（槍投げとのダジャレ）。もうどうでもいい",
+    "ja": "物事に対して投げやりな気持ちになった時や、どうでもいいと諦めた時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もう投げやりだよ",
+      "どうでもいいや",
+      "投げやりな気分",
+      "I'm so done",
+      "Whatever"
+    ]
+  },
+  "naisho-nya": {
+    "en": "Used when sharing a secret or hiding something. Perfect for playful, conspiratorial moments.",
+    "ja": "内緒の話をしたり、何かを隠したりする時に使います。いたずらっぽく秘密を守るような場面にぴったりです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "内緒だよ",
+      "秘密！",
+      "こっそり教えるね",
+      "内緒の話があるの",
+      "まだ言わないよ",
+      "Keep it a secret",
+      "Just between us",
+      "Shhh!"
+    ]
+  },
+  "nakayoshi-nya": {
+    "en": "Used to express closeness or a strong bond between close friends. Perfect for moments of shared joy.",
+    "ja": "仲睦まじい様子や、親しい友人との絆を表す際に使われます。喜びを分かち合う場面にも最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仲良し！",
+      "最高なコンビ",
+      "ずっと一緒だよ",
+      "大好き！",
+      "ピースフルな時間",
+      "Besties!",
+      "So happy together",
+      "Perfect duo"
+    ]
+  },
+  "naki-nya": {
+    "en": "Expresses sadness, wanting to cry, or being moved to tears. It is used when something upsetting happens or when someone is crying tears of joy.",
+    "ja": "悲しみや泣きたい気持ち、あるいは感動して涙を流している様子を表します。辛いことがあった時や、嬉し泣きをする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "悲しすぎる",
+      "泣きたい",
+      "感動した",
+      "うわぁぁん",
+      "ぴえん",
+      "So sad",
+      "I'm crying",
+      "Tears of joy"
+    ]
+  },
+  "namae-ha-mada-nai-nya": {
+    "en": "Represents being nameless or having no specific identity. It is used when introducing oneself without a name or to express a sense of mystery.",
+    "ja": "名前が決まっていない、あるいは何者でもない状態を表します。自己紹介の代わりに使ったり、正体不明な様子を表現したりする際に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "名前はまだない",
+      "何者でもない",
+      "正体不明",
+      "名無しです",
+      "まだ決まってません",
+      "Who am I?",
+      "No name yet",
+      "Anonymous"
+    ]
+  },
+  "nanimo-sitenainoni-kowareta-nya": {
+    "en": "Expresses a sense of irrational despair or confusion when something breaks or goes wrong despite doing nothing. Used when facing unexpected troubles.",
+    "ja": "何もしていないのに壊れてしまった、あるいは台無しになってしまったという、理不尽な絶望感や混乱を表します。予期せぬトラブルに見舞われた時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "なんでこうなった...",
+      "何もしてないのに！",
+      "もう無理、詰んだ",
+      "絶望しかない",
+      "パニック状態",
+      "Everything is ruined",
+      "Why is this happening?",
+      "I did nothing wrong!"
+    ]
+  },
+  "nanimo-sitenainoni-naotta-nya": {
+    "en": "Used when a bug is fixed for no apparent reason or when a situation improves without any action taken.",
+    "hint": "何もしていないのに直った。原因不明のまま不具合が解消した",
+    "ja": "原因不明のまま不具合が解消したときや、何もしなくても状況が好転したときに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "何もしていないのに直った！",
+      "なぜか直った",
+      "原因不明の解消",
+      "It fixed itself!",
+      "Fixed for no reason",
+      "Suddenly working"
+    ]
+  },
+  "naosu-nya": {
+    "en": "Given the name meaning repair, it is used when fixing something broken or solving a problem. It is also suitable for expressing a sense of accomplishment after finishing a task.",
+    "ja": "修理や修復を意味する名前から、壊れたものを直したり、問題を解決したりした時に使われます。作業が完了した時の達成感を表すのにも適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "修理完了！",
+      "直ったよ！",
+      "バッチリ解決！",
+      "お直し完了です",
+      "これで大丈夫！",
+      "Fixed it!",
+      "All repaired!",
+      "Problem solved!"
+    ]
+  },
+  "naruhodo-nya": {
+    "en": "Used to express deep understanding or agreement with what someone has said, like saying 'I see' or 'Exactly.'",
+    "ja": "相手の言ったことに対して「なるほど」「確かに」と深く納得したり、同意したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "なるほどね",
+      "確かに！",
+      "確かにそう思う",
+      "あー、なるほど",
+      "分かった！",
+      "I see",
+      "Exactly!",
+      "That makes sense"
+    ]
+  },
+  "nasi-nya": {
+    "en": "Used to convey a sweet and juicy image, inspired by the 'pear' fruit.",
+    "hint": "果物の梨",
+    "ja": "果物の「梨」をモチーフにした、甘くて瑞々しいイメージを伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "梨みたいに瑞々しい",
+      "梨を食べてる気分",
+      "梨のように甘い時間",
+      "Sweet as a pear",
+      "Juicy pear vibes",
+      "Pear-fect moment"
+    ]
+  },
+  "nasu-nya": {
+    "en": "A character shaped like an eggplant, used to express joy or being impressed by something.",
+    "ja": "なす（茄子）のキャラクターで、何かを嬉しく思ったり、感銘を受けたりした時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "なす、おいしそう！",
+      "なす、食べたいな",
+      "なす、大好き",
+      "Eggplant lover",
+      "Love eggplant",
+      "Yummy eggplant"
+    ]
+  },
+  "negitoro-gunkan-osushi-nya": {
+    "en": "A character inspired by 'negitoro-gunkan' (minced tuna roll). Use it when you want to eat sushi or when you are feeling hungry.",
+    "ja": "「ねぎとろ軍艦」をモチーフにした、笑顔のキャラクターです。お寿司を食べたい時や、食欲が湧いている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ねぎとろ軍艦食べたい！",
+      "今日のご飯はお寿司かな？",
+      "お腹空いたー！",
+      "お寿司パーティーしよう！",
+      "ねぎとろ最高！",
+      "I want negitoro-gunkan!",
+      "Sushi time!",
+      "Hungry!"
+    ]
+  },
+  "neko-nya": {
+    "en": "Represents a cat saying 'meow' and is used when wanting to act spoiled or express affection.",
+    "ja": "「にゃー」と鳴く猫の様子を表しており、甘えたい時や親愛の情を伝えたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "にゃー、遊んで！",
+      "甘えたい気分にゃ",
+      "にゃんとも嬉しい！",
+      "I want to cuddle.",
+      "Meow, play with me!",
+      "Feeling so nya-nya!"
+    ]
+  },
+  "neko-on-rails-nya": {
+    "en": "Used to represent the Ruby on Rails development environment or smooth development, as if running on tracks.",
+    "hint": "Ruby on Railsのもじり。線路の上にいる",
+    "ja": "Ruby on Railsの開発環境や、線路の上を走るようなスムーズな開発を表現する際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "Railsでの開発、順調に進行中！",
+      "線路の上を走るようにスムーズなデプロイ",
+      "今日もRailsで爆速コーディング",
+      "Smooth rails deployment",
+      "On rails!"
+    ]
+  },
+  "nemui-nya": {
+    "en": "Represents being drowsy, sleepy, or relaxing. Perfect for when you're taking a nap or winding down for bed.",
+    "ja": "眠くてウトウトしている様子や、リラックスしてまどろんでいる状態を表します。休憩中や、寝る前のリラックスタイムに最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "眠い...",
+      "おやすみなさい",
+      "まどろみ中",
+      "お昼寝タイム",
+      "もう寝るね",
+      "So sleepy",
+      "Time for a nap",
+      "Goodnight"
+    ]
+  },
+  "neru-nya": {
+    "en": "Used when feeling sleepy or getting ready for bed. Perfect for expressing rest or relaxation.",
+    "ja": "眠気に襲われている時や、寝る準備を始める時に使います。休息やリラックスを表現するのに最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おやすみなさい",
+      "眠い...",
+      "寝るね",
+      "お疲れ様でした",
+      "ぐっすり",
+      "Time to sleep",
+      "So sleepy",
+      "Good night"
+    ]
+  },
+  "nerunerunerune-nya": {
+    "en": "It represents the act of mixing or preparing something intensely, like making candy. It is used for magical brewing or when waiting for something to come together.",
+    "hint": "お菓子の「ねるねるねるね」。魔女が練っている",
+    "ja": "お菓子を練るような、何かを一生懸命に混ぜたり準備したりしている様子を表します。魔法の調合や、何かが出来上がるのを待つ場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ねるねるねるねしてる",
+      "魔法の薬を調合中",
+      "混ぜるのが大変！",
+      "Making magic",
+      "Mixing it up"
+    ]
+  },
+  "nesshou-nya": {
+    "en": "Represents passionate singing or being deeply absorbed in something exciting. Used during concerts, music-related moments, or when feeling high energy.",
+    "ja": "情熱的な歌唱や、何かに夢中になって盛り上がっている様子を表します。ライブや音楽、テンションが高い時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高に盛り上がってる！",
+      "歌いたい気分！",
+      "全力で楽しむぞ！",
+      "Let's rock!",
+      "Sing your heart out!",
+      "So hyped!"
+    ]
+  },
+  "netenai-nya": {
+    "en": "Represents being unable to sleep because you are looking at your smartphone in bed at night. Used when you are staying up late or feeling sleep-deprived.",
+    "hint": "寝てない。夜中に布団でスマホを見ている。夜更かし、寝不足",
+    "ja": "夜中に布団の中でスマホを見てしまい、寝るべきなのに寝られない状況を表します。夜更かしや寝不足を自覚している時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "寝てないよ",
+      "まだ寝てない",
+      "スマホ見てたら夜更かししちゃった",
+      "寝不足確定",
+      "明日起きれるかな",
+      "Not sleeping yet",
+      "Staying up late",
+      "Can't sleep"
+    ]
+  },
+  "netsu-nya": {
+    "en": "Represents having a fever or feeling overheated. Used when feeling unwell or suffering from heatstroke.",
+    "ja": "熱が出て、体が火照っている状態を表します。体調が悪い時や、熱中症の懸念がある時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "熱がある",
+      "体が熱い",
+      "風邪ひいたかも",
+      "熱中症に注意",
+      "体調最悪",
+      "I have a fever",
+      "Feeling hot",
+      "Under the weather"
+    ]
+  },
+  "nezumi-nya": {
+    "en": "Meaning 'mouse', it is used to represent eating something secretly or moving in a small, quick way.",
+    "ja": "「ねずみ」を意味し、何かをこっそり食べたり、小さく動いたりする様子を表す際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "チーズが食べたい",
+      "こっそり見守る",
+      "ちいさな足音",
+      "ねずみが逃げた！",
+      "むぎゅっとしたい",
+      "I want cheese",
+      "Squeak!",
+      "Tiny mouse"
+    ]
+  },
+  "ng-nya": {
+    "en": "Used to express refusal or to say 'no' or 'not allowed'. It depicts making an 'X' shape with the arms.",
+    "hint": "NG。腕で×を作ってダメと伝える",
+    "ja": "何かを拒否したり、ダメだと伝えたりする時に使います。腕で「×」を作っている様子を表しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "それはNGだよ",
+      "ダメ、ダメ！",
+      "今は無理です",
+      "NGです",
+      "×しちゃダメ",
+      "That's a no",
+      "No way",
+      "Not allowed"
+    ]
+  },
+  "nice-nya": {
+    "en": "Used to celebrate something great or to praise someone's actions. Perfect for expressing positive affirmation.",
+    "ja": "素晴らしい出来事や、相手の言動を褒める時に使います。ポジティブな肯定感を表す際に最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高！",
+      "さすが！",
+      "それな！",
+      "ナイス！",
+      "やったね！",
+      "That's awesome!",
+      "Good job!",
+      "So good!"
+    ]
+  },
+  "nigawarai-nya": {
+    "en": "Used to express a wry smile or a sense of awkwardness when trying to get through an uncomfortable situation.",
+    "ja": "苦笑いしながら、困った状況や気まずい場面をやり過ごそうとする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "あはは、困ったな...",
+      "やれやれ...",
+      "苦笑いしかない",
+      "あちゃー",
+      "とりあえず笑っておこう",
+      "Oops...",
+      "Well, this is awkward",
+      "Yikes"
+    ]
+  },
+  "nihonshu-nya": {
+    "en": "Represents enjoying sake; used when drinking, at parties, or to express a tipsy mood.",
+    "ja": "日本酒を嗜む様子を表しており、お酒を飲む時や宴会の席、あるいは酔っ払った気分を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "今夜は飲みましょう！",
+      "お疲れ様です！乾杯！",
+      "最高にいい気分",
+      "お酒が進む〜",
+      "宴会スタート！",
+      "Cheers!",
+      "Time to drink!",
+      "Feeling tipsy"
+    ]
+  },
+  "nikai-kara-megusuri-nya": {
+    "en": "Used to describe a situation that is frustratingly slow or indirect, where efforts don't seem to yield immediate results.",
+    "hint": "ことわざ「二階から目薬」。もどかしい、回りくどくて効果がない",
+    "ja": "物事がスムーズに進まず、もどかしい状況や、回りくどくて効果が感じられない時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "まさに二階から目薬だね",
+      "手続きが回りくどくてイライラする",
+      "もどかしい展開...",
+      "It's like eye drops from the second floor.",
+      "So indirect and frustrating.",
+      "It's taking forever."
+    ]
+  },
+  "niko-nya": {
+    "en": "'niko' refers to a beaming smile, used when feeling happy or wanting to show friendliness.",
+    "ja": "「niko」はにこにこと笑う様子を意味し、嬉しい時や親しみやすさを出したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "にこにこ",
+      "にこっと笑う",
+      "にこやかな表情",
+      "にこにこタイム",
+      "にこにこスマイル",
+      "smile always",
+      "big smile",
+      "keep smiling"
+    ]
+  },
+  "niwatori-nya": {
+    "en": "A chicken character used for morning greetings, expressing high energy, or scenes involving a 'cock-a-doodle-doo' crowing.",
+    "ja": "鶏のキャラクターで、朝の挨拶や元気な様子、あるいは「コケコッコー」と鳴くような賑やかな場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おはよう！",
+      "コケコッコー！",
+      "にわとりが来たよ",
+      "朝だよ！",
+      "元気いっぱい！",
+      "Good morning!",
+      "Cock-a-doodle-doo!",
+      "Wake up!"
+    ]
+  },
+  "niyari-nya": {
+    "en": "Expresses a mischievous or smug grin. Used when plotting something or feeling self-satisfied.",
+    "ja": "ニヤリと笑うような、いたずらっぽく満足げな表情を表します。何か企んでいる時や、得意げな気持ちを伝える時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ニヤリ",
+      "計画通り",
+      "うれしいな",
+      "いたずらっ子",
+      "得意げ",
+      "Mission accomplished",
+      "Hehe",
+      "Smug"
+    ]
+  },
+  "nobita-ashi-nya": {
+    "en": "Represents legs stretching out, used to express the sensation of stretching or being relaxed and elongated.",
+    "hint": "足がにゅーっと伸びる。nobita-nyaとつなげて使う",
+    "ja": "足がにゅーっと伸びる様子を表し、体が伸びるような感覚や、リラックスして体が伸びている状況に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "足がにゅーっと伸びる",
+      "体が伸びる〜",
+      "のびーっとする",
+      "足が長い！",
+      "ストレッチ中",
+      "Stretching out",
+      "Legs stretching",
+      "So long!"
+    ]
+  },
+  "nobita-nya": {
+    "en": "Used to express joy, welcome, or a sense of achievement, as if stretching one's body out in excitement.",
+    "hint": "体がにゅーっと伸びた",
+    "ja": "体がにゅーっと伸びたようなポーズで、喜びや歓迎、あるいは「やったー！」という達成感を表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "にゅーっと伸びる",
+      "わーい！",
+      "準備万端！",
+      "嬉しい！",
+      "Yay!",
+      "Stretch!",
+      "I'm so happy!"
+    ]
+  },
+  "nobita-tubo-nya": {
+    "en": "Represents a body stretching out with the tip tucked into a vase. Used to express stretching or being contained within something.",
+    "hint": "伸びた体の先が壺に入っている。nobita-nyaやnobita-ashi-nyaとつなげて使う端の部分",
+    "ja": "体がびよーんと伸びて、先が壺に収まっている様子を表します。体が伸びるような状況や、何かに収まっている状態を表現する際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "体が伸びる",
+      "壺の中にいる",
+      "びよーん",
+      "stretching out",
+      "in the vase",
+      "stretching body"
+    ]
+  },
+  "nyaan-nya": {
+    "en": "Represents crying loudly with a 'nyaan' sound. Used when feeling sad, overwhelmed, or in a painful situation.",
+    "hint": "にゃーんと泣く。悲しい、つらい",
+    "ja": "悲しみや辛さで「にゃーん」と泣きじゃくる様子を表します。辛い状況や、感極まって泣いてしまった時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "にゃーんって泣きたい",
+      "もう、にゃーんって感じ",
+      "辛すぎてにゃーん",
+      "I want to go 'nyaan'",
+      "Feeling so 'nyaan'",
+      "Just 'nyaan'..."
+    ]
+  },
+  "oblate-nya": {
+    "en": "Used when conveying something indirectly or softening a message, as if wrapping it in 'oblate'.",
+    "hint": "オブラートに包む。やんわり伝える、遠回しに言う",
+    "ja": "物事を直接的に表現せず、オブラートに包むようにやんわりと伝える際に使用します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "オブラートに包んで伝えてね",
+      "少しオブラートに包んだ言い方",
+      "角が立たないようにオブラートに包む",
+      "Please wrap it in oblate",
+      "Say it more indirectly",
+      "Softly, please"
+    ]
+  },
+  "oblate-nya2": {
+    "en": "Used when softening a difficult message or delivering news indirectly.",
+    "hint": "何かをオブラートに包んでいる。言いにくいことをやんわり伝える",
+    "ja": "言いにくいことをオブラートに包んで、やんわりと伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "オブラートに包んで伝えるね",
+      "角が立たないように言っておくよ",
+      "やんわり伝えておきます",
+      "Wrap it in an oblate",
+      "Softly say it",
+      "Deliver the news gently"
+    ]
+  },
+  "ocha-nya": {
+    "en": "Represents taking a break while enjoying a cup of tea. Used when relaxing or needing a moment of peace.",
+    "ja": "お茶を飲んで一息ついている様子を表します。休憩中や、ほっとしたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お茶タイム",
+      "ほっと一息",
+      "お茶を飲んで休憩",
+      "tea time",
+      "time for tea"
+    ]
+  },
+  "ocha-sinpai-nya": {
+    "en": "Represents feeling anxious or worried while sipping a warm drink. Used when trying to calm down or when deep in thought.",
+    "ja": "温かい飲み物を飲みながら、何かを心配したり不安に思ったりしている様子を表します。落ち着こうとしている時や、考え事をしている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "どうしよう...",
+      "ちょっと不安...",
+      "考え事中",
+      "落ち着いて...",
+      "胃が痛い...",
+      "I'm worried...",
+      "Thinking...",
+      "So anxious..."
+    ]
+  },
+  "ochita-nya": {
+    "en": "Represents being shocked or panicking, as if falling from above. Used when someone is overwhelmed by an unexpected situation.",
+    "ja": "驚きやパニックで、上から落ちてきたような衝撃を受けている様子を表します。予期せぬ事態に動揺した時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ええっ！？",
+      "やばい、落ちる！",
+      "衝撃的すぎる",
+      "パニック状態",
+      "想定外すぎる",
+      "Oh my god!",
+      "I'm panicking!",
+      "What just happened?"
+    ]
+  },
+  "odaijini-nya": {
+    "en": "Used to express concern for someone's well-being or to tell someone to take care of themselves.",
+    "ja": "相手の体調を気遣ったり、大切に扱ってほしい時、または「お大事に」と伝えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お大事にね",
+      "無理しないでね",
+      "ゆっくり休んでね",
+      "Take care",
+      "Get well soon",
+      "Rest well"
+    ]
+  },
+  "oitoku-nya": {
+    "en": "Used when setting something down gently or putting something aside for later.",
+    "hint": "置いとく。物をそっと置く。「それは置いといて」",
+    "ja": "何かをそっと置いたり、一旦保留にしておいたりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "とりあえず、ここに置いとくね",
+      "それは置いといて、こっちを見て",
+      "一旦、置いといておく",
+      "Just leave it there",
+      "Put it aside for now"
+    ]
+  },
+  "ok-nya": {
+    "en": "Used to express agreement or that everything is going well. It conveys a sense of calm satisfaction.",
+    "ja": "肯定的な同意や、すべてが順調であることを伝える時に使います。穏やかで満足している様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "了解です",
+      "オッケー！",
+      "問題なし",
+      "いい感じ",
+      "のんびりタイム",
+      "All good",
+      "OK!",
+      "Perfect"
+    ]
+  },
+  "ok-nya2": {
+    "en": "Expresses agreement or confirmation. Used to say 'OK' or to signal that something is ready.",
+    "ja": "了解やで！という肯定や同意を表します。何かを承諾したときや、準備ができたことを伝えるときに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "了解！",
+      "オッケー！",
+      "わかったよ",
+      "準備完了！",
+      "問題なし！",
+      "Got it!",
+      "All set!",
+      "OK!"
+    ]
+  },
+  "okane-byebye-nya": {
+    "en": "Represents the sadness of watching money fly away. Used when spending too much on shopping or facing unexpected expenses.",
+    "ja": "お金が飛んでいく様子を悲しみ、泣きじゃくっている状況を表します。買い物での使いすぎや、予想外の出費があった時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お金がなくなった...",
+      "給料日なのにすぐなくなる",
+      "使いすぎた...",
+      "財布が空っぽ",
+      "悲報：残高ゼロ",
+      "Money is gone...",
+      "RIP my wallet",
+      "So broke"
+    ]
+  },
+  "okita-nya": {
+    "en": "Derived from 'okita' (woke up), this emoji represents just having woken up. It is used for morning greetings or signaling the start of activities.",
+    "ja": "「okita」は「起きた」に由来し、眠りから覚めたばかりの様子を表します。朝の挨拶や、活動を開始する合図として使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おはよう、起きたよ",
+      "やっと起きた",
+      "今起きたところ",
+      "起きて！",
+      "起きたー！",
+      "I just woke up",
+      "Time to wake up",
+      "Woke up!"
+    ]
+  },
+  "oko-nya": {
+    "en": "Expresses anger, frustration, or a grumpy mood. It is used when something doesn't go your way or when feeling slightly annoyed.",
+    "ja": "怒りや不満、あるいは照れ隠しのイライラを表します。何か思い通りにいかない時や、少し機嫌が悪い時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もう！",
+      "むかむかする",
+      "ぷんぷん",
+      "全然ダメじゃん",
+      "ちょっと怒ってるよ",
+      "So annoying!",
+      "I'm so mad!",
+      "Grrr!"
+    ]
+  },
+  "okusuri-nya": {
+    "en": "Represents taking medicine when feeling unwell. Used to express sympathy or well-wishes when someone is sick or injured.",
+    "ja": "体調が悪い時に薬を飲んで、早く治そうとしている様子を表します。病気や怪我の際、お見舞いの気持ちを伝える時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お大事に",
+      "早く良くなってね",
+      "薬飲んで休んでね",
+      "お薬タイム",
+      "無理しないでね",
+      "Get well soon",
+      "Take your medicine",
+      "Feel better"
+    ]
+  },
+  "omoi-nya": {
+    "en": "Represents something extremely heavy, whether physical weight or a heavy emotional burden. It can also signify feeling overwhelmed or a tense atmosphere.",
+    "ja": "非常に重いものや、精神的な負担、あるいは圧倒的な状況を表します。物理的な重さだけでなく、気まずい空気やプレッシャーを感じる場面でも使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "重すぎる...",
+      "精神的にくる",
+      "プレッシャーがすごい",
+      "絶望的な重さ",
+      "心が重い",
+      "So heavy...",
+      "Too much pressure",
+      "Feeling overwhelmed"
+    ]
+  },
+  "onaka-suita-nya": {
+    "en": "Expresses feeling hungry or having a strong craving for food. Used when feeling famished or looking forward to a meal.",
+    "ja": "お腹が空いて力が出ない様子や、何かを食べたいという強い欲求を表します。空腹を感じている時や、食事の前の期待感を表すのに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お腹空いたー",
+      "何か食べたい",
+      "お腹ぺこぺこ",
+      "ランチ行こう",
+      "空腹すぎる",
+      "I'm starving",
+      "Hungry!",
+      "Time to eat"
+    ]
+  },
+  "onashasu-nya": {
+    "en": "A casual, slangy way of saying 'please' or 'thanks,' used when asking for a favor or greeting someone lightly.",
+    "hint": "「おなしゃす」。「お願いします」をくだけて言った言葉",
+    "ja": "「お願いします」を崩した表現で、何かを頼み事する時や、軽く挨拶をする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おなしゃす！",
+      "これ、おなしゃす。",
+      "よろしくおなしゃす",
+      "おなしゃす、お願いします",
+      "とりあえず、おなしゃす",
+      "Please!",
+      "Can you do this for me?",
+      "Thanks in advance!"
+    ]
+  },
+  "oni-nya": {
+    "en": "Represents a mischievous and playful mood with small horns. Used for lively celebrations or when feeling a bit feisty.",
+    "ja": "鬼の角を持つ姿で、いたずらっぽく楽しげな様子を表します。賑やかなパーティーや、少し強気な態度を表現したい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "いたずらしたい気分！",
+      "テンション上がってきた！",
+      "強気で行くよ！",
+      "Party time!",
+      "Feeling mischievous!",
+      "Let's go wild!"
+    ]
+  },
+  "onsen-nya": {
+    "en": "Represents relaxing in a hot spring. Used when someone is taking a bath or wants to unwind.",
+    "ja": "温泉に浸かってリラックスしている様子を表します。お風呂上がりや、のんびり過ごしたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "温泉に入りたい",
+      "お風呂でリラックス",
+      "極楽極楽",
+      "I want to soak in an onsen",
+      "Relaxing in the hot spring",
+      "Time to unwind"
+    ]
+  },
+  "ooame-nya": {
+    "en": "Represents being caught in heavy rain. Used to express a gloomy weather or being stuck indoors.",
+    "ja": "激しい雨に降られている様子を表します。憂鬱な天気や、外に出られない状況を伝える際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大雨だ...",
+      "雨がすごすぎる",
+      "外に出られない",
+      "テンション下がる",
+      "傘が役に立たない",
+      "Heavy rain...",
+      "Stuck indoors",
+      "So much rain"
+    ]
+  },
+  "orz-nya": {
+    "en": "Represents despair, disappointment, or being completely exhausted. It is used when something goes wrong and you feel like collapsing.",
+    "ja": "絶望や落胆、あるいは疲れ果てて動けない様子を表します。何かがうまくいかなかった時に、地面にへたり込むようなニュアンスで使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もう無理...",
+      "絶望した",
+      "疲れ果てた",
+      "終わった...",
+      "立ち直れない",
+      "I'm done.",
+      "So tired.",
+      "I give up."
+    ]
+  },
+  "osirase-nya": {
+    "en": "Used when you want to announce something loudly or grab someone's attention. Perfect for lively announcements or emphasizing a message.",
+    "ja": "何かを大声で知らせたり、注目を集めたりしたい時に使います。賑やかな発表や、強調したいメッセージを伝える場面に最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "注目！",
+      "お知らせです！",
+      "聞いて聞いて！",
+      "大ニュース！",
+      "拡散希望！",
+      "Attention!",
+      "Listen up!",
+      "Big news!"
+    ]
+  },
+  "osora-kirei-nya": {
+    "en": "Used to express a bright, clear, and refreshing mood, similar to a cloudless blue sky. It is perfect for conveying a sense of happiness or peace of mind.",
+    "ja": "澄み渡った青空のように、晴れやかで清々しい気持ちを表す時に使います。気分がとても良い時や、心が落ち着いている状態を伝えるのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高な気分！",
+      "心が晴れた",
+      "スッキリした！",
+      "清々しい朝だね",
+      "穏やかな時間",
+      "Feeling refreshed!",
+      "So peaceful.",
+      "Clear mind."
+    ]
+  },
+  "ota-gei-nya": {
+    "en": "Represents enthusiastic cheering for an idol or being extremely hyped up. Used to convey excitement during live performances or events.",
+    "ja": "アイドルへの熱狂的な応援や、全力で盛り上がっている様子を表します。ライブやイベントでの高揚感を伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "全力で応援中！",
+      "最高に盛り上がってる！",
+      "推しが尊い...",
+      "テンション爆上げ！",
+      "コール準備OK！",
+      "Let's goooo!",
+      "So hyped!",
+      "Full power cheering!"
+    ]
+  },
+  "otodoke-nya": {
+    "en": "Used to represent delivering a package, or when something has been shipped or is expected to arrive.",
+    "ja": "荷物を届けてくれる様子を表し、何かを発送した時や、注文したものが届くのを待っている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "発送完了！",
+      "届くまで待っててね",
+      "お待たせしました！",
+      "注文したよ",
+      "すぐ届くよ",
+      "Shipped!",
+      "Coming soon",
+      "On its way"
+    ]
+  },
+  "ouen-nya": {
+    "en": "Represents cheering or supporting someone, used to encourage, motivate, or celebrate a success.",
+    "ja": "応援している様子を表しており、誰かを励ましたり、元気づけたり、成功を祝ったりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "頑張って！",
+      "応援してるよ！",
+      "やったー！",
+      "全力で応援！",
+      "ファイト！",
+      "Go for it!",
+      "You can do it!",
+      "Cheer up!"
+    ]
+  },
+  "ouen-nya2": {
+    "en": "A spirited and energetic figure wearing cheering gear. Use it when you want to encourage someone or show enthusiastic support.",
+    "ja": "応援グッズを身にまとった、エネルギッシュで前向きな姿です。誰かを励ましたい時や、全力で応援したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "全力で応援してるよ！",
+      "頑張って！",
+      "いけいけー！",
+      "ファイト！",
+      "応援してるよ！",
+      "Go for it!",
+      "You can do it!",
+      "Cheer up!"
+    ]
+  },
+  "paaan-nya": {
+    "en": "Used to express joy during celebrations or parties. It is perfect for creating a festive atmosphere to congratulate someone.",
+    "ja": "お祝いやパーティーの喜びを表現する時に使います。華やかな雰囲気で、何かを祝福する場面にぴったりです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おめでとう！",
+      "パーティーの時間だ！",
+      "やったー！",
+      "お祝いしよう！",
+      "最高な気分！",
+      "Congratulations!",
+      "Party time!",
+      "Yay!"
+    ]
+  },
+  "panda-nya": {
+    "en": "A character wearing a panda onesie, used to express a relaxed or chill mood.",
+    "ja": "パンダの着ぐるみを着たキャラクターで、のんびりとした様子やリラックスしている様子を表す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "パンダに会いたい",
+      "パンダみたいにのんびりしたい",
+      "パンダの着ぐるみ着て寝たい",
+      "パンダのぬいぐるみ欲しい",
+      "I want to be a panda",
+      "Panda mode on",
+      "Just a panda"
+    ]
+  },
+  "patari-nya": {
+    "en": "Represents relaxing or lying down, used when resting or enjoying a peaceful moment.",
+    "ja": "リラックスして横たわっている様子を表し、休息中やのんびりした時間を過ごしている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おやすみ",
+      "のんびりタイム",
+      "充電中",
+      "リラックス中",
+      "お昼寝タイム",
+      "Time to rest",
+      "Relaxing mode",
+      "Nap time"
+    ]
+  },
+  "patch-nya": {
+    "en": "Used when applying a bandage or treating a wound, to show care for someone or to encourage oneself.",
+    "hint": "絆創膏を貼る。けがの手当て",
+    "ja": "怪我の手当てをしたり、絆創膏を貼ったりする場面で、相手をいたわったり自分を励ましたりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "絆創膏を貼って治そう",
+      "痛いの痛いの飛んでいけ",
+      "手当てが必要だね",
+      "Apply a bandage",
+      "Get well soon",
+      "Need a patch"
+    ]
+  },
+  "peace-nya": {
+    "en": "Used to express joy or peace with a victory sign. Perfect for greetings when feeling cheerful or when things go well.",
+    "ja": "ピースサインをして喜びや平和を表現する時に使います。明るい気持ちや、物事が上手くいった時の挨拶に最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "ピース！",
+      "最高！",
+      "お疲れ様！",
+      "嬉しいな！",
+      "Yay!",
+      "Peace!",
+      "So happy!"
+    ]
+  },
+  "piano-nya": {
+    "en": "Represents playing the piano, used when enjoying music or discussing a performance.",
+    "ja": "ピアノを弾いている様子を表し、音楽を楽しんでいる時や演奏の話題の際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ピアノを弾く",
+      "音楽の時間",
+      "ピアノの練習中",
+      "演奏会",
+      "メロディが流れる",
+      "playing piano",
+      "music time",
+      "piano practice"
+    ]
+  },
+  "pien-nya": {
+    "en": "Used to express sadness or a sense of being overwhelmed, often when wanting to ask for something with teary eyes.",
+    "hint": "ぴえん。うるうるした目で泣きそう",
+    "ja": "悲しいときや、何かをお願いしたいときに、うるうるした瞳で「ぴえん」と泣き出しそうな様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ぴえん",
+      "泣きそう...",
+      "お願い、これ買って",
+      "悲しすぎる",
+      "ショックだよ",
+      "Pien",
+      "So sad",
+      "Please!"
+    ]
+  },
+  "pii-nya": {
+    "en": "Used to signal a whistle blow, such as giving a warning, calling a group together, or indicating a foul.",
+    "hint": "ピーッと笛を吹く。注意、反則、集合の合図",
+    "ja": "「ピーッ！」と笛を吹いて、注意喚起や集合、あるいは反則を知らせる際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ピーッ！集合！",
+      "それは反則だよ！",
+      "笛を吹いて注意！",
+      "Whistle blow!",
+      "That's a foul!",
+      "Time to gather!"
+    ]
+  },
+  "pineapple-nya": {
+    "en": "Used when you want to evoke a tropical vibe or express a sense of island life. It is perfect for adding a bright and energetic mood to a conversation.",
+    "ja": "南国の気分を味わいたい時や、トロピカルな雰囲気を出したい時に使います。明るく元気な印象を与えたい場面にぴったりです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "パイナップル食べたい！",
+      "南国気分でいこう！",
+      "トロピカルな夏だね",
+      "甘いものが食べたいな",
+      "夏休みが待ち遠しい！",
+      "I want a pineapple!",
+      "Tropical vibes only",
+      "Summer is coming"
+    ]
+  },
+  "pizza-nya": {
+    "en": "Represents the happiness of eating pizza. Used when enjoying a meal or expressing joy after eating something delicious.",
+    "ja": "ピザを食べている幸せな様子を表します。食事中や、美味しいものを食べた時の喜びを伝える際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ピザ最高！",
+      "お腹空いた〜",
+      "至福の時間",
+      "ランチタイム",
+      "美味しすぎる",
+      "Pizza time!",
+      "Yum!",
+      "Pizza lover"
+    ]
+  },
+  "pokan-nya": {
+    "en": "Expresses shock or being stunned. Used when someone is left speechless or dazed by something unexpected.",
+    "ja": "驚きや呆然とした様子を表します。予想外の出来事に、ぽかんと口を開けて固まっている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "えっ、マジで？",
+      "絶句した...",
+      "ぽかんとしちゃった",
+      "What?!",
+      "I'm speechless.",
+      "Wait, what?"
+    ]
+  },
+  "pool-nya": {
+    "en": "Represents enjoying playing in the water. Used when talking about summer vacation, swimming pools, or the beach.",
+    "ja": "水遊びを楽しんでいる様子を表します。夏休みやプール、海などのレジャーの話題で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "プールに行こう！",
+      "夏が来た！",
+      "水遊び最高",
+      "暑いね",
+      "夏休み中",
+      "Pool time!",
+      "Summer vibes",
+      "Splish splash"
+    ]
+  },
+  "pray-nya": {
+    "en": "Represents praying, making a wish, or covering one's face due to embarrassment or overwhelming emotion. Used when making a heartfelt wish or feeling overwhelmed by something precious.",
+    "ja": "祈りを捧げたり、何かを強く願ったり、あるいは恥ずかしさや感動で顔を覆っている様子を表します。大切な願い事がある時や、あまりの尊さに悶絶している時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お願い、叶いますように！",
+      "尊すぎて無理...",
+      "恥ずかしいよ〜",
+      "Please let it happen!",
+      "So precious...",
+      "I'm so embarrassed!"
+    ]
+  },
+  "presen-nya": {
+    "en": "Used to indicate agreement or a positive response during a presentation or announcement. It is perfect for confidently saying, \"Exactly!\" or \"Yes!\"",
+    "ja": "プレゼンテーションや発表の場面で、肯定的な返答や同意を示す際に使用します。自信を持って「その通り！」と伝えたい時に適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "了解です！",
+      "その通り！",
+      "バッチリです",
+      "異議なし！",
+      "OKです！",
+      "Exactly!",
+      "That's right!",
+      "Perfect!"
+    ]
+  },
+  "present-nya": {
+    "en": "Used when giving a gift or celebrating something. Perfect for expressing joy or gratitude for a present.",
+    "ja": "プレゼントを渡す時や、何かお祝いしたい時に使います。贈り物への喜びや感謝を表現するのに最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "プレゼントだよ！",
+      "おめでとう！",
+      "これ、あげる！",
+      "特別な贈り物",
+      "感謝の気持ちを込めて",
+      "A gift for you!",
+      "Happy celebration!",
+      "Special present!"
+    ]
+  },
+  "puka-puka-nya": {
+    "en": "Represents floating on the water's surface, used to express a relaxed state or drifting peacefully in a calm situation.",
+    "ja": "水面にぷかぷかと浮かんでいる様子を表し、のんびりとした休息や、何かに身を任せてリラックスしている状況で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ぷかぷか中",
+      "のんびりタイム",
+      "ぷかぷか浮いてる",
+      "float",
+      "puka-puka",
+      "just floating"
+    ]
+  },
+  "punch-nya": {
+    "en": "Represents a powerful punching motion, used when doing something with great energy or making a firm resolution.",
+    "ja": "パンチを繰り出すような力強い動きを表し、何かを勢いよく行ったり、決意を固めたりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "よし、やるぞ！",
+      "全力で行くよ！",
+      "決まった！",
+      "準備万端！",
+      "いっせい、かかれ！",
+      "Let's do this!",
+      "Full power!",
+      "Ready to go!"
+    ]
+  },
+  "purupuru-nya": {
+    "en": "Represents trembling, used when feeling nervous, anxious, or shaking with excitement.",
+    "ja": "震えている様子を表しており、緊張、不安、または嬉しさで体が震えている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ドキドキする",
+      "震えが止まらない",
+      "緊張してきた",
+      "嬉しすぎて震える",
+      "プルプルしちゃう",
+      "I'm so nervous",
+      "Shaking with excitement",
+      "Trembling"
+    ]
+  },
+  "pusupusu-nya": {
+    "en": "Represents being overheated or overwhelmed by heat or excitement. Used when someone is feeling faint from heat or is in a state of panic.",
+    "ja": "暑さや興奮で頭がのぼせている状態を表します。熱中症の心配がある時や、パニックで混乱している時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "暑すぎて無理",
+      "頭が真っ白",
+      "パニック状態",
+      "熱中症に注意",
+      "もう限界",
+      "Too hot",
+      "Overwhelmed",
+      "Melting"
+    ]
+  },
+  "ra-nya": {
+    "en": "Expresses a joyful, singing mood. Used to convey happiness, excitement, or a cheerful feeling.",
+    "ja": "歌うように楽しげな様子を表します。喜びや高揚感、幸せな気分を伝えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高に幸せ！",
+      "嬉しいな〜",
+      "ノリノリ！",
+      "ハッピーな気分",
+      "歌いたい気分",
+      "So happy!",
+      "Feeling good!",
+      "Yay!"
+    ]
+  },
+  "raja-nya": {
+    "en": "Used to express a salute, greeting, gratitude, or a positive acknowledgment like 'Roger that'.",
+    "ja": "敬礼をするような仕草で、挨拶や感謝、あるいは「了解」といった肯定的な返答を伝える時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "了解です！",
+      "ありがとうございます！",
+      "お疲れ様です！",
+      "よろしくお願いします！",
+      "はい！",
+      "Roger that!",
+      "Understood!",
+      "Salute!"
+    ]
+  },
+  "ringo-nya": {
+    "en": "A character wearing an apple-shaped hood, used when craving something sweet or fruit.",
+    "ja": "リンゴの形をした被り物をしたキャラクターで、甘いものや果物が好きな時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "リンゴが食べたい",
+      "甘いものが欲しいな",
+      "リンゴみたいに赤くなっちゃった",
+      "リンゴの季節だね",
+      "リンゴの被り物してるよ",
+      "I want an apple",
+      "Sweet tooth",
+      "Apple lover"
+    ]
+  },
+  "robot-nya": {
+    "en": "Meaning: Robot. Used in discussions about technology, AI, or mechanical actions.",
+    "ja": "意味: ロボット。機械的な動作や、テクノロジー、AIに関する話題で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ロボットみたい",
+      "AIの進化がすごい",
+      "メカニックな感じ",
+      "Robot mode on",
+      "Future tech",
+      "Robot dance"
+    ]
+  },
+  "rubber-duck-nya": {
+    "en": "Used to represent 'rubber duck debugging', where you explain a problem to a rubber duck to find a solution.",
+    "hint": "ラバーダック。アヒルに話しかけるラバーダック・デバッグ",
+    "ja": "ラバーダックに話しかけて問題を整理する「ラバーダック・デバッグ」を表現する際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ラバーダックに相談中",
+      "デバッグ中につき、話しかけてください",
+      "ラバーダック・デバッグ開始！",
+      "Rubber duck debugging in progress",
+      "Talk to my rubber duck",
+      "Just rubber ducking"
+    ]
+  },
+  "ryu-nya": {
+    "en": "'ryu' means 'dragon' in Japanese, and this emoji depicts a character wearing a dragon onesie. It is used for celebrations or to express power and momentum.",
+    "ja": "「ryu」は日本語で「龍」を意味し、この絵文字は龍の着ぐるみを被ったキャラクターを表しています。お祝い事や、強さや勢いを感じさせたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "龍が舞う",
+      "ドラゴン登場！",
+      "昇り龍のように",
+      "龍の着ぐるみ",
+      "龍のパワーを分けて",
+      "Dragon mode on",
+      "Go dragon!",
+      "Dragon power"
+    ]
+  },
+  "saka-nya": {
+    "en": "Represents wearing a fish costume, used when being playful or being absorbed in something.",
+    "hint": "魚の着ぐるみ",
+    "ja": "魚の着ぐるみを着た姿を表しており、何かに夢中になっている時や、おどけた様子を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "魚の着ぐるみだ！",
+      "さかなになりきってる",
+      "お魚モード突入",
+      "I'm a fish!",
+      "Fish mode on",
+      "Wearing a fish costume"
+    ]
+  },
+  "sakuranbo-nya": {
+    "en": "Represents cherries, used to signify a pair of people or a desire for something sweet.",
+    "ja": "さくらんぼを意味し、仲の良い二人やペア、あるいは甘いものを食べたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "さくらんぼ食べたい",
+      "仲良しな二人",
+      "甘いものタイム",
+      "チェリー",
+      "ペアで一緒",
+      "I want cherries",
+      "Sweet pair",
+      "Cherry time"
+    ]
+  },
+  "salmon-no-osushi-nya": {
+    "en": "Represents a character wearing salmon sushi; used when seeing delicious food or feeling hungry.",
+    "ja": "サーモンのお寿司を被った姿を表しており、美味しそうなものを見た時や、食欲が湧いている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "美味しそう！",
+      "お腹空いた〜",
+      "最高のご褒美",
+      "ランチタイム！",
+      "これ食べたい！",
+      "Yum!",
+      "So tasty!",
+      "Hungry!"
+    ]
+  },
+  "samui-nya": {
+    "en": "Represents shivering from the cold. Used when feeling chilly or enduring low temperatures.",
+    "ja": "寒さで震えている様子を表します。寒い時や、寒さに耐えている状況で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "寒いよー",
+      "震えが止まらない",
+      "風邪ひきそう",
+      "凍えそう",
+      "寒すぎる",
+      "So cold",
+      "I'm freezing",
+      "Chilly"
+    ]
+  },
+  "santa-nya": {
+    "en": "Used to express joy or festive spirit during the Christmas season while dressed as Santa Claus.",
+    "ja": "サンタクロースの格好をした、クリスマスの時期に喜びや祝祭感を伝えるために使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "メリークリスマス！",
+      "サンタさん、お願いします！",
+      "クリスマス気分だね",
+      "プレゼント楽しみ！",
+      "冬のイベント開始！",
+      "Merry Christmas!",
+      "Santa is coming!",
+      "Christmas vibes!"
+    ]
+  },
+  "sarasara-nya": {
+    "en": "Expresses a sense of fading away, emptiness, confusion, or wanting to disappear from embarrassment. Used when feeling shocked or in an awkward situation.",
+    "ja": "存在が薄れて消えていくような、虚無感や困惑、あるいは照れ隠しで消え入りたい気持ちを表します。ショックなことがあった時や、気まずい状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "消えたい...",
+      "ショックすぎる",
+      "気まずい...",
+      "存在感ゼロ",
+      "どうしよう..."
+    ]
+  },
+  "saru-nya": {
+    "en": "Represents wearing a monkey onesie, used when acting playful or enjoying a costume.",
+    "hint": "猿の着ぐるみ",
+    "ja": "猿の着ぐるみを着た姿を表しており、おどけた様子や仮装を楽しんでいる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "猿の着ぐるみだ！",
+      "猿になりきり中",
+      "今日の仮装はこれ",
+      "Monkey suit!",
+      "In a monkey costume",
+      "Monkey mode on"
+    ]
+  },
+  "sayonara-nya": {
+    "en": "Expresses sadness or reluctance to say goodbye. It is used to convey loneliness or heartbreak when parting ways.",
+    "ja": "別れを惜しむ、あるいは悲しい状況で泣いている様子を表します。去りゆくものに対して、寂しさや切なさを伝える時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "さよなら、寂しいよ",
+      "行かないで",
+      "悲しいよ",
+      "泣いちゃう",
+      "またね、寂しくなるよ",
+      "Don't go",
+      "I'll miss you",
+      "So sad"
+    ]
+  },
+  "scream-nya": {
+    "en": "Used to express shock, panic, or a desire to scream. It depicts being stunned with one's mouth wide open due to sudden surprise.",
+    "ja": "驚きやパニック、叫びたいような感情を表現する際に使われます。あまりの衝撃に、思わず口を開けて固まっている様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "えええええ！？",
+      "やばすぎる",
+      "ショックすぎる",
+      "無理、死ぬ",
+      "どうしよう！",
+      "Oh my god!",
+      "I'm screaming!",
+      "No way!"
+    ]
+  },
+  "seiza-taiki-nya": {
+    "en": "Represents sitting still while waiting for something or looking expectant. Used when anticipating something or waiting for something to happen.",
+    "ja": "じっと座って何かを待っている、あるいは期待に満ちた様子を表します。何かを待ち望んでいる時や、準備が整うのを待つ場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "楽しみにしてる！",
+      "待機中...",
+      "ワクワクする",
+      "準備万端",
+      "ずっと待ってるよ",
+      "Can't wait!",
+      "Waiting for...",
+      "Stay tuned"
+    ]
+  },
+  "seki-nya": {
+    "en": "Represents coughing. Used when someone has a cold, is choking, or is so surprised that they are gasping for air.",
+    "ja": "咳き込んでいる様子を表します。風邪を引いた時や、何かにむせた時、あるいは驚いて言葉に詰まった時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ゲホゲホ",
+      "風邪引いたかも",
+      "むせちゃう",
+      "咳が止まらない",
+      "言葉が出ない",
+      "Coughing hard",
+      "I have a cold",
+      "Choking!"
+    ]
+  },
+  "seya-nya": {
+    "en": "Used to express agreement like 'That's right!' or a sudden moment of inspiration.",
+    "hint": "「せや！」「せやな」。関西弁の同意、ひらめき",
+    "ja": "「せや！」や「せやな」のように、相手への同意や何かを思いついた時のひらめきを表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "せや！",
+      "せやな！",
+      "あ、せや！",
+      "それな、せや！",
+      "せや、それや！",
+      "That's it!",
+      "Exactly!",
+      "Right on!"
+    ]
+  },
+  "shoudan-nya": {
+    "en": "Used when a negotiation or discussion has gone well or when reaching a conclusion. It is perfect for expressing a sense of accomplishment after convincing someone.",
+    "ja": "交渉や話し合いがうまくいった時や、議論をまとめ上げる際に使われます。相手を納得させた時の達成感を表現するのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "交渉成立！",
+      "これで決まりだね",
+      "話が早い！",
+      "完璧な合意です",
+      "よし、決着！",
+      "Deal done!",
+      "Settled!",
+      "Perfect agreement!"
+    ]
+  },
+  "shouka-nya": {
+    "en": "Depicts firefighting activities, used to represent tackling problems or extinguishing a crisis.",
+    "ja": "火災現場で消火活動をしている様子を表しており、トラブルの鎮火や問題解決に奔走する状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "火消し中",
+      "トラブル対応中",
+      "問題解決に奮闘",
+      "火消しに参上",
+      "全力で鎮火中",
+      "Extinguishing the fire",
+      "Handling the crisis",
+      "Firefighting mode"
+    ]
+  },
+  "shugou-nya": {
+    "en": "Used to call people together or suggest a gathering.",
+    "ja": "集まりや集合を促したり、みんなで集まろうと呼びかけたりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "集合！",
+      "みんな集まって！",
+      "集まりの合図",
+      "集合だよ",
+      "集まろう！",
+      "Let's gather!",
+      "Time to meet up!",
+      "Everyone, assemble!"
+    ]
+  },
+  "simasima-nya": {
+    "en": "A character in a striped onesie with a playful expression, used to convey a sense of mischief or whimsy. It is perfect for adding a touch of humor to casual conversations.",
+    "ja": "シマシマ模様の着ぐるみのようなキャラクターで、おどけた表情やポーズで遊び心のある様子を表します。日常の何気ないやり取りに、ユーモアや茶目っ気を加えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "シマシマ模様だね",
+      "おどけた顔してる",
+      "着ぐるみモード突入",
+      "stripe pattern",
+      "silly face",
+      "striped onesie"
+    ]
+  },
+  "singi-chu-nya": {
+    "en": "Indicates that something is currently under discussion or being deliberated. It is used when people are consulting with each other before making a final decision.",
+    "hint": "審議中。まだ確定していないことについて、みんなで相談して判定を決めている",
+    "ja": "物事がまだ決まっておらず、検討や議論が行われている最中であることを表します。何かを決定する前に、みんなで意見を出し合っている状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "まだ審議中だよ",
+      "検討中なので待っててね",
+      "みんなで相談中",
+      "Under discussion",
+      "Still deciding"
+    ]
+  },
+  "sinkansen-nya": {
+    "en": "Used to express being in a hurry to go somewhere by high-speed train or the excitement of traveling.",
+    "ja": "新幹線に乗ってどこかへ急いでいる様子や、移動中のワクワク感を表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "新幹線で出発！",
+      "急いで移動中",
+      "旅行楽しみ！",
+      "目的地へ急行",
+      "移動中につき返信遅れます",
+      "On my way!",
+      "Heading out!",
+      "Fast travel!"
+    ]
+  },
+  "sirome-nya": {
+    "en": "Represents being stunned, dazed, or escaping from reality due to shock. Used when someone is overwhelmed or has gone blank.",
+    "hint": "白目をむく。呆然、気絶しそう、現実逃避",
+    "ja": "あまりの衝撃や混乱に、呆然として現実逃避している様子を表します。ショックな出来事や、思考が停止してしまった時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "白目をむくレベルでショック",
+      "完全に呆然としている",
+      "現実逃避したい",
+      "Going blank",
+      "Stunned into silence",
+      "Lost in thought"
+    ]
+  },
+  "skip-nya": {
+    "en": "Used to express a sense of skipping joyfully or feeling lighthearted and excited. It conveys a sense of starting something with a bright mood or being in high spirits.",
+    "ja": "スキップするように軽やかに、喜びやワクワクした気持ちを表す時に使います。明るい気分で何かを始めたり、楽しんでいる様子を伝えます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "ワクワクする！",
+      "嬉しいな！",
+      "準備万端！",
+      "気分最高！",
+      "I'm so excited!",
+      "Yay!",
+      "Feeling great!"
+    ]
+  },
+  "slot-nya": {
+    "en": "Used to represent a slot machine, expressing a sense of gambling, anticipation, or a sequence of matching events.",
+    "ja": "スロットマシンのように、運試しや期待感、あるいは何かが連続して揃う様子を表す際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "当たりますように！",
+      "運試し中",
+      "揃え！",
+      "Good luck!",
+      "Jackpot!",
+      "Let's go!"
+    ]
+  },
+  "soccer-nya": {
+    "en": "Represents playing soccer, used to express excitement during sports matches or when watching games.",
+    "ja": "サッカーをしている様子を表しており、スポーツ観戦や試合中の盛り上がりを伝える際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "サッカー楽しもう！",
+      "ゴール決めた！",
+      "試合開始！",
+      "全力で応援！",
+      "スポーツ最高！",
+      "Let's play soccer!",
+      "Goal!",
+      "Game on!"
+    ]
+  },
+  "sodateru-nya": {
+    "en": "Represents nurturing plants, used when wishing for growth or carefully tending to something precious.",
+    "ja": "植物を大切に育てる様子を表し、成長を願う時や、何かを慈しみながらケアする場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大切に育てよう",
+      "すくすく育ってね",
+      "愛情を込めて",
+      "成長が楽しみ",
+      "じっくりケア中",
+      "Keep growing",
+      "Nurturing with love",
+      "Watch it grow"
+    ]
+  },
+  "sore-nya": {
+    "en": "Used to express strong agreement with someone's idea or the excitement of finding the perfect answer.",
+    "ja": "「それだ！」「まさにそれ！」と、相手の意見に強く同意したり、正解を見つけた時の喜びを表現します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "それな！",
+      "まさにそれ！",
+      "正解！",
+      "わかる！",
+      "その通り！",
+      "Exactly!",
+      "That's it!",
+      "Spot on!"
+    ]
+  },
+  "souji-nya": {
+    "en": "Represents cleaning or tidying up. Used when tidying a room or organizing things.",
+    "ja": "掃除をしている様子を表します。部屋の片付けや、身の回りを綺麗に整える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "大掃除しなきゃ",
+      "部屋を綺麗にしよう",
+      "片付け中",
+      "掃除完了！",
+      "ピカピカにするよ",
+      "Time to clean",
+      "Tidying up",
+      "Cleaning mode"
+    ]
+  },
+  "spring-nya": {
+    "en": "Used to celebrate the arrival of spring, warm feelings, or new beginnings.",
+    "ja": "春の訪れや、温かい気持ち、新しい始まりを祝う時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "春が来た！",
+      "ふわふわして幸せ",
+      "新しい季節の始まり",
+      "春爛漫",
+      "のんびり春休み"
+    ]
+  },
+  "stretch-nya": {
+    "en": "Expresses a feeling of stretching, relaxing, or a sense of excitement that makes one stand tall. It can also be used to emphasize or exaggerate something.",
+    "ja": "体が伸びるような、リラックスした状態や、喜びで背筋が伸びるような気持ちを表します。また、何かを強調したり、大きく表現したい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "伸び伸び",
+      "最高な気分",
+      "うれしすぎる",
+      "リラックス中",
+      "背筋が伸びる思い"
+    ]
+  },
+  "subeteno-cookie-wo-ukeireru-nya": {
+    "en": "A pun on the 'Accept all cookies' button on websites and the edible cookie snack. It is used when accepting everything or receiving lots of sweets.",
+    "hint": "「すべてのCookieを受け入れる」。Webサイトの同意ボタンとお菓子のクッキーのダジャレ",
+    "ja": "Webサイトの「すべてのCookieを受け入れる」というボタンと、お菓子のクッキーをかけたダジャレです。何かを丸ごと受け入れたり、甘いものをたくさんもらったりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "すべてのCookieを受け入れるよ",
+      "クッキー、全部食べていい？",
+      "甘いもの、全部受け入れる！",
+      "Accept all cookies!",
+      "Give me all the cookies",
+      "Cookie lover"
+    ]
+  },
+  "suit-nya": {
+    "en": "Represents being in a suit, working, or being in a formal business setting.",
+    "hint": "スーツ姿。仕事、商談、きちんとした場",
+    "ja": "スーツを着た姿から、仕事中やビジネスシーン、またはフォーマルな場であることを表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "スーツで出勤",
+      "今日のスーツ、決まってるね",
+      "商談、頑張って",
+      "スーツ姿で集合",
+      "仕事モード突入",
+      "In my suit",
+      "Business mode on",
+      "Ready for the meeting"
+    ]
+  },
+  "suki-nya": {
+    "en": "Used to express that you 'like' something. It is perfect for showing affection or fondness.",
+    "ja": "何かを「好き」だと伝える時に使います。好意や愛着を表現する場面に最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "これ、スキ！",
+      "めっちゃスキ",
+      "スキすぎる",
+      "大好き！",
+      "スキなもの",
+      "I like it!",
+      "So suki!",
+      "Love this"
+    ]
+  },
+  "sumi-nya": {
+    "en": "Used to indicate that a task or process has been completed, as represented by the character '済'.",
+    "hint": "「済」。対応済み、完了",
+    "ja": "「済」という文字が示す通り、作業やタスクが完了したことを伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "宿題、済！",
+      "準備、済",
+      "完了、済",
+      "もう済んだよ",
+      "全て済",
+      "Done!",
+      "Task completed",
+      "All済"
+    ]
+  },
+  "summer-nya": {
+    "en": "Used to express a bright, cheerful, and sunny mood reminiscent of summer. 🌻",
+    "ja": "夏の陽光を感じさせる、明るく元気な気持ちを表現する時に使います。🌻",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "夏が来た！",
+      "今日も最高にハッピー",
+      "太陽の下で遊びたい",
+      "元気いっぱい！",
+      "キラキラした一日",
+      "Summer vibes!",
+      "Sunny day!",
+      "Feeling bright!"
+    ]
+  },
+  "sunobo-nya": {
+    "en": "Used to express a bright, sunny mood or a warm feeling. It represents an active and joyful state, like enjoying snowboarding.",
+    "ja": "太陽のように明るい気分や、温かい気持ちを伝えたい時に使います。スノーボードをしているような、アクティブで楽しげな様子を表します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高にハッピー！",
+      "気分は絶好調！",
+      "冬を満喫中！",
+      "ワクワクが止まらない！",
+      "今日も明るくいくぞ！",
+      "Feeling so bright!",
+      "Pure joy!",
+      "Let's have fun!"
+    ]
+  },
+  "suteru-nya": {
+    "en": "Represents throwing something away or getting rid of something unnecessary. Used when tidying up or discarding unwanted items.",
+    "ja": "何かを投げ捨てたり、不要なものを処分したりする様子を表します。片付けや、不要なものを切り捨てる場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "これ、捨てちゃおう",
+      "断捨離中",
+      "ポイしちゃえ",
+      "もういらない",
+      "片付け完了",
+      "Throw it away",
+      "Get rid of it",
+      "Discard this"
+    ]
+  },
+  "suu-nya": {
+    "en": "Represents sliding smoothly over ice or glass. Used to describe smooth movement or things going smoothly.",
+    "hint": "氷やガラスの上をスーッと滑っていく",
+    "ja": "氷やガラスの上を「スーッと」滑っていく様子を表します。滑らかな動きや、物事がスムーズに進む状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "スーッと滑る",
+      "スムーズに進む",
+      "滑らかに移動",
+      "スーッといく",
+      "滑走中",
+      "Sliding smoothly",
+      "Going smoothly",
+      "Smoothly sliding"
+    ]
+  },
+  "suzusi-nya": {
+    "en": "Represents seeking relief from the heat or relaxing in a pleasant breeze. Used to express a desire to cool down during hot summer days.",
+    "ja": "暑さで涼を求めている様子や、心地よい風に当たってリラックスしている状況を表します。夏の暑い日に、涼しくなりたい気持ちを伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "暑い...",
+      "涼しくなりたい",
+      "風が気持ちいい",
+      "あつーい！",
+      "涼を求めて"
+    ]
+  },
+  "taifu-nya": {
+    "en": "Used to represent a typhoon, strong winds, or stormy weather. It can also describe a swirling, intense motion.",
+    "hint": "台風。暴風雨、天気の話題",
+    "ja": "台風や強風、荒れた天候を表す際に使用します。また、渦巻くような激しい動きを表現する際にも使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "台風が来そう",
+      "すごい風だね",
+      "🌀が回ってる",
+      "嵐の予感",
+      "激しい渦巻き",
+      "Typhoon is coming",
+      "Strong wind!",
+      "Swirling storm"
+    ]
+  },
+  "takkyu-nya": {
+    "en": "Represents playing table tennis. Used in contexts involving sports, games, or competitive matches.",
+    "ja": "卓球を楽しんでいる様子を表します。スポーツやゲーム、勝負事の話題で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "卓球しよう！",
+      "ナイスラリー！",
+      "勝負！",
+      "ゲーム開始",
+      "スポーツ最高",
+      "Let's play ping pong!",
+      "Game on!",
+      "Nice rally!"
+    ]
+  },
+  "tako-nya": {
+    "en": "A character based on an octopus, used in friendly and playful situations.",
+    "ja": "タコをモチーフにしたキャラクターで、親しみやすさや遊び心のある場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "タコさん",
+      "タコが踊ってる",
+      "タコ足",
+      "Octopus dance",
+      "Little octopus",
+      "Octopus emoji"
+    ]
+  },
+  "tamago-no-osushi-nya": {
+    "en": "A character based on egg sushi (tamago-no-osushi), used when eating or when feeling 'hungry'.",
+    "ja": "卵の握り寿司をモチーフにしたキャラクターで、食事中や「お腹が空いた」という時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お寿司食べたい",
+      "卵の握り、大好き",
+      "お腹空いたー",
+      "いただきます",
+      "今日のご飯は寿司",
+      "I want sushi",
+      "Egg sushi is the best",
+      "I'm hungry"
+    ]
+  },
+  "tambourine-nya": {
+    "en": "Used to express joy or excitement by playing a tambourine.",
+    "hint": "タンバリンを叩く",
+    "ja": "タンバリンを鳴らして、喜びや盛り上がりを表現する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "タンバリンを叩いてお祝い！",
+      "リズムに合わせて踊ろう",
+      "パーティーの始まりだ！",
+      "Let's play the tambourine!",
+      "Party time!",
+      "Celebrate with a beat!"
+    ]
+  },
+  "tanuki-nya": {
+    "en": "This represents a character wearing a tanuki (raccoon dog) costume, used to express playfulness or a sense of mischief.",
+    "ja": "タヌキの着ぐるみを被った姿を表しており、いたずらっぽさや、何かに化けているような遊び心のある状況で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "タヌキに変身！",
+      "化けてるつもり",
+      "いたずらしたいな",
+      "tanuki mode",
+      "disguise on",
+      "mischievous tanuki"
+    ]
+  },
+  "tasikani-nya": {
+    "en": "Used to express strong agreement or showing that you understand and accept what someone has said.",
+    "hint": "「確かに」（カニとのダジャレ）。同意、納得",
+    "ja": "相手の意見に対して「確かに」と強く同意したり、納得したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "確かに！",
+      "それは確かにそうだね",
+      "確かにその通り",
+      "確かに！",
+      "確かにね",
+      "Definitely!",
+      "That's true",
+      "Indeed"
+    ]
+  },
+  "tehe-nya": {
+    "en": "Used to express embarrassment, shyness, or a playful, sheepish grin.",
+    "ja": "照れくさそうに笑う、恥ずかしい気持ちや照れ隠しを表す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "てへっ",
+      "恥ずかしいな",
+      "うっかりしてた",
+      "照れるなあ",
+      "ごめんね！",
+      "Oops!",
+      "My bad!",
+      "Hehe, sorry!"
+    ]
+  },
+  "tekuteku-nya": {
+    "en": "Represents walking or stepping forward, used when heading somewhere or starting to move around energetically.",
+    "ja": "トコトコと歩く様子を表しており、何かへ向かって進む時や、元気に活動し始める時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お出かけ中",
+      "今向かってます！",
+      "トコトコ進むよ",
+      "準備完了！",
+      "さあ行くぞ！",
+      "On my way!",
+      "Heading out!",
+      "Let's go!"
+    ]
+  },
+  "tel-nya": {
+    "en": "Represents making a phone call or being in contact with someone. Used when enjoying a conversation or confirming plans.",
+    "ja": "電話をかけている様子や、誰かと連絡を取っている状況を表します。会話を楽しんでいる時や、待ち合わせの確認などに使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "電話中！",
+      "今、電話してるよ",
+      "連絡待ってるね",
+      "おしゃべりタイム",
+      "ちょっと電話してくるね",
+      "On the phone!",
+      "Calling you now",
+      "Talk to you soon"
+    ]
+  },
+  "tennis-nya": {
+    "en": "Represents enjoying a game of tennis. Used when sharing moments of sports or hobbies.",
+    "ja": "テニスを楽しんでいる様子を表します。スポーツや趣味の時間を共有する時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "テニス最高！",
+      "スポーツ中！",
+      "趣味の時間",
+      "テニス三昧",
+      "全力プレー！",
+      "Game set match!",
+      "Tennis time!",
+      "Let's play!"
+    ]
+  },
+  "tere-nya": {
+    "en": "Represents hiding one's face out of shyness. Used when feeling embarrassed or blushing from a compliment.",
+    "ja": "照れて顔を隠している様子を表します。恥ずかしい時や、褒められて赤面した時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "照れちゃう",
+      "恥ずかしいよ",
+      "顔が見えない",
+      "赤面",
+      "照れ隠し",
+      "I'm blushing",
+      "So shy",
+      "Hiding my face"
+    ]
+  },
+  "teruteru-nya": {
+    "en": "A character based on 'teru teru bozu', used when wishing for sunny weather tomorrow.",
+    "hint": "てるてる坊主。明日晴れてほしい",
+    "ja": "てるてる坊主をモチーフにしたキャラクターで、明日の天気が晴れるようにと願う時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "明日晴れますように",
+      "てるてる坊主、お願い",
+      "明日は晴れだといいな",
+      "Please be sunny tomorrow",
+      "Hope it's sunny tomorrow"
+    ]
+  },
+  "test-mada-nai-nya": {
+    "en": "Used to indicate that test code has not been written yet or that testing is still required. It signals that while implementation might be done, verification is pending.",
+    "hint": "テストコードがまだない。テストを書いてほしい",
+    "ja": "テストコードがまだ書かれていない状態や、動作確認が必要な時に使います。実装は終わっているけれど、まだテストが追いついていない状況を伝えます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "テストがまだない",
+      "テストコード書いて！",
+      "実装は完了、テストは未",
+      "まだテスト中...",
+      "テスト待ちです",
+      "No test yet",
+      "Need tests",
+      "Testing pending"
+    ]
+  },
+  "thanks-nya": {
+    "en": "Used to express gratitude and show affection to someone you care about.",
+    "ja": "感謝の気持ちを込めて、愛着のある相手に愛情を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ありがとう！",
+      "大好きだよ",
+      "感謝感激",
+      "本当にありがとう",
+      "愛を込めて",
+      "Thank you so much!",
+      "Love you!",
+      "Much appreciated"
+    ]
+  },
+  "think-nya": {
+    "en": "Represents being deep in thought or feeling puzzled. Used when brainstorming ideas or when something seems questionable.",
+    "ja": "何かを考え込んだり、疑問を抱いたりしている様子を表します。アイデアを練っている時や、少し考えが足りない時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うーん、どうしよう",
+      "えーっと、なんだっけ",
+      "ちょっと考えさせて",
+      "それってどういうこと？",
+      "なるほどね..."
+    ]
+  },
+  "thinking-nya": {
+    "en": "Represents being lost in thought or feeling puzzled. Used when pondering something or feeling uncertain.",
+    "ja": "何かを考え込んだり、疑問を持ったりしている様子を表します。考え事や迷いがある時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うーん、どうしよう",
+      "あれ、なんだっけ",
+      "考え中...",
+      "Hmm, let me see...",
+      "Wait, what?",
+      "I'm thinking..."
+    ]
+  },
+  "tobotobo-nya": {
+    "en": "Represents feeling dejected, downcast, or trudging along listlessly. Used when feeling low or discouraged.",
+    "ja": "トボトボと落ち込んだり、力なく歩いたりする様子を表します。元気がなくて、がっかりしている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "落ち込んだとき",
+      "元気が出ない",
+      "がっかり...",
+      "トボトボ...",
+      "ショック...",
+      "Feeling blue",
+      "So bummed",
+      "Feeling down"
+    ]
+  },
+  "togetoge-nya": {
+    "en": "Used to express irritation or a prickly attitude that keeps others at a distance.",
+    "ja": "トゲトゲした外見から、イライラしている様子や、周囲を寄せ付けないような刺々しい態度を表す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "トゲトゲしてる",
+      "イライラが止まらない",
+      "今は話しかけないで",
+      "トゲトゲした気分",
+      "刺々しい態度",
+      "feeling prickly",
+      "so spiky",
+      "don't touch me"
+    ]
+  },
+  "tora-nya": {
+    "en": "The name 'tora' means 'tiger' in Japanese, and this emoji depicts a character wearing a tiger onesie. It is used to express a playful and energetic mood.",
+    "ja": "「tora」は日本語で「虎」を意味し、虎の着ぐるみを着たキャラクターを表します。元気いっぱいで、遊び心のある様子を伝えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "トラ柄の服を着たい",
+      "トラになりきって遊ぶ",
+      "元気なトラさん",
+      "虎の着ぐるみ",
+      "ガオー！",
+      "Roar!",
+      "Tiger mode on"
+    ]
+  },
+  "toratoratoratora-trouble-nya": {
+    "en": "Represents being in a panic or feeling extremely flustered. Used when unexpected trouble occurs.",
+    "ja": "パニックに陥ったり、ひどく焦ったりしている様子を表します。予期せぬトラブルが起きた時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やばい、どうしよう！",
+      "パニック状態",
+      "焦る...",
+      "Oh no, what do I do!",
+      "I'm panicking!",
+      "So much trouble!"
+    ]
+  },
+  "totugeki-nya": {
+    "en": "Represents charging forward with great momentum or rushing somewhere in a hurry. Used when starting something with full energy or when in a rush.",
+    "ja": "勢いよく突撃したり、急いでどこかへ向かったりする様子を表します。何かを全力で始めるときや、急いでいる時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "突撃ー！",
+      "急いで行く！",
+      "全力で頑張る！",
+      "突撃開始！",
+      "急いでます！",
+      "Full speed ahead!",
+      "Charging!",
+      "On my way!"
+    ]
+  },
+  "travel-nya": {
+    "en": "Represents enjoying traveling or sightseeing. Perfect for sharing trip plans, vacation vibes, or visiting new places.",
+    "ja": "旅行や観光を楽しんでいる様子を表します。お出かけや旅の計画、観光地のシェアなどに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "旅行中！",
+      "お出かけ準備完了",
+      "次はどこに行こうかな？",
+      "最高の休日",
+      "観光を満喫中",
+      "Vacation mode on",
+      "Ready to explore",
+      "Travel vibes"
+    ]
+  },
+  "trick-or-treat-nya": {
+    "en": "Represents a festive Halloween mood with a costume and plenty of treats. Used when craving sweets or celebrating autumn festivities.",
+    "ja": "ハロウィン気分を盛り上げる、お菓子をたっぷり持った仮装姿の様子を表します。お菓子をもらいたい時や、秋のイベントを楽しんでいる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "トリック・オア・トリート！",
+      "ハロウィン楽しみ！",
+      "お菓子が食べたいな",
+      "秋の夜長に",
+      "仮装パーティー！",
+      "Trick or treat!",
+      "Happy Halloween!",
+      "Sweet tooth mode"
+    ]
+  },
+  "trick-or-treat-nya2": {
+    "en": "A mischievous cat wearing a witch hat for Halloween. It is used during the Halloween season for playful greetings or to ask for 'treats'.",
+    "ja": "ハロウィンをテーマにした、お菓子をねだるいたずらっ子な猫の絵文字です。ハロウィンの時期に、遊び心のある挨拶や「お菓子をちょうだい」という時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "トリック・オア・トリート！",
+      "お菓子をちょうだい！",
+      "ハロウィン準備中",
+      "いたずらしちゃうぞ",
+      "トリック・オア・トリート、準備はいい？",
+      "Trick or treat!",
+      "Give me treats!",
+      "Halloween vibes"
+    ]
+  },
+  "trumpet-nya": {
+    "en": "Represents playing the trumpet, used when enjoying music or making a grand announcement.",
+    "hint": "トランペットを吹く",
+    "ja": "トランペットを演奏している様子を表し、音楽を楽しんでいる時や、何かを盛大に宣言・告知する場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "トランペットを吹こう！",
+      "音楽の時間だよ",
+      "盛大に発表します！",
+      "Let's play the trumpet!",
+      "Time for music",
+      "Big announcement!"
+    ]
+  },
+  "tunda-nya": {
+    "en": "Used to represent a 'stacked' state, indicating when things have piled up to become overwhelming or simply when there are many items layered together.",
+    "hint": "詰んだ（積んだとのダジャレ）。もうどうにもならない。積み上がった",
+    "ja": "「積み上がった」状態を表し、物事が重なって大変な状況になった時や、単に物がたくさんある様子を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "積み上がった課題",
+      "もう詰んだ...",
+      "これ、積み上げすぎ",
+      "積み上げ完了！",
+      "どんどん積み上がる"
+    ]
+  },
+  "tuntun-nya": {
+    "en": "Used to get someone's attention or to nudge them for a response. It conveys a sense of a light, playful poke or a gentle reminder.",
+    "hint": "つんつん。指でつつく。ちょっと声をかける、催促",
+    "ja": "相手の注意を引いたり、何かを催促したりする時に使います。指で「つんつん」とつつくような、軽い呼びかけのニュアンスが含まれます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ねぇねぇ、つんつん",
+      "ちょっと、聞いて！",
+      "おねがい、つんつんして",
+      "ねぇ、こっち見て",
+      "ちょっと待ってね",
+      "Hey, look at me",
+      "Nudge nudge",
+      "Psst, listen!"
+    ]
+  },
+  "uchu-neko-nya": {
+    "en": "Used to express being stunned, dazed, or unable to process information. It is perfect for when your mind goes blank due to something unexpected.",
+    "hint": "宇宙猫。理解が追いつかず呆然とする",
+    "ja": "理解が追いつかず、呆然としたり、思考が停止したりしている状況を表します。予想外の出来事に遭遇して、頭が真っ白になった時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "宇宙猫状態",
+      "思考停止した",
+      "え、どういうこと？",
+      "頭が真っ白",
+      "理解が追いつかない",
+      "Space cat mode",
+      "My brain is blank",
+      "I'm stunned"
+    ]
+  },
+  "uma-nya": {
+    "en": "A character wearing a horse onesie, used to express horse sounds or the act of galloping.",
+    "ja": "馬の着ぐるみを被ったキャラクターで、馬の鳴き声や走る様子を表現したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ヒヒーン！",
+      "ウマい！",
+      "全力で走るぞ",
+      "馬に乗る",
+      "お馬さん",
+      "Neigh!",
+      "Gallop!",
+      "Yummy!"
+    ]
+  },
+  "umasou-nya": {
+    "en": "Represents being so excited about something delicious that you're drooling. Used when you're craving something intensely or can't wait to eat.",
+    "ja": "美味しそうなものを前にして、よだれを垂らして夢中になっている様子を表します。食欲が止まらない時や、何かを強く欲している時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "美味しそう！",
+      "食べたい...",
+      "よだれが止まらない",
+      "お腹空いた！",
+      "たまらない！",
+      "Yum!",
+      "I'm starving!",
+      "So tasty!"
+    ]
+  },
+  "unun-nya": {
+    "en": "Used to show deep agreement or understanding, as if nodding along with 'un-un'.",
+    "hint": "うんうん、と腕を組んで頷く。同意、納得",
+    "ja": "相手の意見に対して「うんうん」と深く頷き、納得したり同意したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うんうん、わかる。",
+      "なるほど、納得。",
+      "確かにその通りだね。",
+      "うんうん、そうだね。",
+      "完全に同意！",
+      "Un-un, I agree.",
+      "I totally get it.",
+      "Exactly!"
+    ]
+  },
+  "unun2-nya": {
+    "en": "Used to show agreement or nodding in response to what someone is saying.",
+    "hint": "うんうん、と頷く。同意、相槌",
+    "ja": "相手の意見に対して「うんうん」と頷き、同意や共感を示すときに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うんうん、わかる！",
+      "そうだね、うんうん",
+      "うんうん、その通り！",
+      "Yes, exactly!",
+      "I agree, unun!",
+      "Mm-hmm, I see."
+    ]
+  },
+  "uoooo-nya": {
+    "en": "Expresses intense excitement, euphoria, or a loud shout of joy. It is used when someone is extremely hyped up or celebrating a great achievement.",
+    "ja": "「うおおお！」と叫んでいるような、非常にテンションが高く、興奮や喜びが爆発している様子を表します。何かに熱狂している時や、大きな達成感を感じた時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "最高すぎる！",
+      "やったー！",
+      "テンション上がる！",
+      "うおおおおお！",
+      "キタキタキタ！",
+      "I'm so hyped!",
+      "Let's goooo!",
+      "YESSS!"
+    ]
+  },
+  "uparupa-nya": {
+    "en": "This represents wearing an axolotl onesie, used when relaxing in a funny outfit or expressing a playful, charming mood.",
+    "hint": "ウーパールーパーの着ぐるみ",
+    "ja": "ウーパールーパーの着ぐるみを着た姿を表しており、ユニークな格好でリラックスしている時や、愛嬌のある様子を伝えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ウーパールーパーの着ぐるみ着たー！",
+      "今日はウーパールーパーになりきり中",
+      "ウーパールーパーでまったり",
+      "Axolotl onesie mode on",
+      "Feeling like an axolotl",
+      "Wearing my axolotl"
+    ]
+  },
+  "usagi-nya": {
+    "en": "A character wearing a rabbit onesie, used to express playfulness or a sense of being cozy and wrapped up.",
+    "hint": "うさぎの着ぐるみ",
+    "ja": "うさぎの着ぐるみを着たキャラクターで、遊び心のある様子や、何かに包まれてリラックスしている様子を伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うさぎの着ぐるみになりたい",
+      "うさぎの着ぐるみで寝る",
+      "うさぎの着ぐるみ、最高",
+      "うさぎの着ぐるみでパーティー",
+      "うさぎの着ぐるみ、どこ？",
+      "I want a rabbit onesie",
+      "Wearing my rabbit onesie",
+      "Rabbit onesie vibes"
+    ]
+  },
+  "ushi-nya": {
+    "en": "A cow-themed character used to express a relaxed mood or when someone is munching on something.",
+    "ja": "牛をモチーフにしたキャラクターで、のんびりした様子や、何かをモグモグと食べている時などに使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "牛さん、おやすみ",
+      "モグモグタイム",
+      "のんびりタイム",
+      "牛乳飲みたい",
+      "もー、勘弁してよ",
+      "Moo!",
+      "Eating time",
+      "Relaxing mode"
+    ]
+  },
+  "utatane-nya": {
+    "en": "It represents someone dozing off, used to convey sleepiness, rest, or a relaxing state.",
+    "ja": "うたた寝をしている様子を表しており、眠気や休息、リラックスしている状況を伝える際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "うたた寝中",
+      "おやすみなさい",
+      "眠すぎる",
+      "ちょっと休憩",
+      "夢の中",
+      "Napping",
+      "Time to sleep",
+      "So sleepy"
+    ]
+  },
+  "uum-nya": {
+    "en": "Expresses confusion or anxiety. Used when feeling puzzled or unsure of how to react to a situation.",
+    "ja": "困惑や不安を感じている様子を表します。何かに対して戸惑ったり、どうしていいか分からず困っている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ええっ、どうしよう",
+      "困ったなぁ",
+      "えーっと、なんだっけ",
+      "うーん、難しい",
+      "えっ、そうなの？",
+      "Wait, what?",
+      "I'm confused",
+      "Uh oh"
+    ]
+  },
+  "uwame-nya": {
+    "en": "Used when begging for something, acting clingy, or expressing a slightly troubled or pleading look.",
+    "ja": "上目遣いで何かをねだったり、甘えたり、あるいは少し困ったような表情をしたりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お願い！",
+      "ねぇ、お願い",
+      "えーん、困ったよ",
+      "🥺",
+      "🙏",
+      "Please!",
+      "Look at me",
+      "Pretty please?"
+    ]
+  },
+  "virus-nya": {
+    "en": "A humorous way to represent a virus, illness, or a situation where something troublesome is spreading.",
+    "ja": "ウイルスを擬人化したようなデザインで、病気や感染症、あるいは「厄介なもの」が流行している状況をユーモラスに表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "風邪ひいちゃった",
+      "インフル流行ってるね",
+      "これ、めっちゃうつるやつ",
+      "ウイルスに注意！",
+      "なんか変なのが流行ってる"
+    ]
+  },
+  "wairo-nya": {
+    "en": "Represents offering a bribe, used when asking for a favor or acting spoiled to get something.",
+    "ja": "賄賂（わいろ）を差し出している様子を表しており、何かをお願いしたい時や、甘えたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "お願いがあるんだけど",
+      "これあげるから...",
+      "ご機嫌取り",
+      "おねだり",
+      "これ、あげる！",
+      "Please?",
+      "For you...",
+      "Do me a favor?"
+    ]
+  },
+  "wakame-nya": {
+    "en": "An emoji featuring wakame seaweed, used to represent the ocean, seafood, or anything green.",
+    "ja": "海藻のワカメをモチーフにした絵文字で、海や海の幸、あるいは緑色のものを指す時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "今日の夕飯はワカメの味噌汁",
+      "海に行きたいな",
+      "緑色のものが好き",
+      "海藻サラダを食べよう",
+      "海を感じる",
+      "I love wakame",
+      "Seaweed salad",
+      "Ocean vibes"
+    ]
+  },
+  "wani-nya": {
+    "en": "This emoji depicts a character in a crocodile onesie, used when wanting to play dress-up as a crocodile or act tough like one.",
+    "ja": "ワニの着ぐるみを着た姿を表しており、ワニになりきって遊びたい時や、ワニのような強気な態度を取りたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ワニになりきりたい",
+      "ワニの着ぐるみ",
+      "ワニのふり",
+      "I want to be a crocodile",
+      "Crocodile onesie",
+      "Acting like a crocodile"
+    ]
+  },
+  "wao-nya": {
+    "en": "Represents the exclamation 'wow' due to surprise or amazement. Used when encountering something unexpected or wonderful.",
+    "ja": "驚きや感動で「わあ！」と声を上げている様子を表します。予想外の展開や、素晴らしいものを見た時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "わあ、すごい！",
+      "わお、びっくりした",
+      "わお！これ最高",
+      "Wow, amazing!",
+      "Wow, I'm surprised",
+      "Wow, look at that!"
+    ]
+  },
+  "waru-nya": {
+    "en": "Used to express strong determination or the power to break through obstacles, like performing a karate chop.",
+    "hint": "瓦や板を手刀で割る。空手",
+    "ja": "空手のように手刀で瓦や板を叩き割る、力強い決意や突破力を表す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "瓦を割る勢いで！",
+      "空手のごとく突き進む",
+      "一気に突破するぞ",
+      "Break through!",
+      "Karate chop!",
+      "Full power!"
+    ]
+  },
+  "wine-nya": {
+    "en": "Represents relaxing and enjoying a drink. Perfect for nighttime vibes or treating yourself to a little indulgence.",
+    "ja": "お酒を楽しみながら、ゆったりとリラックスしている様子を表します。夜のひとときや、自分へのご褒美タイムにぴったりです。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "今日もお疲れ様！",
+      "至福の時間",
+      "夜の楽しみ",
+      "Cheers!",
+      "Relaxing time",
+      "Wine o'clock"
+    ]
+  },
+  "wink-nya": {
+    "en": "A winking expression used to convey friendliness or a playful, joking tone.",
+    "ja": "片目を閉じてウィンクをしている表情で、親しみやすさや冗談めかしたニュアンスを伝える時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ウィンクしてごめんね",
+      "ウィンクしちゃうよ",
+      "次はウィンクして送るね",
+      "winkして返信",
+      "ウィンクが止まらない",
+      "Give me a wink",
+      "A little wink for you",
+      "Wink and smile"
+    ]
+  },
+  "winter-nya": {
+    "en": "Used to express the feeling of winter or a calm, peaceful time like falling snow.",
+    "ja": "冬の季節感や、雪のように穏やかで静かな時間を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "冬が来た",
+      "冬の訪れ",
+      "雪が降るみたい",
+      "冬の準備",
+      "冬の夜",
+      "Winter is here",
+      "Winter vibes",
+      "Snowy day"
+    ]
+  },
+  "work-moeru-nya": {
+    "en": "Represents intense passion or burning motivation toward work. Used when feeling highly driven or working feverishly on a task.",
+    "ja": "仕事に対して非常に高いモチベーションや情熱を燃やしている様子を表します。やる気に満ち溢れている時や、必死に作業に取り組んでいる時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仕事に燃える！",
+      "やる気しかない",
+      "全力投球中",
+      "集中力マックス",
+      "頑張るぞー！",
+      "On fire!",
+      "Deep work mode",
+      "Let's do this!"
+    ]
+  },
+  "work-nya": {
+    "en": "Represents being focused on work or busy with a task. Used when working at a desk or concentrating on something.",
+    "ja": "仕事に集中している様子や、作業中の様子を表します。デスクワーク中や、何かに取り組んでいる時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仕事中",
+      "作業に集中",
+      "今やってる",
+      "頑張ります",
+      "お仕事中",
+      "Working hard",
+      "On duty",
+      "Focusing"
+    ]
+  },
+  "work-yabai-nya": {
+    "en": "Represents being overwhelmed or exhausted by work. Used when facing an endless pile of tasks or a stressful workload.",
+    "ja": "仕事が大変すぎて、精神的に追い詰められている様子を表します。過密なスケジュールや、終わらないタスクに困り果てている時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "仕事がやばい",
+      "もう無理",
+      "終わらない...",
+      "キャパオーバー",
+      "助けて",
+      "Too much work",
+      "I'm overwhelmed",
+      "Deadline is coming"
+    ]
+  },
+  "yabai-nya": {
+    "en": "Represents being in a panic, sweating from nervousness, or feeling extremely overwhelmed. It is used to convey a sense of shock or being caught off guard.",
+    "ja": "冷や汗をかいて焦っている様子や、非常に困惑している状況を表します。予想外の事態に直面した際のパニック状態を伝えるのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やばい、どうしよう",
+      "焦った...",
+      "想定外すぎる",
+      "パニック状態",
+      "冷や汗が止まらない",
+      "Oh no, what do I do?",
+      "I'm panicking",
+      "That's unexpected"
+    ]
+  },
+  "yadayada-nya": {
+    "en": "Represents throwing a tantrum or being in a state of panic because things aren't going one's way. Used to humorously express stubbornness or feeling overwhelmed.",
+    "ja": "「やだやだ」と駄々をこねたり、思い通りにいかずパニックになったりしている様子を表します。わがままを言いたい時や、混乱している状況をユーモラスに伝えたい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "もうやだー！",
+      "パニック状態",
+      "わがままモード",
+      "もう無理、無理！",
+      "混乱中",
+      "I'm done!",
+      "Tantrum mode",
+      "Total chaos"
+    ]
+  },
+  "yakyu-nya": {
+    "en": "Represents playing baseball. Used during sports viewing or when discussing baseball games.",
+    "ja": "野球をしている様子を表します。スポーツ観戦や、野球の試合に関する話題で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "野球観戦中！",
+      "ホームランだ！",
+      "野球しようぜ",
+      "全力プレー！",
+      "ナイスバッティング！",
+      "Let's play baseball!",
+      "Home run!",
+      "Baseball time!"
+    ]
+  },
+  "yama-nobori-nya": {
+    "en": "Represents enjoying mountain climbing or hiking. Used for outdoor activities or when making steady progress toward a goal.",
+    "ja": "登山やハイキングを楽しんでいる様子を表します。アウトドア活動や、目標に向かって一歩ずつ進む時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "登山最高！",
+      "ハイキング中",
+      "一歩ずつ頑張る",
+      "自然を満喫",
+      "頂上を目指して",
+      "Hiking time!",
+      "Let's go climbing!",
+      "Step by step"
+    ]
+  },
+  "yareyare-nya": {
+    "en": "Expresses a sense of exasperation, being fed up, or a 'good grief' feeling. It is used when facing an unexpected situation or feeling overwhelmed.",
+    "ja": "「やれやれ」という呆れた気持ちや、困った状況、あるいは少し投げやりな様子を表します。予想外の出来事に直面したときや、お手上げ状態のときに使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やれやれ、またか",
+      "お手上げだよ",
+      "困ったなぁ",
+      "もう、勘弁して",
+      "どうしようもないね",
+      "Good grief",
+      "Oh boy",
+      "What a mess"
+    ]
+  },
+  "yatta-nya": {
+    "en": "Expresses great joy, excitement, or a sense of accomplishment. It is used when celebrating something wonderful or feeling high-spirited.",
+    "ja": "「やったー！」という喜びや、達成感、テンションが上がっている様子を表します。嬉しいことがあった時に、喜びを爆発させる場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "やったー！",
+      "最高！",
+      "嬉しい！",
+      "やったじゃん！",
+      "テンション上がる！",
+      "I did it!",
+      "Yay!",
+      "So happy!"
+    ]
+  },
+  "yoga-nya": {
+    "en": "An emoji of a cat in a yoga pose. It is used when stretching or relaxing.",
+    "ja": "ヨガのポーズをとっている猫の絵文字です。ストレッチをしたり、リラックスしたりする場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ヨガの時間",
+      "リラックスタイム",
+      "ヨガで整える",
+      "Time for yoga",
+      "Yoga stretch",
+      "Relaxing with yoga"
+    ]
+  },
+  "yoku-dekimasita-nya": {
+    "en": "Used to express praise for a job well done or to celebrate a perfect result.",
+    "ja": "「よくできました」という称賛を表し、素晴らしい成果や満点の結果を祝う時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "満点！",
+      "完璧だよ！",
+      "すごい！",
+      "よくやったね！",
+      "最高の結果！",
+      "Perfect score!",
+      "Well done!",
+      "Amazing job!"
+    ]
+  },
+  "yoru-nya": {
+    "en": "Used to express the quietness of the night or a calm atmosphere before bedtime.",
+    "ja": "夜の静けさや、おやすみ前の落ち着いた時間を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "おやすみなさい",
+      "夜更かし中",
+      "静かな時間",
+      "夢の中へ",
+      "夜のひととき",
+      "Good night",
+      "Late night vibes",
+      "Sweet dreams"
+    ]
+  },
+  "yoshi-nya": {
+    "en": "Used to indicate that something is 'all good' or 'checked and confirmed' with a 'yoshi!' gesture.",
+    "hint": "ヨシ！指差し確認。確認完了、問題なし",
+    "ja": "「ヨシ！」と指差し確認をして、物事が問題なく完了したことを示す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "準備ヨシ！",
+      "確認ヨシ！",
+      "これでヨシ！",
+      "Everything is yoshi!",
+      "Check, yoshi!",
+      "All good, yoshi!"
+    ]
+  },
+  "yossha-nya": {
+    "en": "Expresses a spirited sense of joy or the feeling of accomplishment after succeeding at something. Perfect for showing enthusiastic positivity.",
+    "ja": "「よっしゃ！」という気合の入った喜びや、何かを成し遂げた時の達成感を表現します。ポジティブな勢いを出したい時に最適です。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "よっしゃー！",
+      "やったー！",
+      "いけいけ！",
+      "最高！",
+      "準備万端！",
+      "Let's go!",
+      "I did it!",
+      "Yes!"
+    ]
+  },
+  "youkoso-nya": {
+    "en": "Expresses a warm welcome and is used to celebrate someone's arrival at a new place or community.",
+    "ja": "「ようこそ」という歓迎の気持ちを表し、新しい場所やコミュニティへの到着を祝う時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ようこそ！",
+      "いらっしゃいませ！",
+      "待ってたよ！",
+      "遊びに来てね！",
+      "仲間入りおめでとう！",
+      "Welcome!",
+      "Glad you're here!",
+      "Welcome home!"
+    ]
+  },
+  "younasi-nya": {
+    "en": "A character based on a pear, used when talking about sweets or fruit.",
+    "hint": "果物の洋梨",
+    "ja": "洋梨をモチーフにしたキャラクターで、甘いものやフルーツが好きな時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "洋梨みたいに甘いもの食べたい",
+      "梨の形が面白い",
+      "洋梨のスイーツが食べたいな",
+      "I want to eat a pear",
+      "Sweet pear",
+      "Pear lover"
+    ]
+  },
+  "yukidaru-nya": {
+    "en": "A character based on a snowman, used to represent the winter season, cold weather, or playing in the snow.",
+    "ja": "雪だるまをモチーフにしたキャラクターで、冬の季節や寒さ、雪遊びを表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "雪だるまを作ろう",
+      "今日はとっても寒いね",
+      "雪が降ってきた！",
+      "冬が来た！",
+      "雪遊びに行こう",
+      "Let's build a snowman",
+      "It's snowing!",
+      "Winter is here"
+    ]
+  },
+  "yusayusa-nya": {
+    "en": "Used to gently shake someone to wake them up or get a reaction from them.",
+    "hint": "ゆさゆさと揺すって起こす。起きて、反応して",
+    "ja": "相手をゆさゆさと揺すって、眠りから起こしたり反応を促したりする時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ゆさゆさして起こして",
+      "ゆさゆさ、起きて！",
+      "ちょっとゆさゆさ",
+      "ゆさゆさして反応して",
+      "ねえ、ゆさゆさ",
+      "Shake me awake",
+      "Gently shake",
+      "Wakey wakey"
+    ]
+  },
+  "yutai-ridatsu-nya": {
+    "en": "Represents a feeling of being out-of-body, floating, or being in a dreamlike, surreal state. Used when drifting into deep sleep or feeling spaced out.",
+    "ja": "意識が体から離れて、ふわふわと浮いているような感覚や、現実離れした状態を表します。深い眠りについている時や、ぼーっとしている時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "意識が飛んでる",
+      "ふわふわしてる",
+      "夢見心地",
+      "現実逃避したい",
+      "魂が抜けてる",
+      "Floating away",
+      "In a dream",
+      "Out of this world"
+    ]
+  },
+  "zabuton-itimai-nya": {
+    "en": "Used to praise someone for a witty remark or a clever joke, similar to saying 'Bravo!' or 'That's a winner!'",
+    "hint": "座布団一枚！うまいことを言った人を褒める（笑点）",
+    "ja": "「座布団一枚！」と、誰かの機転の利いた発言や面白いことを褒める時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "座布団一枚！",
+      "今の、座布団一枚レベル！",
+      "うまいこと言うね！",
+      "ナイスな返し！",
+      "天才すぎるｗ",
+      "That's a winner!",
+      "Spot on!",
+      "Brilliant!"
+    ]
+  },
+  "zombie-nya": {
+    "en": "A character in a zombie-like state, used to represent being dead or feeling completely exhausted.",
+    "ja": "ゾンビのような姿をしたキャラクターで、死んでいることや、疲れ果てて動けない状態を表す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ゾンビになりそう",
+      "もうゾンビ状態だよ",
+      "ゾンビみたいに動けない",
+      "完全にゾンビだわ",
+      "ゾンビ化しちゃう",
+      "I feel like a zombie",
+      "Going zombie mode",
+      "Total zombie"
+    ]
+  },
+  "zoom-nya": {
+    "en": "It means to zoom in, used when focusing intensely on something or emphasizing a detail.",
+    "ja": "ズームアップ（拡大）を意味し、何かに強く注目したり、詳細を強調したりする時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ここを見て！",
+      "超重要！",
+      "もっと詳しく！",
+      "Look at this!",
+      "Focus on this!",
+      "Zoom in!"
+    ]
+  },
+  "zou-nya": {
+    "en": "This elephant character is used to express joy or to celebrate something. Since its trunk is raised, it is perfect for conveying positive emotions.",
+    "ja": "象のキャラクターが、何かを嬉しく伝えたり、お祝いしたりする時に使います。象の鼻が上を向いているので、ポジティブな感情を表すのに適しています。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "象さん、おめでとう！",
+      "パオーン！",
+      "象さん、大好き！",
+      "Elephant celebration!",
+      "Trumpet sound!",
+      "Big hug!"
+    ]
+  },
+  "zuko-nya": {
+    "en": "Used to express disappointment, being let down, or the feeling of 'falling flat' when something fails to meet expectations.",
+    "hint": "ズコーッとずっこける。拍子抜け、期待外れ",
+    "ja": "期待していたことが外れたり、拍子抜けしてズコーッと転んでしまうような、情けない様子を表す時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ズコーッ！",
+      "期待してたのに...",
+      "拍子抜けしたわ",
+      "ズコーッといくわ",
+      "完全にズコーッ",
+      "What a letdown!",
+      "I'm so disappointed.",
+      "Total fail!"
+    ]
+  },
+  "zusa-nya": {
+    "en": "Used to express sliding in with momentum, perfect for when you've made it just in time or are making a sudden entrance.",
+    "hint": "ズサーッと頭から滑り込む。スライディング、間に合った",
+    "ja": "勢いよく滑り込んでくる様子を表し、何かに間に合った時や、急いで登場する場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ズサーッと到着！",
+      "間に合ったー！",
+      "スライディング登場",
+      "急いで来たよ！",
+      "今来たところ！",
+      "Just slid in!",
+      "Made it!",
+      "Sliding in!"
+    ]
+  },
+  "zutsu-nya": {
+    "en": "Represents being overwhelmed or having a headache due to stress or worries. Used when feeling mentally exhausted or troubled by something.",
+    "ja": "頭痛や悩み事で、頭を抱えて困り果てている様子を表します。精神的なストレスや、考え事をして頭が痛い時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "頭が痛い...",
+      "もう無理...",
+      "どうしよう...",
+      "悩みすぎる",
+      "パニック状態",
+      "I have a headache",
+      "So stressed",
+      "Oh no"
+    ]
+  },
+  "zuza-nya": {
+    "en": "Represents sliding headfirst with great momentum. Used when diving into something with full force or rushing towards something in a hurry.",
+    "hint": "ズザーッと頭から滑り込む。ヘッドスライディング",
+    "ja": "勢いよくヘッドスライディングして突っ込んでいく様子を表します。何かに向かって全力で飛び込むときや、急いで駆け寄るときに使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ズザーッと突っ込む！",
+      "全力でヘッドスライディング！",
+      "勢いよく滑り込むぞ",
+      "Full speed sliding!",
+      "Headfirst dive!"
+    ]
+  },
+  "ショパン-nya": {
+    "en": "Used to convey an elegant, artistic, or classical music-inspired mood, inspired by the composer Chopin.",
+    "ja": "クラシック音楽の作曲家ショパンをモチーフにした、優雅で芸術的な雰囲気を感じさせる時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "芸術的だね",
+      "優雅な時間",
+      "クラシックな気分",
+      "美しすぎる",
+      "情緒的だなぁ",
+      "So elegant",
+      "Classical vibes",
+      "Pure art"
+    ]
+  },
+  "バッハ-nya": {
+    "en": "Named after the composer Bach, this is used to convey an elegant, sophisticated, or artistic mood.",
+    "ja": "クラシック音楽の作曲家バッハにちなんだ名前で、優雅で落ち着いた、あるいは芸術的な雰囲気を出したい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "優雅な気分",
+      "芸術的だね",
+      "落ち着いた時間",
+      "なんて高尚なんだ",
+      "クラシックな雰囲気",
+      "So elegant",
+      "Pure art",
+      "Classy vibe"
+    ]
+  },
+  "フェルメール-nya": {
+    "en": "Used to convey an artistic, elegant, or classical vibe, inspired by the famous painting 'Girl with a Pearl Earring'.",
+    "ja": "名画『真珠の耳飾りの少女』をモチーフにした、芸術的で上品な雰囲気を出したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "芸術的だね",
+      "気品がある",
+      "名画のような美しさ",
+      "センスがいい",
+      "しっとりした雰囲気",
+      "So artistic",
+      "Pure elegance",
+      "Masterpiece"
+    ]
+  },
+  "ベートーベン-nya": {
+    "en": "A character resembling Beethoven, used to express passion for music or deeply moving moments.",
+    "ja": "ベートーヴェンのような風貌をしたキャラクターで、情熱的な音楽や感動的な瞬間を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "魂に響く",
+      "最高にドラマチック",
+      "情熱が止まらない",
+      "感動の嵐",
+      "クラシックな気分",
+      "Pure passion",
+      "So dramatic!",
+      "Music is life"
+    ]
+  },
+  "モニャリザの微笑み-nya": {
+    "en": "Used to express a mysterious, enigmatic, or humorous expression inspired by Leonardo da Vinci's 'Mona Lisa'.",
+    "ja": "レオナルド・ダ・ヴィンチの『モナ・リザ』を模した、神秘的でどこかユーモラスな表情を表現する際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "意味深な表情",
+      "謎めいた笑み",
+      "何か企んでる？",
+      "悟りを開いた顔",
+      "シュールな雰囲気"
+    ]
+  },
+  "モーツァルト-nya": {
+    "en": "Used to convey an elegant, artistic, or classical music-inspired mood.",
+    "ja": "クラシック音楽の巨匠をモチーフにした、優雅で芸術的な雰囲気を出したい時に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "優雅な気分",
+      "芸術的センス",
+      "クラシックな雰囲気",
+      "天才的なひらめき",
+      "優雅に過ごす"
+    ]
+  },
+  "ヴィーnyaス誕生": {
+    "en": "Used to express a mythical birth or a dramatic, beautiful transformation.",
+    "ja": "貝殻の中で美しく生まれ変わる、神話的な誕生や劇的な変化を表現する際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ついに覚醒！",
+      "美しすぎる...",
+      "生まれ変わった気分",
+      "神々しい",
+      "劇的な変化！",
+      "Born to be beautiful",
+      "A divine transformation",
+      "Pure elegance"
+    ]
+  },
+  "我が子を食らうサトゥルヌス-nya": {
+    "en": "A surreal, black-humor take on the myth of 'Saturn Devouring His Son'. It is used to depict voraciously eating something or to express a sense of self-deprecating regret for doing something irreversible.",
+    "ja": "神話の『我が子を食らうサトゥルヌス』をモチーフにした、ブラックユーモア溢れるシュールな表現です。何かを貪り食う様子や、取り返しのつかないことをしてしまった状況を自虐的に伝える際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "サトゥルヌスのように、目の前のものを食らう",
+      "もう、我が子を食らうサトゥルヌス状態だよ",
+      "食べすぎて、サトゥルヌスになっちゃった",
+      "I'm devouring this like Saturn",
+      "Saturn devouring his son mode on",
+      "I've eaten everything"
+    ]
+  },
+  "牛乳-long": {
+    "en": "Represents milk being poured for a long time and spilling over. It is used with 'milk-so-long' to emphasize an overflowing or continuous amount.",
+    "hint": "牛乳が長く注がれてこぼれている。牛乳-so-longとつなげて使う",
+    "ja": "牛乳が長く注がれて、こぼれてしまっている様子を表します。「牛乳-so-long」と一緒に使って、溢れるほどの量や長さを強調します。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "牛乳がこぼれちゃう",
+      "牛乳をたっぷり注いで",
+      "牛乳が止まらない",
+      "Pouring milk",
+      "Spilled milk",
+      "So much milk"
+    ]
+  },
+  "牛乳-so-long": {
+    "en": "Represents a continuous stream of 'milk' being poured, used to express an ongoing flow or an uninterrupted connection.",
+    "hint": "長く注がれる牛乳の途中部分。縦につなげて使う",
+    "ja": "「牛乳」が途切れることなく注がれている様子を表し、継続的な流れや途切れない関係性を表現する際に使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "牛乳を注ぐ",
+      "ずっと続いていくよ",
+      "途切れないで",
+      "Keep pouring",
+      "Never ending"
+    ]
+  },
+  "牛乳を注ぐおんnya": {
+    "en": "A motif based on Vermeer's painting, representing the act of pouring milk. It is used for quiet morning moments or when preparing a drink.",
+    "hint": "フェルメールの名画「牛乳を注ぐ女」",
+    "ja": "フェルメールの絵画をモチーフにした、牛乳を注ぐ動作を表す絵文字です。静かな朝のひとときや、飲み物を準備する場面で使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "牛乳を注ぐ時間",
+      "朝のミルクタイム",
+      "丁寧な暮らし",
+      "Pouring milk",
+      "Morning routine",
+      "Milk time"
+    ]
+  },
+  "空也上人-nya": {
+    "en": "A character based on the Kamakura-period monk Kuya, used to represent chanting Nenbutsu or Buddhist rituals.",
+    "ja": "鎌倉時代の僧侶、空也上人をモチーフにしたキャラクターで、念仏を唱える姿や仏教的な儀式を表現する際に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "南無阿弥陀仏",
+      "空也上人、お出まし",
+      "念仏を唱える",
+      "極楽浄土へ行こう",
+      "修行中につき連絡不可",
+      "Chanting Nenbutsu",
+      "Kuya is here",
+      "Namu Amida Butsu"
     ]
   }
 }
