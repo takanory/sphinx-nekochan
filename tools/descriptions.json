@@ -1,0 +1,50 @@
+{
+  "hyoui-nya": {
+    "en": "Represents being possessed or inhabited by something else, creating a mysterious or slightly eerie atmosphere. It can also describe being completely consumed or obsessed by something.",
+    "hint": "憑依。霊などに取り憑かれている、何かが乗り移ったような状態",
+    "ja": "何かに取り憑かれたような、あるいは自分ではない何かが入り込んだような、不思議で少し不気味な状態を表します。日常的な感覚が狂った時や、何かに夢中になりすぎている時にも使えます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "何かに取り憑かれた",
+      "魂が抜けてる",
+      "完全にハイになってる",
+      "何かが入り込んでる",
+      "意識が飛んでる",
+      "Possessed",
+      "Totally possessed",
+      "Something is inside me"
+    ]
+  },
+  "kiriri-nya": {
+    "en": "Expresses a sharp, confident, and determined look. Used when feeling motivated or wanting to strike a cool pose.",
+    "hint": "キリッ。自信ありげな決め顔、真剣でやる気のある表情",
+    "ja": "自信に満ちたキリッとした表情や、やる気に満ち溢れている様子を表します。決意を固めた時や、かっこよく決めたい時に使われます。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "キリッといくぞ！",
+      "準備万端！",
+      "よし、やるぞ！",
+      "完璧な仕上がり！",
+      "自信満々！",
+      "Ready to go!",
+      "I'm on it!",
+      "Feeling confident!"
+    ]
+  },
+  "kuro-bow-nya": {
+    "en": "Used to express gratitude, apology, or a humble request by bowing deeply.",
+    "hint": "黒いネコチャンのお辞儀（bow）。感謝、お願い、謝罪で頭を下げる",
+    "ja": "感謝や謝罪、お願い事をする際に、深く頭を下げて敬意を表す場面で使います。",
+    "model": "gemma4:26b-a4b-it-qat",
+    "phrases": [
+      "ありがとうございます！",
+      "ごめんなさい...",
+      "お願いします！",
+      "感謝感激です",
+      "申し訳ありません",
+      "Thank you so much!",
+      "I'm so sorry...",
+      "Please!"
+    ]
+  }
+}
