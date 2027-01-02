@@ -24,6 +24,19 @@
 .width-64px {
   width: 64px;
 }
+.nekochan-copy {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+/* show the tooltip to keyboard users too */
+.nekochan-copy:focus-visible::before,
+.nekochan-copy:focus-visible::after {
+  display: block;
+  opacity: 1;
+}
 
 /* https://www.cssportal.com/css-tooltip-generator/ */
 [data-tooltip] {

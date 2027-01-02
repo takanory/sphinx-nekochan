@@ -25,6 +25,9 @@ TRANSFORMS = (
     "flip-both",
 )
 
+# copy the emoji name when a button made by create_copy_button() is clicked
+COPY_SCRIPT = '<script type="module" src="_static/nekochan_copy.js"></script>'
+
 
 @cache
 def get_nekochan_emoji_data() -> tuple[dict[str : dict[str:str]], dict[str:str]]:
@@ -89,6 +92,15 @@ def create_nekochan_img_tag(
         class_ = f"nekochan nekochan-{transform}"
 
     return f'<img alt="{alt}" class="{class_}" style="{style}" src="data:{mime};base64,{b64}"/>'
+
+
+def create_copy_button(name: str, tooltip: str, flow: str) -> str:
+    """Create Nekochan emoji button to copy the name"""
+    img_tag = create_nekochan_img_tag(name, height="64px")
+    return (
+        f'<button type="button" class="nekochan-copy" data-name="{name}"'
+        f' data-tooltip="{tooltip}" data-flow="{flow}">{img_tag}</button>'
+    )
 
 
 class NekochanRole(SphinxRole):
@@ -187,6 +199,7 @@ var userList = new List('nekochan', options);
         search_text = '<input class="search" placeholder="Search" />'
         js_node = nodes.raw("", nodes.Text(js), format="html")
         container.append(js_node)
+        container.append(nodes.raw("", nodes.Text(COPY_SCRIPT), format="html"))
 
         return node_list
 
@@ -228,8 +241,8 @@ var userList = new List('nekochan', options);
 
         cell = nodes.entry()
         row += cell
-        img_tag = create_nekochan_img_tag(name, height="64px")
-        cell += nodes.raw("", nodes.Text(img_tag), format="html")
+        button = create_copy_button(name, "Click to copy", "right")
+        cell += nodes.raw("", nodes.Text(button), format="html")
         cell = nodes.entry()
         row += cell
         cell += nodes.literal(name, name)
@@ -262,10 +275,11 @@ class AllNekochanNoTextDirective(SphinxDirective):
         node_list.append(p)
 
         for name, data in nekochan_emoji.items():
-            img_tag = create_nekochan_img_tag(name, height="64px")
             # add tooltip for emoji name
-            image = f'<span data-tooltip="{name}" data-flow="bottom">{img_tag}</span> '
-            node_list.append(nodes.raw("", nodes.Text(image), format="html"))
+            button = create_copy_button(name, name, "bottom")
+            node_list.append(nodes.raw("", nodes.Text(f"{button} "), format="html"))
+
+        node_list.append(nodes.raw("", nodes.Text(COPY_SCRIPT), format="html"))
 
         return node_list
 
