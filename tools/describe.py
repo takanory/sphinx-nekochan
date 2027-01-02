@@ -32,6 +32,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from PIL import Image
@@ -82,6 +83,21 @@ CAT_EMOJIS = ("neko", "nyaan")
 # Spaces, quotes and emojis may follow the end of a sentence, but JSON symbols
 # mean that the answer is broken
 SENTENCE_END = re.compile(r"[.!?][^\w{}\[\]:,]*$")
+
+
+@dataclass
+class Description:
+    """An entry of descriptions.json"""
+
+    ja: str = ""
+    en: str = ""
+    phrases: list[str] = field(default_factory=list)
+    model: str = ""
+    hint: str = ""  # only for the emojis that the LLM misunderstood
+
+    def to_dict(self) -> dict:
+        """Return the values to save, without empty ones"""
+        return {key: value for key, value in asdict(self).items() if value}
 
 
 def load_json(path: Path) -> dict:
@@ -180,25 +196,73 @@ def clean_answer(name: str, answer: dict) -> dict:
     return {"ja": ja, "en": en, "phrases": phrases}
 
 
-def describe(name: str, emoji: dict, hint: str, args: argparse.Namespace) -> dict:
-    """Return a new entry of descriptions.json for an emoji
+def describe(
+    name: str, emoji: dict, hint: str, args: argparse.Namespace
+) -> Description:
+    """Return a new description of an emoji
 
-    emoji is an entry of nekochan_emoji.json. The hint is kept in the new entry.
+    emoji is an entry of nekochan_emoji.json. The hint is kept in the description.
     """
     frames = extract_frames(emoji["base64"])
     prompt = build_prompt(name, emoji["aliases"], len(frames), hint)
     answer = clean_answer(name, ask_llm(prompt, frames, args))
-    return ({"hint": hint} if hint else {}) | answer | {"model": args.model}
+    return Description(**answer, model=args.model, hint=hint)
 
 
-def select_names(names: list[str], emojis: dict, descriptions: dict) -> list[str]:
-    """Return the given names, or the emojis without description
+def update_description(
+    name: str,
+    emoji: dict,
+    descriptions: dict[str, Description],
+    args: argparse.Namespace,
+) -> bool:
+    """Describe an emoji and save the result, and return False if it failed
 
-    Exit if a given name is not an emoji.
+    An entry edited by hand is skipped. Nothing is saved with --dry-run.
     """
+    # a new emoji has no entry yet
+    old = descriptions.get(name, Description())
+    if old.model == MANUAL:
+        print("skipped (manual)")
+        return True
+
+    start = time.monotonic()
+    try:
+        new = describe(name, emoji, old.hint, args)
+    except (OSError, ValueError, KeyError) as e:
+        print(f"failed: {e}")
+        return False
+    print(f"{time.monotonic() - start:.1f}s", end=" ")
+
+    if args.dry_run:
+        print(json.dumps(new.to_dict(), ensure_ascii=False, indent=2))
+        return True
+    print(new.ja)
+    descriptions[name] = new
+    data = {name: entry.to_dict() for name, entry in descriptions.items()}
+    text = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True)
+    DESCRIPTIONS_JSON.write_text(text + "\n", encoding="utf-8")
+    return True
+
+
+def select_names(
+    names: list[str], emojis: dict, descriptions: dict[str, Description]
+) -> list[str]:
+    """Return the names of the emojis to describe
+
+    names are the ones given in the command line. Exit if one is not an emoji.
+    """
+    # without names, choose the emojis that have no description yet
+    # an entry may have only a hint, written before the emoji is described
     if not names:
-        return [name for name in emojis if "ja" not in descriptions.get(name, {})]
-    if unknown := [name for name in names if name not in emojis]:
+        return [
+            name
+            for name in emojis
+            if name not in descriptions or not descriptions[name].ja
+        ]
+
+    # with names, describe them even if they already have a description
+    unknown = [name for name in names if name not in emojis]
+    if unknown:
         sys.exit(f"Unknown emoji: {', '.join(unknown)}")
     return names
 
@@ -223,34 +287,17 @@ def main() -> None:
     """
     args = parse_args()
     emojis = load_json(EMOJI_JSON)
-    descriptions = load_json(DESCRIPTIONS_JSON) if DESCRIPTIONS_JSON.exists() else {}
+    descriptions = {}
+    if DESCRIPTIONS_JSON.exists():
+        entries = load_json(DESCRIPTIONS_JSON)
+        descriptions = {name: Description(**entry) for name, entry in entries.items()}
     names = select_names(args.names, emojis, descriptions)
 
     failed = []
     for i, name in enumerate(names, 1):
-        progress = f"[{i}/{len(names)}] {name}"
-        # a new emoji has no entry yet
-        entry = descriptions.get(name, {})
-        if entry.get("model") == MANUAL:
-            print(f"{progress}: skipped (manual)")
-            continue
-        # only the emojis that the LLM misunderstood have a hint
-        hint = entry.get("hint", "")
-        start = time.monotonic()
-        try:
-            entry = describe(name, emojis[name], hint, args)
-        except (OSError, ValueError, KeyError) as e:
-            print(f"{progress}: {e}", file=sys.stderr)
+        print(f"[{i}/{len(names)}] {name}: ", end="", flush=True)
+        if not update_description(name, emojis[name], descriptions, args):
             failed.append(name)
-            continue
-        progress += f": {time.monotonic() - start:.1f}s"
-        if args.dry_run:
-            print(progress, json.dumps(entry, ensure_ascii=False, indent=2), flush=True)
-            continue
-        print(progress, entry["ja"], flush=True)
-        descriptions[name] = entry
-        text = json.dumps(descriptions, ensure_ascii=False, indent=2, sort_keys=True)
-        DESCRIPTIONS_JSON.write_text(text + "\n", encoding="utf-8")
 
     if failed:
         sys.exit(f"Failed: {', '.join(failed)}")
