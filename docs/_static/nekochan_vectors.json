@@ -1,7 +1,6 @@
 {
  "model": "intfloat/multilingual-e5-small",
  "dim": 384,
- "digest": "f455fd901e99c5e66b98baa51e134b8028be5d90e36e271615d4e86e185e064f",
  "names": [
   "aburi-cheese-salmon-osushi-nya",
   "akeome-nya",
