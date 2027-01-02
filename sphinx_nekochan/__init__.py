@@ -102,12 +102,6 @@ def create_nekochan_img_tag(
     return f'<img alt="{alt}" class="{class_}" style="{style}" src="data:{mime};base64,{b64}"/>'
 
 
-def get_image_filename(name: str) -> str:
-    """Get the file name of Nekochan emoji image (ex: ame-nya.png)"""
-    nekochan_emoji, _ = get_nekochan_emoji_data()
-    return f"{name}.{IMAGE_SUFFIXES[nekochan_emoji[name]['mimetype']]}"
-
-
 def write_emoji_images(app: Sphinx, exception: Exception | None) -> None:
     """Write all Nekochan emoji images if any document needs them"""
     if exception or app.builder.format != "html":
@@ -119,18 +113,18 @@ def write_emoji_images(app: Sphinx, exception: Exception | None) -> None:
     output.mkdir(parents=True, exist_ok=True)
     nekochan_emoji, _ = get_nekochan_emoji_data()
     for name, data in nekochan_emoji.items():
-        image = output / get_image_filename(name)
-        image.write_bytes(b64decode(data["base64"]))
+        suffix = IMAGE_SUFFIXES[data["mimetype"]]
+        (output / f"{name}.{suffix}").write_bytes(b64decode(data["base64"]))
 
 
-def create_copy_button(name: str, tooltip: str, flow: str) -> str:
+def create_copy_button(name: str, suffix: str, tooltip: str, flow: str) -> str:
     """Create Nekochan emoji button to copy the name
 
     The image is a separate file, because embedding all images makes the page
     more than 10 MB. The document has to set IMAGE_METADATA to get the files.
     """
     # some names are in Japanese
-    src = f"{IMAGE_DIR}/{quote(get_image_filename(name))}"
+    src = f"{IMAGE_DIR}/{quote(name)}.{suffix}"
     img_tag = (
         f'<img alt="{name}" class="nekochan" style="height: 64px"'
         f' width="64" height="64" loading="lazy"'
@@ -228,7 +222,7 @@ class AllNekochanDirective(SphinxDirective):
 
         for name, data in nekochan_emoji.items():
             # add row to table
-            tbody += self.create_row(name, nekochan_emoji[name]["aliases"])
+            tbody += self.create_row(name, data)
 
         # add javascript for list.js
         js = """<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
@@ -275,13 +269,14 @@ var userList = new List('nekochan', options);
 
         return table, tgroup
 
-    def create_row(self, name: str, aliases) -> nodes.Node:
+    def create_row(self, name: str, data: dict) -> nodes.Node:
         """create a row for a Nekochan emoji"""
         row = nodes.row()
 
         cell = nodes.entry()
         row += cell
-        button = create_copy_button(name, "Click to copy", "right")
+        suffix = IMAGE_SUFFIXES[data["mimetype"]]
+        button = create_copy_button(name, suffix, "Click to copy", "right")
         cell += nodes.raw("", nodes.Text(button), format="html")
         cell = nodes.entry()
         row += cell
@@ -289,7 +284,7 @@ var userList = new List('nekochan', options);
         cell["classes"].append("name")
         cell = nodes.entry()
         row += cell
-        for idx, alias in enumerate(aliases):
+        for idx, alias in enumerate(data["aliases"]):
             if idx > 0:
                 cell += nodes.Text(", ")
             cell += nodes.literal(alias, alias)
@@ -317,7 +312,8 @@ class AllNekochanNoTextDirective(SphinxDirective):
 
         for name, data in nekochan_emoji.items():
             # add tooltip for emoji name
-            button = create_copy_button(name, name, "bottom")
+            suffix = IMAGE_SUFFIXES[data["mimetype"]]
+            button = create_copy_button(name, suffix, name, "bottom")
             node_list.append(nodes.raw("", nodes.Text(f"{button} "), format="html"))
 
         node_list.append(nodes.raw("", nodes.Text(COPY_SCRIPT), format="html"))
