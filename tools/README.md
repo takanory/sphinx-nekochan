@@ -107,9 +107,7 @@ There are two ways to correct it. Run `uv run tools/embed.py` after either of th
 * **Edit it by hand**: edit `ja`, `en` and `phrases`, and set `model` to `manual`.
   `describe.py` never overwrites this entry.
 
-## Options
-
-### `describe.py`
+## Options of `describe.py`
 
 | Option | Description |
 | --- | --- |
@@ -120,15 +118,3 @@ There are two ways to correct it. Run `uv run tools/embed.py` after either of th
 | `--timeout N` | Seconds to wait for each emoji (default: 180) |
 
 Each result is saved immediately, so you can stop the script and run it again to continue.
-
-### `embed.py`
-
-| Option | Description |
-| --- | --- |
-| `--check` | Only check that the vectors are up to date, and fail if they are not |
-
-`--check` needs no extra packages, so it also runs without uv:
-
-```bash
-python tools/embed.py --check
-```
