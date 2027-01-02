@@ -115,7 +115,6 @@ There are two ways to correct it. Run `uv run tools/embed.py` after either of th
 | --- | --- |
 | `names` | Emojis to describe again. Without names, only emojis without a description are described |
 | `--dry-run` | Print the results without saving them |
-| `--limit N` | Describe up to N emojis |
 | `--model MODEL` | Use another Ollama model |
 | `--url URL` | URL of Ollama (default: `http://localhost:11434`) |
 | `--timeout N` | Seconds to wait for each emoji (default: 180) |
