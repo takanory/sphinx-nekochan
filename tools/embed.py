@@ -14,7 +14,7 @@ The output is read by JavaScript in the docs:
     {
       "model": "intfloat/multilingual-e5-small",
       "dim": 384,
-      "digest": "...",     of the model and the embedded texts, for --check
+      "digest": "...",     of everything that affects the vectors, for --check
       "names": ["..."],
       "vectors": "..."     base64 of int8[len(names)][dim], in order of names
     }
@@ -26,6 +26,7 @@ emojis but is not a cosine similarity. A query needs the prefix "query: ".
 import argparse
 import base64
 import hashlib
+import inspect
 import json
 import sys
 from pathlib import Path
@@ -39,11 +40,16 @@ MODEL = "intfloat/multilingual-e5-small"
 
 
 def load_json(path: Path) -> dict:
+    """Read a JSON file"""
     return json.loads(path.read_text(encoding="utf-8"))
 
 
 def build_passages() -> dict[str, str]:
-    """Return the text to embed for each emoji."""
+    """Return the text to embed for each emoji
+
+    The text joins ja, en and phrases after "passage: ", the prefix that the model
+    expects for the texts to be searched. Exit if an emoji has no description.
+    """
     descriptions = load_json(DESCRIPTIONS_JSON)
     names = list(load_json(EMOJI_JSON))
     missing = [name for name in names if not descriptions.get(name, {}).get("ja")]
@@ -62,19 +68,35 @@ def build_passages() -> dict[str, str]:
     }
 
 
+def quantize(vectors):
+    """Convert float32 to int8, a quarter of the size
+
+    The largest absolute value becomes 127, to use the whole range of int8.
+    """
+    scale = 127 / abs(vectors).max()
+    return (vectors * scale).round().astype("int8")
+
+
 def get_digest(passages: dict[str, str]) -> str:
-    source = json.dumps([MODEL, passages], ensure_ascii=False)
+    """Return a hash of everything that affects the vectors
+
+    It covers the model name, the texts and the source of quantize(), so changing
+    any of them makes --check fail until the vectors are generated again.
+    """
+    source = json.dumps(
+        [MODEL, inspect.getsource(quantize), passages], ensure_ascii=False
+    )
     return hashlib.sha256(source.encode()).hexdigest()
 
 
 def embed(passages: dict[str, str]) -> dict:
+    """Return the contents of nekochan_vectors.json"""
     # imported here because --check runs without it
     from sentence_transformers import SentenceTransformer
 
     model = SentenceTransformer(MODEL, device="cpu")
     vectors = model.encode(list(passages.values()), normalize_embeddings=True)
-    # int8 is a quarter of the size of float32
-    quantized = (vectors * (127 / abs(vectors).max())).round().astype("int8")
+    quantized = quantize(vectors)
     return {
         "model": MODEL,
         "dim": quantized.shape[1],
@@ -85,6 +107,7 @@ def embed(passages: dict[str, str]) -> dict:
 
 
 def main() -> None:
+    """Write the vectors, or only check them with --check"""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
         "--check", action="store_true", help="only check if the vectors are up to date"
