@@ -4,9 +4,9 @@ __version__ = "0.5.0"
 
 from base64 import b64decode
 from functools import cache
-from hashlib import sha256
 from importlib import resources
 from pathlib import Path
+from urllib.parse import quote
 
 import json
 from docutils import nodes
@@ -103,15 +103,9 @@ def create_nekochan_img_tag(
 
 
 def get_image_filename(name: str) -> str:
-    """Get the file name of Nekochan emoji image
-
-    It is a hash of the image, because some names are not safe as a file name,
-    and browsers must not show an old image for a different emoji.
-    """
+    """Get the file name of Nekochan emoji image (ex: ame-nya.png)"""
     nekochan_emoji, _ = get_nekochan_emoji_data()
-    data = nekochan_emoji[name]
-    digest = sha256(data["base64"].encode()).hexdigest()[:16]
-    return f"{digest}.{IMAGE_SUFFIXES[data['mimetype']]}"
+    return f"{name}.{IMAGE_SUFFIXES[nekochan_emoji[name]['mimetype']]}"
 
 
 def write_emoji_images(app: Sphinx, exception: Exception | None) -> None:
@@ -135,10 +129,12 @@ def create_copy_button(name: str, tooltip: str, flow: str) -> str:
     The image is a separate file, because embedding all images makes the page
     more than 10 MB. The document has to set IMAGE_METADATA to get the files.
     """
+    # some names are in Japanese
+    src = f"{IMAGE_DIR}/{quote(get_image_filename(name))}"
     img_tag = (
         f'<img alt="{name}" class="nekochan" style="height: 64px"'
         f' width="64" height="64" loading="lazy"'
-        f' src="{IMAGE_DIR}/{get_image_filename(name)}"/>'
+        f' src="{src}"/>'
     )
     return (
         f'<button type="button" class="nekochan-copy" data-name="{name}"'
