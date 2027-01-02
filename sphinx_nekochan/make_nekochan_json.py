@@ -73,8 +73,8 @@ def make_json_files(zip: Path) -> None:
                 continue
             basename = name.split("/")[-1]
             basename = basename.removesuffix(".png").removesuffix(".gif")
-            # normalize basename
-            basename = unicodedata.normalize("NFKC", basename)
+            # normalize basename (some filenames have surrounding spaces)
+            basename = unicodedata.normalize("NFKC", basename).strip()
             name_dict[basename] = name
 
         # create or update nekochan emoji aliases
