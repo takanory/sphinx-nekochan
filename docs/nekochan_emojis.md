@@ -36,7 +36,7 @@ You can search nekochan emojis.
 
 ![](images/nekochan-search.gif)
 
-To search by feeling or situation, see <project:nekochan_search.md>.
+To find emojis by the meaning of a sentence, see <project:nekochan_search.md>.
 ```
 
 ```{_all_nekochan}

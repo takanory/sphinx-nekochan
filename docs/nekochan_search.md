@@ -1,9 +1,11 @@
 # Suggest emoji by meaning {nekochan}`miteru-nya`
 
-Type a feeling or a situation in English or Japanese, and the closest Nekochan emojis are suggested.
+Type a sentence, and Nekochan emojis close to its meaning are suggested.
+You can use many languages, such as English, Japanese, Chinese, and Spanish.
 Click an emoji image to copy its markup in Markdown or reStructuredText.
 
-気持ちや状況を日本語または英語で入力すると、近い意味のネコチャン絵文字を提案します。
+文章を入力すると、近い意味のネコチャン絵文字を提案します。
+日本語、英語、中国語、スペイン語など、さまざまな言語で入力できます。
 絵文字の画像をクリックすると、MarkdownまたはreStructuredTextでの書き方をコピーします。
 
 `````{only} builder_html
@@ -18,7 +20,7 @@ The search runs in your browser, and the text you type is not sent anywhere.
 ```{raw} html
 <link rel="stylesheet" href="_static/nekochan_search.css">
 <form id="nekochan-search" role="search">
-  <input type="search" aria-label="Feeling or situation" placeholder="I'm so sleepy / とても眠い" autocomplete="off">
+  <input type="search" aria-label="Sentence" placeholder="I'm so sleepy / とても眠い / 好想睡觉 / Estoy muy somnoliento" autocomplete="off">
   <fieldset aria-label="Syntax to copy">
     <label><input type="radio" name="syntax" value="md" checked> Markdown</label>
     <label><input type="radio" name="syntax" value="rst"> reStructuredText</label>
@@ -38,7 +40,7 @@ Click an emoji to copy its markup.
 絵文字をクリックすると、書き方をコピーできます。
 
 ```{image} images/nekochan-suggest.gif
-:alt: Typing "I'm so sleepy" and clicking nemui-nya to copy its markup
+:alt: Typing "I'm so sleepy", clicking nemui-nya to copy its markup, and typing in Japanese, Chinese, and Spanish
 :width: 70%
 ```
 ````
