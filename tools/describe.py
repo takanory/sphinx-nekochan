@@ -4,8 +4,8 @@
 # ///
 """Generate nekochan emoji descriptions for search with a local LLM (Ollama).
 
-    ollama pull gemma4:26b-a4b-it-qat
     ollama serve
+    ollama pull gemma4:26b-a4b-it-qat     # in another terminal, only once
     uv run tools/describe.py              # describe emojis not described yet
     uv run tools/describe.py kiriri-nya   # describe the given emojis again
 
