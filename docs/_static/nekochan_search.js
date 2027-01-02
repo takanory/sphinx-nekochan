@@ -1,7 +1,10 @@
 // Search nekochan emojis by meaning, in the browser.
 //
-// nekochan_vectors.json: made by tools/embed.py
-// nekochan-search/:      made by docs/_ext/nekochan_search_data.py
+// nekochan_vectors.json:     made by tools/embed.py
+// nekochan_search_data.json: made by docs/_ext/nekochan_search_data.py
+
+// copies the name when a .nekochan-copy button is clicked, as in the emoji list
+import "./nekochan_copy.js";
 
 const TRANSFORMERS_URL =
   "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.4.0";
@@ -36,7 +39,7 @@ const once = (load) => {
     }));
 };
 
-const loadEmojis = once(() => fetchJson("nekochan-search/emojis.json"));
+const loadEmojis = once(() => fetchJson("nekochan_search_data.json"));
 
 const loadVectors = once(async () => {
   const { names, dim, vectors } = await fetchJson("nekochan_vectors.json");
@@ -108,39 +111,19 @@ const searchByMeaning = async (text, emojis) => {
 
 // --- display ---
 
-const getMarkup = ({ name }) => {
-  const syntax = form.querySelector("input[name=syntax]:checked").value;
-  return syntax === "rst" ? `:nekochan:\`${name}\`` : `{nekochan}\`${name}\``;
-};
-
-const showMarkup = (message, markup) => {
-  const code = document.createElement("code");
-  code.className = "literal";
-  code.textContent = markup;
-  status.replaceChildren(message, code);
-};
-
-const copyMarkup = async (emoji) => {
-  const markup = getMarkup(emoji);
-  try {
-    await navigator.clipboard.writeText(markup);
-    showMarkup("Copied: ", markup);
-  } catch {
-    showMarkup("Could not copy. Please copy this: ", markup);
-  }
-};
-
 const createResult = (emoji) => {
   const image = document.createElement("img");
-  image.src = new URL(`nekochan-search/${emoji.image}`, import.meta.url);
+  image.src = new URL(`../${emoji.image}`, import.meta.url);
   image.alt = "";
   const name = document.createElement("span");
   name.textContent = emoji.name;
   const button = document.createElement("button");
   button.type = "button";
-  button.title = `Copy (alias: ${emoji.aliases.join(", ") || "none"})`;
+  button.className = "nekochan-copy";
+  button.dataset.name = emoji.name;
+  button.dataset.tooltip = "Click to copy";
+  button.dataset.flow = "bottom";
   button.append(image, name);
-  button.addEventListener("click", () => copyMarkup(emoji));
   const item = document.createElement("li");
   item.append(button);
   return item;
@@ -182,7 +165,7 @@ const search = async () => {
     progress.hidden = true;
     if (isOutdated()) return;
     const found = [...new Set([...nameMatches, ...similar])];
-    show(found.slice(0, MAX_RESULTS), "Click an emoji to copy it.");
+    show(found.slice(0, MAX_RESULTS), "Click an emoji to copy its name.");
   } catch (error) {
     console.error(error);
     if (isOutdated()) return;

@@ -9,14 +9,6 @@
   font: inherit;
 }
 
-#nekochan-search fieldset {
-  display: flex;
-  gap: 1rem;
-  margin: 0.6rem 0 0;
-  padding: 0;
-  border: 0;
-}
-
 #nekochan-search progress {
   width: 100%;
 }
@@ -59,6 +51,14 @@
 
 #nekochan-search .nekochan-search-results button:hover {
   border-color: var(--color-brand-primary);
+}
+
+/* wrap a long name, because the tooltip is cut off on a narrow screen */
+#nekochan-search .nekochan-copy::after {
+  box-sizing: border-box;
+  width: max-content;
+  max-width: 100%;
+  white-space: normal;
 }
 
 #nekochan-search .nekochan-search-results img {

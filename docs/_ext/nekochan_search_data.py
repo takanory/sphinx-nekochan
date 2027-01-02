@@ -1,39 +1,36 @@
-"""Write the emoji images and names used by docs/_static/nekochan_search.js.
+"""Write the emoji names, aliases and images used by docs/_static/nekochan_search.js.
 
-The images are separate files because the search page shows only a few emojis,
-and embedding all of them would take more than 10 MB.
+The image files are the ones that sphinx_nekochan writes for the emoji list.
 """
 
-import base64
 import json
 from pathlib import Path
+from urllib.parse import quote
 
 from sphinx.application import Sphinx
 from sphinx.util.typing import ExtensionMetadata
 
-from sphinx_nekochan import get_nekochan_emoji_data
+from sphinx_nekochan import IMAGE_DIR, IMAGE_SUFFIXES, get_nekochan_emoji_data
 
-OUTPUT_DIR = "nekochan-search"
-SUFFIXES = {"image/png": "png", "image/gif": "gif"}
+OUTPUT = "_static/nekochan_search_data.json"
 
 
 def write_search_data(app: Sphinx, exception: Exception | None) -> None:
     if exception or app.builder.name != "html":
         return
 
-    output = Path(app.outdir) / "_static" / OUTPUT_DIR
-    output.mkdir(parents=True, exist_ok=True)
-
     nekochan_emoji, _ = get_nekochan_emoji_data()
-    emojis = []
-    for i, (name, data) in enumerate(nekochan_emoji.items()):
-        # numbered because some names are not safe as a file name
-        image = f"{i}.{SUFFIXES[data['mimetype']]}"
-        (output / image).write_bytes(base64.b64decode(data["base64"]))
-        emojis.append({"name": name, "aliases": data["aliases"], "image": image})
-
+    emojis = [
+        {
+            "name": name,
+            "aliases": data["aliases"],
+            # some names are in Japanese
+            "image": f"{IMAGE_DIR}/{quote(name)}.{IMAGE_SUFFIXES[data['mimetype']]}",
+        }
+        for name, data in nekochan_emoji.items()
+    ]
     text = json.dumps(emojis, ensure_ascii=False)
-    (output / "emojis.json").write_text(text, encoding="utf-8")
+    (Path(app.outdir) / OUTPUT).write_text(text, encoding="utf-8")
 
 
 def setup(app: Sphinx) -> ExtensionMetadata:

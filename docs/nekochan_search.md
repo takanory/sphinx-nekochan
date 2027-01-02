@@ -1,12 +1,8 @@
 # Suggest emoji by meaning {nekochan}`miteru-nya`
 
-Type a sentence, and Nekochan emojis close to its meaning are suggested.
-You can use many languages, such as English, Japanese, Chinese, and Spanish.
-Click an emoji image to copy its markup in Markdown or reStructuredText.
+Find Nekochan emojis that match the meaning of your sentence, in many languages.
 
-文章を入力すると、近い意味のネコチャン絵文字を提案します。
-日本語、英語、中国語、スペイン語など、さまざまな言語で入力できます。
-絵文字の画像をクリックすると、MarkdownまたはreStructuredTextでの書き方をコピーします。
+さまざまな言語の文章から、意味の合うネコチャン絵文字を探せます。
 
 `````{only} builder_html
 ```{warning}
@@ -21,10 +17,6 @@ The search runs in your browser, and the text you type is not sent anywhere.
 <link rel="stylesheet" href="_static/nekochan_search.css">
 <form id="nekochan-search" role="search">
   <input type="search" aria-label="Sentence" placeholder="I'm so sleepy / とても眠い / 好想睡觉 / Estoy muy somnoliento" autocomplete="off">
-  <fieldset aria-label="Syntax to copy">
-    <label><input type="radio" name="syntax" value="md" checked> Markdown</label>
-    <label><input type="radio" name="syntax" value="rst"> reStructuredText</label>
-  </fieldset>
   <p class="nekochan-search-status" role="status"></p>
   <progress aria-label="Loading the search model" hidden></progress>
   <ul class="nekochan-search-results"></ul>
@@ -33,14 +25,14 @@ The search runs in your browser, and the text you type is not sent anywhere.
 ```
 
 ````{tip}
-Type a sentence, and Nekochan emojis that match its meaning are suggested.
-Click an emoji to copy its markup.
+Type a sentence in English, Japanese, Chinese, Spanish, or many other languages, and up to 10 emojis are suggested.
+Click an emoji to copy its name.
 
-文章を入力すると、その文章の意味にあったネコチャン絵文字が提案されます。
-絵文字をクリックすると、書き方をコピーできます。
+日本語、英語、中国語、スペイン語など、さまざまな言語で文章を入力すると、絵文字を最大10個提案します。
+絵文字をクリックすると、名前をコピーできます。
 
 ```{image} images/nekochan-suggest.gif
-:alt: Typing "I'm so sleepy", clicking nemui-nya to copy its markup, and typing in Japanese, Chinese, and Spanish
+:alt: Typing "I'm so sleepy", clicking nemui-nya to copy its name, and typing in Japanese, Chinese, and Spanish
 :width: 70%
 ```
 ````
