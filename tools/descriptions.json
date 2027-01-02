@@ -289,15 +289,19 @@
     ]
   },
   "banya-nya": {
-    "en": "A cat character wearing a banana peel, used for topics related to sweets and food or humorous exchanges.",
-    "ja": "バナナの皮を被った猫のキャラクターで、お菓子や食べ物に関する話題や、ユーモアのあるやり取りに使われます。",
+    "en": "Represents a face peeking out from a peeled banana, used when eating snacks or fruit, or when craving something sweet.",
+    "hint": "バナナ。皮をむいたバナナから顔を出している。果物の話題",
+    "ja": "バナナの皮から顔を出している様子を表し、おやつや果物を食べている時や、甘いものが欲しい時に使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "バナナ食べてる",
-      "お菓子タイム",
-      "Banana snack",
-      "Eat a banana",
-      "Banana party"
+      "バナナ食べたい",
+      "おやつタイム",
+      "甘いもの大好き",
+      "バナナパーティー",
+      "皮をむいて準備完了",
+      "I want a banana",
+      "Banana time",
+      "Sweet snack"
     ]
   },
   "banzai-nya": {
@@ -417,18 +421,17 @@
     ]
   },
   "bikkuri-chicken-nya": {
-    "en": "This emoji features a surprised chicken character, used to express shock or astonishment. It is perfect for reacting to unexpected events or startling news.",
-    "ja": "驚いた表情の鶏のキャラクターが、びっくりした様子を表す時に使います。予期せぬ出来事や、衝撃的なニュースに反応する場面に適しています。",
+    "en": "Represents someone wearing a 'rubber chicken' costume with a surprised expression. Used when being startled by something unexpected.",
+    "hint": "びっくりチキン。押すと鳴くニワトリのおもちゃの着ぐるみで驚く",
+    "ja": "「びっくりチキン」の着ぐるみを着て、驚いた表情をしている様子を表します。予期せぬ出来事に驚いた時や、びっくりした時に使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "ええっ！？",
       "びっくりした！",
-      "嘘でしょ！？",
-      "マジで！？",
-      "うわっ！",
-      "What?!",
-      "No way!",
-      "OMG!"
+      "えっ、びっくりチキン！？",
+      "うわっ、びっくりしたー！",
+      "What a surprise!",
+      "I'm so startled!",
+      "Rubber chicken shock!"
     ]
   },
   "bikkuri-nya": {
@@ -846,18 +849,17 @@
     ]
   },
   "done-nya": {
-    "en": "Used to report that a task is completed or a goal has been achieved. It is suitable for expressing relief after finishing work or a sense of accomplishment.",
-    "ja": "物事が完了したことや、目標を達成したことを報告する際に使います。作業が終わってホッとした時や、達成感を表すのに適しています。",
+    "en": "Used to report that a task or project is completely finished. It is perfect for announcing a release or signaling that all work is done.",
+    "hint": "完了。作業が終わった、リリースできたという報告",
+    "ja": "作業やタスクがすべて完了したことを報告する時に使います。プロジェクトのリリースや、やるべきことが終わった時の合図として最適です。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "作業完了！",
-      "やっと終わったー",
-      "ミッション達成",
-      "準備OK",
-      "これでバッチリ",
-      "Task complete!",
+      "やっとdoneした！",
+      "今日のタスク、全部done！",
+      "作業done、お疲れ様でした！",
+      "Done!",
       "All done!",
-      "Mission accomplished!"
+      "Finally done!"
     ]
   },
   "donmai-nya": {
@@ -995,15 +997,19 @@
     ]
   },
   "freeze-nya": {
-    "en": "Used to express freezing cold, being stunned into silence, or feeling paralyzed by shock. It can also represent a state of being mentally frozen.",
-    "ja": "凍りつくような寒さや、驚きで体が固まってしまった状況を表します。また、冷静さを失ってフリーズした状態にも使われます。",
+    "en": "Used when feeling frozen from the cold or when shivering uncontrollably due to the temperature.",
+    "hint": "寒い。寒すぎて凍える、氷漬けで固まって動けない",
+    "ja": "寒さで体が凍りついたときや、あまりの冷たさに震えが止まらないときに使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "寒すぎて凍る",
-      "固まった",
-      "びっくりして動けない",
-      "完全にフリーズした",
-      "冷え切ってる"
+      "凍えそう",
+      "寒すぎて固まった",
+      "氷漬け状態",
+      "寒気がする",
+      "凍りつくほど寒い",
+      "I'm freezing",
+      "So cold I'm frozen",
+      "Freezing solid"
     ]
   },
   "fukurou-nya": {
@@ -1037,18 +1043,19 @@
     ]
   },
   "gerokowa-nya": {
-    "en": "Expresses extreme fear or being in a state of panic. Used when reacting to shocking or overwhelming news.",
-    "ja": "ものすごく怖がっている様子や、パニックに陥っている状況を表します。衝撃的なニュースを見た時などに使われます。",
+    "en": "Represents being extremely terrified or pale with fear. Used when seeing something shocking or having a scary experience.",
+    "hint": "激コワ。とても怖くて青ざめる",
+    "ja": "とても怖くて青ざめている様子を表します。衝撃的なものを見たり、恐ろしい体験をした時に使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "うわあああ！",
-      "怖すぎる...",
-      "パニックだよ",
-      "ショックすぎる",
-      "どうしよう！",
-      "Oh my god!",
-      "I'm so scared!",
-      "Panic mode on!"
+      "激コワなんだけど",
+      "今のマジで激コワ",
+      "怖すぎて青ざめた",
+      "激コワすぎて無理",
+      "うわ、激コワ！",
+      "So 'gerokowa' right now",
+      "That was 'gerokowa'",
+      "I'm so scared"
     ]
   },
   "gessori-nya": {
@@ -2289,18 +2296,19 @@
     ]
   },
   "kochira-nya": {
-    "en": "Used to indicate 'this way' or 'this one'. It is perfect for situations where a cat is pointing towards something or welcoming someone.",
-    "ja": "「こちら」は、何かを指し示したり、自分の方へ向けたりする時に使います。猫がこちらを向いて、何かを勧めているような場面にぴったりです。",
+    "en": "Used to introduce something or point towards a specific object or location. It is suitable for guiding or presenting.",
+    "hint": "こちらです、と手で指し示す。案内、紹介",
+    "ja": "何かを紹介したり、特定の場所や対象を指し示したりする時に使います。案内や提示をする場面に適しています。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "こちらを見て！",
-      "これ、こちらだよ",
-      "こちらへどうぞ",
-      "こっちだよ！",
-      "こちらがおすすめ",
-      "Look at this!",
-      "This way, please",
-      "Check this out!"
+      "こちらです",
+      "これを見て！",
+      "こちらが例です",
+      "こちらをどうぞ",
+      "これだよ",
+      "Look at this",
+      "It's this one",
+      "Here it is"
     ]
   },
   "komata-nya": {
@@ -3357,16 +3365,17 @@
     ]
   },
   "neko-nya": {
-    "en": "Represents a cat saying 'meow' and is used when wanting to act spoiled or express affection.",
-    "ja": "「にゃー」と鳴く猫の様子を表しており、甘えたい時や親愛の情を伝えたい時に使われます。",
+    "en": "A character wearing a cat onesie, used for cat-related topics, meowing, or when feeling playful.",
+    "hint": "猫の着ぐるみ。動物の猫、猫の話題、猫の鳴き声",
+    "ja": "猫の着ぐるみを着たキャラクターで、猫の話題や鳴き声、甘えたい時などに使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "にゃー、遊んで！",
-      "甘えたい気分にゃ",
-      "にゃんとも嬉しい！",
-      "I want to cuddle.",
-      "Meow, play with me!",
-      "Feeling so nya-nya!"
+      "にゃーん",
+      "猫になりたい",
+      "にゃんこ",
+      "Meow",
+      "Cat lover",
+      "Purr"
     ]
   },
   "neko-on-rails-nya": {
@@ -3776,18 +3785,19 @@
     ]
   },
   "ok-nya2": {
-    "en": "Expresses agreement or confirmation. Used to say 'OK' or to signal that something is ready.",
-    "ja": "了解やで！という肯定や同意を表します。何かを承諾したときや、準備ができたことを伝えるときに使います。",
+    "en": "Used to convey agreement or confirmation. Perfect for when you've been asked to do something or are ready to go.",
+    "hint": "OK。了解、承諾、準備完了の返事",
+    "ja": "了解や承諾を伝えるときに使います。何かを頼まれたときや、準備ができたことを示すのに最適です。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "了解！",
-      "オッケー！",
-      "わかったよ",
+      "OKだよ",
+      "了解です",
       "準備完了！",
-      "問題なし！",
-      "Got it!",
+      "OK、わかった",
+      "了解、承諾",
+      "OK, got it",
       "All set!",
-      "OK!"
+      "OK, understood"
     ]
   },
   "okane-byebye-nya": {
@@ -4335,18 +4345,19 @@
     ]
   },
   "raja-nya": {
-    "en": "Used to express a salute, greeting, gratitude, or a positive acknowledgment like 'Roger that'.",
-    "ja": "敬礼をするような仕草で、挨拶や感謝、あるいは「了解」といった肯定的な返答を伝える時に使われます。",
+    "en": "Used to say 'Roger' or 'Understood' while performing a salute.",
+    "hint": "ラジャー。敬礼して「了解」と返事をする",
+    "ja": "「了解」や「承知しました」と返事をする際に、敬礼の動作を添えて使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
+      "ラジャー！",
       "了解です！",
-      "ありがとうございます！",
-      "お疲れ様です！",
-      "よろしくお願いします！",
-      "はい！",
+      "承知いたしました",
+      "オッケー、ラジャー",
+      "了解、🫡",
       "Roger that!",
-      "Understood!",
-      "Salute!"
+      "Roger!",
+      "Understood!"
     ]
   },
   "ringo-nya": {
@@ -4741,18 +4752,19 @@
     ]
   },
   "sore-nya": {
-    "en": "Used to express strong agreement with someone's idea or the excitement of finding the perfect answer.",
-    "ja": "「それだ！」「まさにそれ！」と、相手の意見に強く同意したり、正解を見つけた時の喜びを表現します。",
+    "en": "Used to strongly agree with someone or to point out the correct answer, as in 'That's it!'",
+    "hint": "それ！それだ！と指をさす。相手の発言への同意、正解",
+    "ja": "相手の言ったことに対して「それだ！」と強く同意したり、正解を指摘したりする時に使います。",
     "model": "gemma4:26b-a4b-it-qat",
     "phrases": [
-      "それな！",
+      "それ！それだよ！",
       "まさにそれ！",
       "正解！",
-      "わかる！",
-      "その通り！",
-      "Exactly!",
+      "あ、それそれ！",
+      "それだー！",
       "That's it!",
-      "Spot on!"
+      "Exactly!",
+      "Bingo!"
     ]
   },
   "souji-nya": {
