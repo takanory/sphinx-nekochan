@@ -117,13 +117,20 @@ const getMarkup = ({ name, aliases }) => {
     : `{nekochan}\`${usable}\``;
 };
 
+const showMarkup = (message, markup) => {
+  const code = document.createElement("code");
+  code.className = "literal";
+  code.textContent = markup;
+  status.replaceChildren(message, code);
+};
+
 const copyMarkup = async (emoji) => {
   const markup = getMarkup(emoji);
   try {
     await navigator.clipboard.writeText(markup);
-    status.textContent = `Copied: ${markup}`;
+    showMarkup("Copied: ", markup);
   } catch {
-    status.textContent = `Could not copy. Please copy this: ${markup}`;
+    showMarkup("Could not copy. Please copy this: ", markup);
   }
 };
 
