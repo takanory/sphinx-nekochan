@@ -393,7 +393,7 @@
       "Time to drink!"
     ]
   },
-  "benkyou-nya ": {
+  "benkyou-nya": {
     "en": "Represents being focused on studying. Used when someone is preparing for exams or in the middle of learning.",
     "ja": "勉強に集中している様子を表します。試験前や学習中の状況を伝える際に使われます。",
     "model": "gemma4:26b-a4b-it-qat",

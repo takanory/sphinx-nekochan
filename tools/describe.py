@@ -137,7 +137,7 @@ def build_prompt(name: str, aliases: list[str], frames: int, hint: str) -> str:
     priority over what the LLM sees in the images and the name.
     """
     # "-nya" says nothing about the emoji: beer-nya -> beer, bow-nya2 -> bow2
-    short_name = re.sub(r"-nya(?=\d*$|-)", "", name.strip())
+    short_name = re.sub(r"-nya(?=\d*$|-)", "", name)
     return PROMPT.format(
         name=short_name,
         aliases=", ".join(aliases) or "なし",
