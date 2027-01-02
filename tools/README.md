@@ -21,20 +21,36 @@ docs/_static/nekochan_vectors.json          read by the documentation
 | `descriptions.json` | Descriptions of the emojis, made by `describe.py` and corrected by hand |
 | `embed.py` | Generates the search vectors from `descriptions.json` |
 
+## Models
+
+| Used by | Default model | Official pages |
+| --- | --- | --- |
+| `describe.py` | `gemma4:26b-a4b-it-qat` (about 16 GB) | [Gemma 4](https://deepmind.google/models/gemma/gemma-4/), [Ollama](https://ollama.com/library/gemma4:26b-a4b-it-qat) |
+| `embed.py` | `intfloat/multilingual-e5-small` | [Hugging Face](https://huggingface.co/intfloat/multilingual-e5-small) |
+
+* The model of `describe.py` must support images. Use `--model` to try another one.
+* The model of `embed.py` is the embedding model, and is downloaded automatically.
+  It is set by `MODEL` in the script. The text to search for must be embedded with the same model.
+
 ## Requirements
 
 * [uv](https://docs.astral.sh/uv/), which installs the Python packages that the scripts need
-* [Ollama](https://ollama.com/) and its model `gemma4:26b-a4b-it-qat`, only for `describe.py`
+* [Ollama](https://ollama.com/) and the model of `describe.py`, only to run `describe.py`
 
 ## When emojis are added
 
 Do this after updating `nekochan_emoji.json` with `sphinx_nekochan/make_nekochan_json.py`.
 
-1. Start Ollama. Run `ollama pull` only the first time.
+1. Start Ollama.
+
+   ```bash
+   ollama serve
+   ```
+
+   Only the first time, download the model in another terminal.
 
    ```bash
    ollama pull gemma4:26b-a4b-it-qat
-   ollama serve
    ```
 
 2. Describe the emojis that are not described yet, and check the results in `descriptions.json`.
