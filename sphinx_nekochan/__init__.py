@@ -222,7 +222,8 @@ class AllNekochanDirective(SphinxDirective):
 
         for name, data in nekochan_emoji.items():
             # add row to table
-            tbody += self.create_row(name, data)
+            suffix = IMAGE_SUFFIXES[data["mimetype"]]
+            tbody += self.create_row(name, suffix, data["aliases"])
 
         # add javascript for list.js
         js = """<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
@@ -269,13 +270,12 @@ var userList = new List('nekochan', options);
 
         return table, tgroup
 
-    def create_row(self, name: str, data: dict) -> nodes.Node:
+    def create_row(self, name: str, suffix: str, aliases: list[str]) -> nodes.Node:
         """create a row for a Nekochan emoji"""
         row = nodes.row()
 
         cell = nodes.entry()
         row += cell
-        suffix = IMAGE_SUFFIXES[data["mimetype"]]
         button = create_copy_button(name, suffix, "Click to copy", "right")
         cell += nodes.raw("", nodes.Text(button), format="html")
         cell = nodes.entry()
@@ -284,7 +284,7 @@ var userList = new List('nekochan', options);
         cell["classes"].append("name")
         cell = nodes.entry()
         row += cell
-        for idx, alias in enumerate(data["aliases"]):
+        for idx, alias in enumerate(aliases):
             if idx > 0:
                 cell += nodes.Text(", ")
             cell += nodes.literal(alias, alias)
