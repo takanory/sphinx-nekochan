@@ -89,14 +89,6 @@ def load_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def save_descriptions(descriptions: dict) -> None:
-    """Save via a temporary file so that an interruption never breaks the JSON"""
-    text = json.dumps(descriptions, ensure_ascii=False, indent=2, sort_keys=True)
-    tmp = DESCRIPTIONS_JSON.with_suffix(".tmp")
-    tmp.write_text(text + "\n", encoding="utf-8")
-    tmp.replace(DESCRIPTIONS_JSON)
-
-
 def extract_frames(data: str) -> list[str]:
     """Convert a base64 image to base64 PNGs, evenly sampling animation frames
 
@@ -218,7 +210,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--model", default=DEFAULT_MODEL, help="(%(default)s)")
     parser.add_argument("--url", default=DEFAULT_URL, help="(%(default)s)")
     parser.add_argument("--timeout", type=int, default=180, help="seconds per emoji")
-    parser.add_argument("--limit", type=int, help="maximum number of emojis")
     parser.add_argument(
         "--dry-run", action="store_true", help="print the results without saving"
     )
@@ -233,18 +224,21 @@ def main() -> None:
     args = parse_args()
     emojis = load_json(EMOJI_JSON)
     descriptions = load_json(DESCRIPTIONS_JSON) if DESCRIPTIONS_JSON.exists() else {}
-    names = select_names(args.names, emojis, descriptions)[: args.limit]
+    names = select_names(args.names, emojis, descriptions)
 
     failed = []
     for i, name in enumerate(names, 1):
         progress = f"[{i}/{len(names)}] {name}"
+        # a new emoji has no entry yet
         entry = descriptions.get(name, {})
         if entry.get("model") == MANUAL:
             print(f"{progress}: skipped (manual)")
             continue
+        # only the emojis that the LLM misunderstood have a hint
+        hint = entry.get("hint", "")
         start = time.monotonic()
         try:
-            entry = describe(name, emojis[name], entry.get("hint", ""), args)
+            entry = describe(name, emojis[name], hint, args)
         except (OSError, ValueError, KeyError) as e:
             print(f"{progress}: {e}", file=sys.stderr)
             failed.append(name)
@@ -255,7 +249,8 @@ def main() -> None:
             continue
         print(progress, entry["ja"], flush=True)
         descriptions[name] = entry
-        save_descriptions(descriptions)
+        text = json.dumps(descriptions, ensure_ascii=False, indent=2, sort_keys=True)
+        DESCRIPTIONS_JSON.write_text(text + "\n", encoding="utf-8")
 
     if failed:
         sys.exit(f"Failed: {', '.join(failed)}")
