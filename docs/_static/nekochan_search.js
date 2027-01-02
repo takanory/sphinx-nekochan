@@ -9,7 +9,7 @@ const TRANSFORMERS_URL =
 const MODEL = "Xenova/multilingual-e5-small";
 const MODEL_REVISION = "761b726dd34fb83930e26aab4e9ac3899aa1fa78";
 
-const MAX_RESULTS = 12;
+const MAX_RESULTS = 10;
 const MAX_NAME_MATCHES = 6;
 const MIN_PREFIX_LENGTH = 3;
 const TYPING_DELAY_MS = 200;
