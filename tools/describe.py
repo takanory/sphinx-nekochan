@@ -30,6 +30,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -59,7 +60,8 @@ PROMPT = """\
 名前: {name} / 別名: {aliases}
 名前は日本語のローマ字表記か英語です。まず名前の意味を解釈し、画像と合わせて判断してください。
 {hint}\
-ja: 意味と使う場面を日本語1〜2文。en: 同じ内容を英語で。\
+ja: 意味と使う場面を日本語1〜2文。
+en: 同じ内容を英語で。
 phrases: この絵文字を使いたい人が入力しそうな短い言い回しを日本語5個、英語3個。
 phrases には、名前が表す物・動作・言葉そのものを必ず1つ以上入れてください。
 その絵文字ならではの気持ち・状況・用途を、普通の話し言葉で書いてください。
@@ -71,15 +73,20 @@ ja・en・phrases のどこにも書かないでください。
 
 # Every emoji is a cute cat, so these words say nothing about a particular emoji
 COMMON_WORDS = re.compile(
-    r"にゃ|ニャ|猫|ネコ|可愛|かわい|癒や"
+    r"にゃ|ニャ|猫|ネコ|ねこ(?!ろ)|可愛|かわい|愛らし|癒[やし]"
     r"|\b(?:nya\w*|cats?|kitt\w+|meow|cute\w*|adorable)\b",
     re.IGNORECASE,
 )
 CAT_EMOJIS = ("neko", "nyaan")
 
+# Spaces, quotes and emojis may follow the end of a sentence, but JSON symbols
+# mean that the answer is broken
+SENTENCE_END = re.compile(r"[.!?][^\w{}\[\]:,]*$")
+
 
 def load_json(path: Path) -> dict:
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    """Read a JSON file"""
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def save_descriptions(descriptions: dict) -> None:
@@ -91,12 +98,17 @@ def save_descriptions(descriptions: dict) -> None:
 
 
 def extract_frames(data: str) -> list[str]:
-    """Convert a base64 image to base64 PNGs, evenly sampling animation frames"""
+    """Convert a base64 image to base64 PNGs, evenly sampling animation frames
+
+    An animation gives up to MAX_FRAMES images, and a still image gives one.
+    Transparent parts become white.
+    """
     frames = []
     with Image.open(io.BytesIO(base64.b64decode(data))) as image:
         total = getattr(image, "n_frames", 1)
         count = min(MAX_FRAMES, total)
         for i in range(count):
+            # from the first to the last frame: 0, 3, 6, 9 for 10 frames
             image.seek(i * (total - 1) // max(count - 1, 1))
             frame = image.convert("RGBA")
             canvas = Image.new("RGBA", frame.size, "white")
@@ -108,8 +120,15 @@ def extract_frames(data: str) -> list[str]:
 
 
 def build_prompt(name: str, aliases: list[str], frames: int, hint: str) -> str:
+    """Fill in PROMPT for an emoji
+
+    frames is the number of images sent with the prompt. The hint, if any, takes
+    priority over what the LLM sees in the images and the name.
+    """
+    # "-nya" says nothing about the emoji: beer-nya -> beer, bow-nya2 -> bow2
+    short_name = re.sub(r"-nya(?=\d*$|-)", "", name.strip())
     return PROMPT.format(
-        name=re.sub(r"-nya(?=\d*$|-)", "", name.strip()),
+        name=short_name,
         aliases=", ".join(aliases) or "なし",
         animation=f"アニメーションGIFから抜き出した{frames}コマです。"
         if frames > 1
@@ -120,13 +139,16 @@ def build_prompt(name: str, aliases: list[str], frames: int, hint: str) -> str:
     )
 
 
-def describe(name: str, emoji: dict, hint: str, args: argparse.Namespace) -> dict:
-    """Ask the LLM to describe an emoji"""
-    frames = extract_frames(emoji["base64"])
+def ask_llm(prompt: str, images: list[str], args: argparse.Namespace) -> dict:
+    """Send the prompt and the images to Ollama and return its JSON answer
+
+    The answer has the keys of SCHEMA. Exit if Ollama is not running or does not
+    have the model, because every other emoji would fail too.
+    """
     payload = {
         "model": args.model,
-        "prompt": build_prompt(name, emoji["aliases"], len(frames), hint),
-        "images": frames,
+        "prompt": prompt,
+        "images": images,
         "format": SCHEMA,
         "stream": False,
         "think": False,
@@ -137,20 +159,51 @@ def describe(name: str, emoji: dict, hint: str, args: argparse.Namespace) -> dic
         data=json.dumps(payload).encode(),
         headers={"Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(request, timeout=args.timeout) as response:
-        result = json.loads(json.load(response)["response"])
+    try:
+        with urllib.request.urlopen(request, timeout=args.timeout) as response:
+            return json.loads(json.load(response)["response"])
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            sys.exit(f"Model not found, run: ollama pull {args.model}")
+        raise
+    except urllib.error.URLError as e:
+        sys.exit(f"Cannot connect to Ollama at {args.url}: {e.reason}")
+
+
+def clean_answer(name: str, answer: dict) -> dict:
+    """Remove useless phrases, and raise ValueError if the answer is broken
+
+    Useless phrases are duplicates and the ones with COMMON_WORDS, which are kept
+    for the emojis in CAT_EMOJIS because they are about cats.
+    """
+    ja, en = answer["ja"], answer["en"]
+    phrases = list(dict.fromkeys(answer["phrases"]))  # without duplicates
     if not any(word in name for word in CAT_EMOJIS):
-        result["phrases"] = [p for p in result["phrases"] if not COMMON_WORDS.search(p)]
-    if not (result["ja"] and result["en"] and result["phrases"]):
+        phrases = [p for p in phrases if not COMMON_WORDS.search(p)]
+    if not (ja and en and phrases):
         raise ValueError("empty description")
     # a stray double quote ends the JSON string early or leaks JSON into the text
-    if "}" in result["ja"] or not result["en"].rstrip(" '\"").endswith((".", "!", "?")):
-        raise ValueError(f"broken description: {result}")
-    return {key: result[key] for key in SCHEMA["required"]}
+    if "}" in ja or not SENTENCE_END.search(en):
+        raise ValueError(f"broken description: {answer}")
+    return {"ja": ja, "en": en, "phrases": phrases}
+
+
+def describe(name: str, emoji: dict, hint: str, args: argparse.Namespace) -> dict:
+    """Return a new entry of descriptions.json for an emoji
+
+    emoji is an entry of nekochan_emoji.json. The hint is kept in the new entry.
+    """
+    frames = extract_frames(emoji["base64"])
+    prompt = build_prompt(name, emoji["aliases"], len(frames), hint)
+    answer = clean_answer(name, ask_llm(prompt, frames, args))
+    return ({"hint": hint} if hint else {}) | answer | {"model": args.model}
 
 
 def select_names(names: list[str], emojis: dict, descriptions: dict) -> list[str]:
-    """Return the given names, or the emojis without description"""
+    """Return the given names, or the emojis without description
+
+    Exit if a given name is not an emoji.
+    """
     if not names:
         return [name for name in emojis if "ja" not in descriptions.get(name, {})]
     if unknown := [name for name in names if name not in emojis]:
@@ -159,6 +212,7 @@ def select_names(names: list[str], emojis: dict, descriptions: dict) -> list[str
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse the command line arguments"""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("names", nargs="*", help="emojis to describe again")
     parser.add_argument("--model", default=DEFAULT_MODEL, help="(%(default)s)")
@@ -172,9 +226,13 @@ def parse_args() -> argparse.Namespace:
 
 
 def main() -> None:
+    """Describe the emojis one by one, saving after each of them
+
+    A failed emoji is reported at the end and does not stop the others.
+    """
     args = parse_args()
     emojis = load_json(EMOJI_JSON)
-    descriptions = load_json(DESCRIPTIONS_JSON)
+    descriptions = load_json(DESCRIPTIONS_JSON) if DESCRIPTIONS_JSON.exists() else {}
     names = select_names(args.names, emojis, descriptions)[: args.limit]
 
     failed = []
@@ -184,23 +242,19 @@ def main() -> None:
         if entry.get("model") == MANUAL:
             print(f"{progress}: skipped (manual)")
             continue
-        hint = entry.get("hint", "")
         start = time.monotonic()
         try:
-            result = describe(name, emojis[name], hint, args)
+            entry = describe(name, emojis[name], entry.get("hint", ""), args)
         except (OSError, ValueError, KeyError) as e:
-            if isinstance(getattr(e, "reason", None), ConnectionRefusedError):
-                sys.exit(f"Cannot connect to Ollama at {args.url}")
             print(f"{progress}: {e}", file=sys.stderr)
             failed.append(name)
             continue
-        print(f"{progress}: {time.monotonic() - start:.1f}s {result['ja']}", flush=True)
+        progress += f": {time.monotonic() - start:.1f}s"
         if args.dry_run:
-            print(json.dumps(result, ensure_ascii=False, indent=2))
+            print(progress, json.dumps(entry, ensure_ascii=False, indent=2), flush=True)
             continue
-        descriptions[name] = (
-            ({"hint": hint} if hint else {}) | result | {"model": args.model}
-        )
+        print(progress, entry["ja"], flush=True)
+        descriptions[name] = entry
         save_descriptions(descriptions)
 
     if failed:
