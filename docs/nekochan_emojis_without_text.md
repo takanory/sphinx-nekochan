@@ -1,4 +1,4 @@
-# List of Nekochan emoji without text {nekochan}`trafic-jam`
+# Nekochan emoji gallery {nekochan}`vermeer`
 
 Here is a list of Nekochan emoji.
 
