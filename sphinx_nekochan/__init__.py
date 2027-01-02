@@ -2,7 +2,9 @@
 
 __version__ = "0.5.0"
 
+from base64 import b64decode
 from functools import cache
+from hashlib import sha256
 from importlib import resources
 from pathlib import Path
 
@@ -15,6 +17,12 @@ from sphinx.util.docutils import SphinxRole
 from sphinx.util.typing import ExtensionMetadata
 
 NEKOCHAN_EMOJI_JSON = "nekochan_emoji.json"
+
+# image files used by the directives that show all emojis
+IMAGE_DIR = "_static/nekochan-emojis"
+IMAGE_SUFFIXES = {"image/png": "png", "image/gif": "gif"}
+# key of env.metadata for the documents that need the image files
+IMAGE_METADATA = "nekochan_emoji_images"
 
 TRANSFORMS = (
     "rotate-90",
@@ -94,9 +102,44 @@ def create_nekochan_img_tag(
     return f'<img alt="{alt}" class="{class_}" style="{style}" src="data:{mime};base64,{b64}"/>'
 
 
+def get_image_filename(name: str) -> str:
+    """Get the file name of Nekochan emoji image
+
+    It is a hash of the image, because some names are not safe as a file name,
+    and browsers must not show an old image for a different emoji.
+    """
+    nekochan_emoji, _ = get_nekochan_emoji_data()
+    data = nekochan_emoji[name]
+    digest = sha256(data["base64"].encode()).hexdigest()[:16]
+    return f"{digest}.{IMAGE_SUFFIXES[data['mimetype']]}"
+
+
+def write_emoji_images(app: Sphinx, exception: Exception | None) -> None:
+    """Write all Nekochan emoji images if any document needs them"""
+    if exception or app.builder.format != "html":
+        return
+    if not any(IMAGE_METADATA in data for data in app.env.metadata.values()):
+        return
+
+    output = Path(app.outdir) / IMAGE_DIR
+    output.mkdir(parents=True, exist_ok=True)
+    nekochan_emoji, _ = get_nekochan_emoji_data()
+    for name, data in nekochan_emoji.items():
+        image = output / get_image_filename(name)
+        image.write_bytes(b64decode(data["base64"]))
+
+
 def create_copy_button(name: str, tooltip: str, flow: str) -> str:
-    """Create Nekochan emoji button to copy the name"""
-    img_tag = create_nekochan_img_tag(name, height="64px")
+    """Create Nekochan emoji button to copy the name
+
+    The image is a separate file, because embedding all images makes the page
+    more than 10 MB. The document has to set IMAGE_METADATA to get the files.
+    """
+    img_tag = (
+        f'<img alt="{name}" class="nekochan" style="height: 64px"'
+        f' width="64" height="64" loading="lazy"'
+        f' src="{IMAGE_DIR}/{get_image_filename(name)}"/>'
+    )
     return (
         f'<button type="button" class="nekochan-copy" data-name="{name}"'
         f' data-tooltip="{tooltip}" data-flow="{flow}">{img_tag}</button>'
@@ -162,6 +205,7 @@ class AllNekochanDirective(SphinxDirective):
 
     def run(self) -> list[nodes.Node]:
         node_list = []
+        self.env.metadata[self.env.docname][IMAGE_METADATA] = True
 
         nekochan_emoji, _ = get_nekochan_emoji_data()
 
@@ -266,6 +310,7 @@ class AllNekochanNoTextDirective(SphinxDirective):
 
     def run(self) -> list[nodes.Node]:
         node_list = []
+        self.env.metadata[self.env.docname][IMAGE_METADATA] = True
 
         nekochan_emoji, _ = get_nekochan_emoji_data()
 
@@ -293,6 +338,7 @@ def setup(app: Sphinx) -> ExtensionMetadata:
     app.add_directive("nekochan", NekochanDirective)
     app.add_directive("_all_nekochan", AllNekochanDirective)
     app.add_directive("_all_nekochan_without_text", AllNekochanNoTextDirective)
+    app.connect("build-finished", write_emoji_images)
 
     return {
         "version": __version__,
