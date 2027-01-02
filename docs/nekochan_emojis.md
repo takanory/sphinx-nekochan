@@ -32,11 +32,7 @@ If you want to add or edit aliases to any Nekochan emoji, please send a Pull Req
 ```
 
 ```{tip}
-Click an emoji in the list to copy its name.
-```
-
-```{tip}
-You can search nekochan emojis.
+You can search nekochan emojis, and click an emoji to copy its name.
 
 ![](images/nekochan-search.gif)
 ```
