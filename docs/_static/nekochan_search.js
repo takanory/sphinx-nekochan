@@ -108,13 +108,9 @@ const searchByMeaning = async (text, emojis) => {
 
 // --- display ---
 
-const getMarkup = ({ name, aliases }) => {
-  // a name with surrounding spaces does not work in a role
-  const usable = name === name.trim() ? name : aliases[0];
+const getMarkup = ({ name }) => {
   const syntax = form.querySelector("input[name=syntax]:checked").value;
-  return syntax === "rst"
-    ? `:nekochan:\`${usable}\``
-    : `{nekochan}\`${usable}\``;
+  return syntax === "rst" ? `:nekochan:\`${name}\`` : `{nekochan}\`${name}\``;
 };
 
 const showMarkup = (message, markup) => {
