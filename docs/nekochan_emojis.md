@@ -35,6 +35,8 @@ If you want to add or edit aliases to any Nekochan emoji, please send a Pull Req
 You can search nekochan emojis, and click an emoji to copy its name.
 
 ![](images/nekochan-search.gif)
+
+To find emojis by the meaning of a sentence, see <project:nekochan_search.md>.
 ```
 
 ```{_all_nekochan}

@@ -130,6 +130,7 @@ Also, you can specify transform option with a semicolon(`;`) after the alt text 
 
 nekochan_emojis
 nekochan_emojis_without_text
+nekochan_search
 about
 background
 japanese
